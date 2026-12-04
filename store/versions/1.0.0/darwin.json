@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "- Findigo and Paperly show in Discover. An app listed without a download size no longer stops the whole list from updating.\n- All Apps shows its one-time price, with no yearly subscription.",
+  "pub_date": "2026-12-04T17:41:16.540Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.0/Deskworthy_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZDanVGSytCNzVmM0EzL1o0b1Z4ODh3dnRpd3RwYjBMR3FqQUFXMy9nd1prVXRQT0o5MWU4NzZQaTBRd1FXNElWMGMyZklZa24zL1lNMVQyS29Oa3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA1OTg4CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKOG9kSmVheDVOUGVXcnVFWG45NGUvdHJJN1plOU4vWVc3WmFVWmp2RW9qMUtkTml5NHFjd3RxTEFzdm1yYVZiMisyQzA0SlRBLzNBRXpPejNTMmtHQ1E9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.0/Deskworthy_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZDanVGSytCNzVmM0EzL1o0b1Z4ODh3dnRpd3RwYjBMR3FqQUFXMy9nd1prVXRQT0o5MWU4NzZQaTBRd1FXNElWMGMyZklZa24zL1lNMVQyS29Oa3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA1OTg4CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKOG9kSmVheDVOUGVXcnVFWG45NGUvdHJJN1plOU4vWVc3WmFVWmp2RW9qMUtkTml5NHFjd3RxTEFzdm1yYVZiMisyQzA0SlRBLzNBRXpPejNTMmtHQ1E9PQo="
+    }
+  }
+}
