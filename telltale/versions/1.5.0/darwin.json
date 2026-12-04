@@ -1,0 +1,15 @@
+{
+  "version": "1.5.0",
+  "notes": "- Your Mac can now stay awake with the lid closed, on battery or on the charger. Turn it on from the Battery tab, the menu bar glance or Option-Command-A. Telltale switches on Low Power Mode when the Mac runs hot, and lets it sleep at the heat limit or battery level you pick. The first time, macOS asks you to allow Telltale's small system helper, which keeps the Mac awake only while Telltale is running.\n- The Projects tab shows your Claude Code, Codex and Gemini CLI sessions as they run, with the app they are in, the project, CPU and memory. Telltale tells you when one is waiting for you, in Terminal or in VS Code.\n- A new Terminals view lists every shell by app and points out commands that look stuck and terminals nothing has run in for a day.\n- You can pause a process from the Process Inspector and resume it later. When Telltale quits, it resumes everything it paused.\n- The Network tab shows how much data you have used today, and the menu bar can show it too.\n- Every alert has a Mute for today button.\n- CPU, memory, GPU, disk and battery can show in the menu bar as a small bar instead of a number.\n- Projects now opens on Ports, which includes the dev servers the Servers view used to show. Old AI sessions are listed with their sizes; to clear them out, use Kempt.\n- Battery time now counts only the time your Mac was awake.",
+  "pub_date": "2026-12-04T19:43:16.259Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.0/Telltale_1.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVMenFRZUNmOEVwVVNvUE84QkltRE81TGpwK1NaZlVkMjFzUVVtN2FQL2hwenpBUERIUFBkS29kQkxCQi8reUV5ZzR1MUUveGY2WHEyb1d3MGJkbUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEzMzIzCWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCnJYN25SUlFFUXk4RnJSNm83UlBIU0VtejZZczlMTnBPMEZDZWNoVVRFaDNEdmxwM29jejFpaEY1RGhWTmFKM2hPWG1oYkpaUElvTVlaWWo5NHRyekRBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.0/Telltale_1.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVMenFRZUNmOEVwVVNvUE84QkltRE81TGpwK1NaZlVkMjFzUVVtN2FQL2hwenpBUERIUFBkS29kQkxCQi8reUV5ZzR1MUUveGY2WHEyb1d3MGJkbUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEzMzIzCWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCnJYN25SUlFFUXk4RnJSNm83UlBIU0VtejZZczlMTnBPMEZDZWNoVVRFaDNEdmxwM29jejFpaEY1RGhWTmFKM2hPWG1oYkpaUElvTVlaWWo5NHRyekRBPT0K"
+    }
+  }
+}
