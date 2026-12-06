@@ -1,0 +1,15 @@
+{
+  "version": "1.2.0",
+  "notes": "- CopyHold follows your Mac's language: English, German, French and Japanese.\n- Settings opens inside the main window, with Done to go back.\n- Every Settings section and shelf filter has an icon.\n- A copied colour shows all four forms; in a narrow window they wrap onto a second line.\n- \"Add app…\" and \"Delete all history…\" show their dots instead of a code.\n- A copy opened from the disk image no longer adds itself to your login items.",
+  "pub_date": "2026-12-06T14:57:44.456Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.2.0/CopyHold_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVY1azJwV20vS2F2NFJFQmV4bFVVSG51bEFhNU9OTFVPdkVaNVMrSkkwUHBlbVRKYVJFd1J3b2NkTzVYcjJ1RmU3U3lVSGN1cEJuSzYwYzM4UDJUeGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5MDE4CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCnNJdXY1bVcrQ3UyTjNwK2JZaXRMU05tQ0tuaFdsa3U1ZGVwY0tremhYaytONVlVWC9hMnFpSC8vS0hiaUdVSnRXWDlOd3Q5b2pOQjlQU0ErY0E1c0JnPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.2.0/CopyHold_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVY1azJwV20vS2F2NFJFQmV4bFVVSG51bEFhNU9OTFVPdkVaNVMrSkkwUHBlbVRKYVJFd1J3b2NkTzVYcjJ1RmU3U3lVSGN1cEJuSzYwYzM4UDJUeGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5MDE4CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wCnNJdXY1bVcrQ3UyTjNwK2JZaXRMU05tQ0tuaFdsa3U1ZGVwY0tremhYaytONVlVWC9hMnFpSC8vS0hiaUdVSnRXWDlOd3Q5b2pOQjlQU0ErY0E1c0JnPT0K"
+    }
+  }
+}
