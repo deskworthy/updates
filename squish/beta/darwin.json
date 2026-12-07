@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "notes": "- The license screen shows what the app does in motion, drawn in code, with the key and Buy centred beside it.\n- On a large display both halves keep their size and stay together in the middle.\n- \"Buy a license\" stays on one line.",
-  "pub_date": "2026-10-22T18:21:31.781Z",
+  "version": "1.1.2",
+  "notes": "- The free trial now ends on its date even when Squish stayed open while your Mac slept.\n- Squish follows your Mac's language in English, German, French and Japanese, and shows English for any other language.\n- The message for an image over the 64 MiB output limit is clearer.",
+  "pub_date": "2026-12-07T08:43:23.541Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/squish-v1.1.1/Squish_1.1.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVvaXhCTGdUVDFnVFRTVEdzZk9WbCsxaEdwcGIzZEJSU2I0Wm0vY2RsK3dTdktOL2FHUlZHTEV0S2FDakRiQko1Nm9RUU1PRzltYTZDN254Sml6SlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjkyNTA1CWZpbGU6U3F1aXNoLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMQpGczVEZTB4aTRhY1BhZ3BIN1VFNXREdVhGZmdFUE1Sb2U1UlNScExibjVReS9jUXNxUFFXZWFmRWpmanhMODVNUUg3NkQ4Y3kvaEQxaG5hZmtyYWdBdz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/squish-v1.1.2/Squish_1.1.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWE4aTRReHNjcndHQUtqWGtoNzJOM0p5ak9MS3pLRjc3NWJRdXQ4b3hNcUFHdDNBNi9KWUFlTWZYdThSUFJWbmtzRG5SMW9oUllqOHR2aUNzWmdXOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMyOTI3CWZpbGU6U3F1aXNoLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMgo5dHVCZ1RxU1hQOE9zMHo4WXhYRy9kUGNrU0F5d05GL2Z3aGtxdTZoWHRCZkNrY3pUWU5JQVB0KzBwcWVaL2F6QjFsMGp0T0Ezd1I4d2NGZHlvRFJCQT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/squish-v1.1.1/Squish_1.1.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVvaXhCTGdUVDFnVFRTVEdzZk9WbCsxaEdwcGIzZEJSU2I0Wm0vY2RsK3dTdktOL2FHUlZHTEV0S2FDakRiQko1Nm9RUU1PRzltYTZDN254Sml6SlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjkyNTA1CWZpbGU6U3F1aXNoLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMQpGczVEZTB4aTRhY1BhZ3BIN1VFNXREdVhGZmdFUE1Sb2U1UlNScExibjVReS9jUXNxUFFXZWFmRWpmanhMODVNUUg3NkQ4Y3kvaEQxaG5hZmtyYWdBdz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/squish-v1.1.2/Squish_1.1.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWE4aTRReHNjcndHQUtqWGtoNzJOM0p5ak9MS3pLRjc3NWJRdXQ4b3hNcUFHdDNBNi9KWUFlTWZYdThSUFJWbmtzRG5SMW9oUllqOHR2aUNzWmdXOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMyOTI3CWZpbGU6U3F1aXNoLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMgo5dHVCZ1RxU1hQOE9zMHo4WXhYRy9kUGNrU0F5d05GL2Z3aGtxdTZoWHRCZkNrY3pUWU5JQVB0KzBwcWVaL2F6QjFsMGp0T0Ezd1I4d2NGZHlvRFJCQT09Cg=="
     }
   }
 }
