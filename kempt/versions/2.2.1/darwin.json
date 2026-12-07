@@ -1,0 +1,15 @@
+{
+  "version": "2.2.1",
+  "notes": "- Projects opens on the tab that holds the most space, so the build output of a project you work on every day, often many gigabytes, is the first thing you see instead of an empty Abandoned tab.\n- Kempt follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T09:01:51.546Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.2.1/Kempt_2.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVaV09jeEFicGZRR25MQUYybis3L0RSVE5HQjN6Yk5jVTRKSE9HZ3BtQ1draUZSNFRTUkN4NGozbDN2K0RwNVg2aU5LSWJkcGk4cHhJdDBRMFNydGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0MDUwCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMi4xClM4VER4OHFSdUdaNFdTeUZIUlpOWUlDQ3BEamdiVTc2SWxzRlhyaUNuMlBBUmgzUU91c1ZkNnUwQU9iMEd3UWdpWEVTVkQ5VU42K1BNNlVqbnJEYUJ3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.2.1/Kempt_2.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVaV09jeEFicGZRR25MQUYybis3L0RSVE5HQjN6Yk5jVTRKSE9HZ3BtQ1draUZSNFRTUkN4NGozbDN2K0RwNVg2aU5LSWJkcGk4cHhJdDBRMFNydGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0MDUwCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMi4xClM4VER4OHFSdUdaNFdTeUZIUlpOWUlDQ3BEamdiVTc2SWxzRlhyaUNuMlBBUmgzUU91c1ZkNnUwQU9iMEd3UWdpWEVTVkQ5VU42K1BNNlVqbnJEYUJ3PT0K"
+    }
+  }
+}
