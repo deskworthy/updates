@@ -1,15 +1,15 @@
 {
-  "version": "1.5.1",
-  "notes": "- Alerts show up again. Since 1.4.2 macOS had been dropping every Telltale notification even when they were allowed in System Settings. Each alert has its Mute for today button, and clicking an alert about a waiting AI agent brings its app to the front.\n- The Terminals view now lists shells in Terminal and iTerm too.\n- When you pause a process, the note shows right away and says \"just now\" for the first minute.\n- The lid closed setup steps are numbered, and step 2 tells you to turn on Telltale in Login Items.",
-  "pub_date": "2026-12-05T19:21:19.524Z",
+  "version": "1.5.2",
+  "notes": "- The free trial now ends on its date even when Telltale stayed open while your Mac slept.",
+  "pub_date": "2026-12-07T07:32:04.182Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.1/Telltale_1.5.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVExbi93YnpFZHNrNzZjZk4yZE84bEZEdEVhQkowTUtKNHh5aFlNdG1VQVdrYzhTeGs3a2FpMUNPNHBTL0w5VUU5WDY5RUNMRERFSGdQZTZWOTd5Z0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4NDExCWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCjl6Y3RiZU4zeDhxNjRNd1FKWGVydzgzVHdhK3krRmhRQ1N0MFRLRGVQZU1YNkFzOVVDdlM5aEp3NjhlUGR2VmRreGRDT1hTeGtIWlZ5WmU2RVJLY0JnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.1/Telltale_1.5.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVExbi93YnpFZHNrNzZjZk4yZE84bEZEdEVhQkowTUtKNHh5aFlNdG1VQVdrYzhTeGs3a2FpMUNPNHBTL0w5VUU5WDY5RUNMRERFSGdQZTZWOTd5Z0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4NDExCWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCjl6Y3RiZU4zeDhxNjRNd1FKWGVydzgzVHdhK3krRmhRQ1N0MFRLRGVQZU1YNkFzOVVDdlM5aEp3NjhlUGR2VmRreGRDT1hTeGtIWlZ5WmU2RVJLY0JnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
     }
   }
 }
