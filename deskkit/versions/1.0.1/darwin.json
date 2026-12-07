@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "- The free trial now ends on its date even when DeskKit stayed open while your Mac slept.\n- Resize Image fills in only the width from a picked image, and the height follows its proportions, so a new width no longer stretches the picture.\n- A long one-line answer, such as a unit conversion, wraps between words instead of breaking inside a number.",
+  "pub_date": "2026-12-07T07:28:00.106Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.1/DeskKit_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF0TFNRdk9HTndYaGpqRkxadGFmd0FCaVNnS2RkMExXdHpvcUxlKzNsTlkvZnZWUEFlS2lXa29JSVBrbnh2bndjcEVqMkZoYlNLUC9JOU5oeXBUK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzE1CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKZGZVaDUxWlNPTlNjemFBZnFPSFJFMUR1RThMQlFYRXRtajIzbXpaV3Z3Q0M5TmRVODR2RGlJRE5BdmFVaEdTTVhPNUo3N3JSblpDTWFzVjUrcnF1QkE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.1/DeskKit_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF0TFNRdk9HTndYaGpqRkxadGFmd0FCaVNnS2RkMExXdHpvcUxlKzNsTlkvZnZWUEFlS2lXa29JSVBrbnh2bndjcEVqMkZoYlNLUC9JOU5oeXBUK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzE1CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKZGZVaDUxWlNPTlNjemFBZnFPSFJFMUR1RThMQlFYRXRtajIzbXpaV3Z3Q0M5TmRVODR2RGlJRE5BdmFVaEdTTVhPNUo3N3JSblpDTWFzVjUrcnF1QkE9PQo="
+    }
+  }
+}
