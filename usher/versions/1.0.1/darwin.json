@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "- The free trial now ends on its date even when Usher stayed open while your Mac slept.",
+  "pub_date": "2026-12-07T07:32:34.581Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.1/Usher_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVveW1aT2lycXArMVZ0dERabEhZZFNoamsvOXlZdm16SzNRVExEVFZkaUI0VVJMeWJIcmhlaFZCbE5tR1MxZm0vZHUxa0tqV1NUeWlXRFZKSytoeUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCkgveDJIT2FGYnRhcWJrb3FqR0piNkxxbUdhVU44QVdTRy82WHRRUVVrblJnYnhPa0Zmem9uOWFZeDlVVlRiMTdGTVhQa2liZXFyU3BYbXhaRE5OaUNRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.1/Usher_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVveW1aT2lycXArMVZ0dERabEhZZFNoamsvOXlZdm16SzNRVExEVFZkaUI0VVJMeWJIcmhlaFZCbE5tR1MxZm0vZHUxa0tqV1NUeWlXRFZKSytoeUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCkgveDJIT2FGYnRhcWJrb3FqR0piNkxxbUdhVU44QVdTRy82WHRRUVVrblJnYnhPa0Zmem9uOWFZeDlVVlRiMTdGTVhQa2liZXFyU3BYbXhaRE5OaUNRPT0K"
+    }
+  }
+}
