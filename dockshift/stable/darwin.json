@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- Save your Dock as a profile with every app, folder and spacer, plus its size, position, magnification and auto-hide.\n- Edit a profile: add apps, folders, files, web links and spacers, and drag them into order.\n- Switch with Control-Command-1 to 4, or press Control-Command-0 for a switcher. You can also switch from the menu bar.\n- Rules switch the Dock for you when a display connects or disconnects, at a set time on the days you choose, or when a macOS Focus turns on.\n- A Focus rule needs Dockshift's Focus filter added to that Focus once, in System Settings, Focus.\n- Undo last switch puts back the Dock you had a moment ago. Restore original Dock brings back the one you had before Dockshift, and keeps working after the trial.\n- Before its first change, Dockshift saves a copy of your original Dock that is never overwritten. Items missing on this Mac are skipped instead of showing up as broken tiles.\n- Export a profile to a file and import it on another Mac.\n- A free 7-day trial.",
-  "pub_date": "2026-12-05T19:45:22.862Z",
+  "version": "1.0.1",
+  "notes": "- The free trial now ends on its date even when Dockshift stayed open while your Mac slept.\n- The hint in Settings for importing a profile now points at the + menu beside Profiles.",
+  "pub_date": "2026-12-07T07:28:22.854Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.0/Dockshift_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFSazN2SzRISXkzZXA4ZHByQ2xQSVE2MkFaTUhmSmhSemtPUzdJQ2NWR3FaRXBDV2YwR0kxR2ZocmowU010OEtJeUorcVMveVB5MEcxUTRaVGR2WHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk5ODEyCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMAp6N1VCSWpUSDRsV3VRRnNoYTRGd3l6OFZrRmNaMGNGTTh2Z0syY1NaeWxqRkdXUW9rem5CVmNHT2JIY0d6amJHSU9LVkFKSGFoTE5DYk04bnF2b25DZz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.1/Dockshift_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVUelhOb1JRaWI4NC9WWlhsT0c5QXNETmt6eW92VjBRaGkyeWlaWURiQU1CZUtaTStKQWdqb1BFVE90UXdmdks1RlJpcWdRMU9iNVBGeFdZeXE0SXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzA2CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMQp6OCtGdkFoM2xTY1oxaTRIckJwV21WRFpHZnJEam5TUE1CMmtZeTQxT25XYW9ERWtPZ25DN25RMC90c2N2V1NFNlhZY0Q0amgrKy9jNFlvMzg5NVRDdz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.0/Dockshift_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFSazN2SzRISXkzZXA4ZHByQ2xQSVE2MkFaTUhmSmhSemtPUzdJQ2NWR3FaRXBDV2YwR0kxR2ZocmowU010OEtJeUorcVMveVB5MEcxUTRaVGR2WHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk5ODEyCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMAp6N1VCSWpUSDRsV3VRRnNoYTRGd3l6OFZrRmNaMGNGTTh2Z0syY1NaeWxqRkdXUW9rem5CVmNHT2JIY0d6amJHSU9LVkFKSGFoTE5DYk04bnF2b25DZz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.1/Dockshift_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVUelhOb1JRaWI4NC9WWlhsT0c5QXNETmt6eW92VjBRaGkyeWlaWURiQU1CZUtaTStKQWdqb1BFVE90UXdmdks1RlJpcWdRMU9iNVBGeFdZeXE0SXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzA2CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMQp6OCtGdkFoM2xTY1oxaTRIckJwV21WRFpHZnJEam5TUE1CMmtZeTQxT25XYW9ERWtPZ25DN25RMC90c2N2V1NFNlhZY0Q0amgrKy9jNFlvMzg5NVRDdz09Cg=="
     }
   }
 }
