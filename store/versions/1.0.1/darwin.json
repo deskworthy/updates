@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "- Deskworthy follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T09:10:01.474Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.1/Deskworthy_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVYdVp3ZmRoSi9TK1IzTDc4UjczZnZYVTlZb2p3SmMxWGloczVQemVQSGI1S3l0V0o3dHlmcHFqV0FhQThhY3VTY09QQTI0TG1ueCtCaWJ0MUExN0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0NTM3CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKVXZMYyt5UFVEUjdxWEFvYjFCR0taeElEWWFGa21zQ1MrQ0tIU2NtcW1KNUEwYUhqWUEycGgzWVY4SWRlbkVCY0o4VkZvTUZjVjFsdmhTNHp0MFFTQlE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.1/Deskworthy_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVYdVp3ZmRoSi9TK1IzTDc4UjczZnZYVTlZb2p3SmMxWGloczVQemVQSGI1S3l0V0o3dHlmcHFqV0FhQThhY3VTY09QQTI0TG1ueCtCaWJ0MUExN0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0NTM3CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKVXZMYyt5UFVEUjdxWEFvYjFCR0taeElEWWFGa21zQ1MrQ0tIU2NtcW1KNUEwYUhqWUEycGgzWVY4SWRlbkVCY0o4VkZvTUZjVjFsdmhTNHp0MFFTQlE9PQo="
+    }
+  }
+}
