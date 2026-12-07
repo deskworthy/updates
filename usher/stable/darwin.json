@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- New windows take a tile on their own, and when one closes the others close the gap.\n- Four layouts (Grid, Columns, Rows and Side) with one to four windows on each screen, or five in Side on an ultrawide or vertical screen. Each screen keeps its own layout.\n- When a screen is full, new windows stack in the active tile. Dots on the tile show what waits behind it.\n- Swap, move and resize windows from the keyboard. Every action has a key, all starting with Control-Option (you can pick another prefix), and Control-Option-/ shows the full list.\n- Hold Command and drag a window onto another to swap them. Drag the edge between two windows to resize both.\n- Focus gives one window the whole screen until you click another. Dim others fades every window except the active one, and Share view puts the active window alone on a plain backdrop for screen sharing.\n- Option-Tab opens a window switcher that shows each window where it sits on screen.\n- A grip bar above the active window and a menu bar panel with a live preview put the common actions one click away.\n- Float one window, or never tile an app.\n- Save your apps and their places as a workspace, then bring them back with one key.\n- An app that will not shrink to fit its tile floats at its own size, and Usher remembers how small it goes.\n- Activity shows what Usher did for you this week, such as how many windows it placed. Counts stay on this Mac.\n- Usher moves and sizes windows through Accessibility and never reads what is in them.\n- A free 7-day trial.",
-  "pub_date": "2026-12-05T19:44:56.520Z",
+  "version": "1.0.1",
+  "notes": "- The free trial now ends on its date even when Usher stayed open while your Mac slept.",
+  "pub_date": "2026-12-07T07:32:34.581Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.0/Usher_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJwM21GejNqTEtyN283OFNiQmgzd2hHelV1Um1mVEdRckkvYkhaeko1eXpOSFo1d0dzZVRLRjZMTWZTTkllVldtVzJTRDdBTEdxK29FaHJHV2hrbVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk5ODM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCm4vdHR1clhsdTZ3UUJQcUZaMmZJZGo0QU5BbHZyRW5jQzFBYSt2NVFiNzA5OUsxTXFDZGNrS0tCcmZWRVpSOHFNTHdBRkN3eEM2YXpEUXYybXpybkFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.1/Usher_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVveW1aT2lycXArMVZ0dERabEhZZFNoamsvOXlZdm16SzNRVExEVFZkaUI0VVJMeWJIcmhlaFZCbE5tR1MxZm0vZHUxa0tqV1NUeWlXRFZKSytoeUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCkgveDJIT2FGYnRhcWJrb3FqR0piNkxxbUdhVU44QVdTRy82WHRRUVVrblJnYnhPa0Zmem9uOWFZeDlVVlRiMTdGTVhQa2liZXFyU3BYbXhaRE5OaUNRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.0/Usher_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJwM21GejNqTEtyN283OFNiQmgzd2hHelV1Um1mVEdRckkvYkhaeko1eXpOSFo1d0dzZVRLRjZMTWZTTkllVldtVzJTRDdBTEdxK29FaHJHV2hrbVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk5ODM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCm4vdHR1clhsdTZ3UUJQcUZaMmZJZGo0QU5BbHZyRW5jQzFBYSt2NVFiNzA5OUsxTXFDZGNrS0tCcmZWRVpSOHFNTHdBRkN3eEM2YXpEUXYybXpybkFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.1/Usher_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVveW1aT2lycXArMVZ0dERabEhZZFNoamsvOXlZdm16SzNRVExEVFZkaUI0VVJMeWJIcmhlaFZCbE5tR1MxZm0vZHUxa0tqV1NUeWlXRFZKSytoeUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDM0CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCkgveDJIT2FGYnRhcWJrb3FqR0piNkxxbUdhVU44QVdTRy82WHRRUVVrblJnYnhPa0Zmem9uOWFZeDlVVlRiMTdGTVhQa2liZXFyU3BYbXhaRE5OaUNRPT0K"
     }
   }
 }
