@@ -1,15 +1,15 @@
 {
-  "version": "1.2.3",
-  "notes": "- If another app, such as Lightshot, uses the same keys, Settings, Shortcuts can now take them\n  for Snipkeep (\"Take these keys from other apps\", off unless you turn it on; it needs\n  Accessibility).\n- Snipkeep asks for Screen Recording at the end of the first run, and Open System Settings now\n  lists Snipkeep there, ready to switch on.",
-  "pub_date": "2026-11-18T18:06:14.561Z",
+  "version": "1.2.4",
+  "notes": "- The free trial now ends on its date even when Snipkeep stayed open while your Mac slept.\n- Snipkeep follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T07:31:27.250Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.2.3/Snipkeep_1.2.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWFRWHd1azRIeHlNRWVjYmYybHRlTWR0VlVZeW9OcjhSaFkwQmhHWTY5aDZpWTFPNWxNNFNuai85c1p4c0hBc3BvK3puOUhobGVBRkZGbmkySk5lbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDI1MTEyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4zCllvVnQzdVQ1aFZpNVlaRjBNdktaSHpmbHJaMmh3c1BDZkVETEtma3ByaDZYaDkwR2tSak1uYkNaWkRiY0I4T0RBaG92S24zbDcvbm9hay8wUnFHNER3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.2.4/Snipkeep_1.2.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVBamt4OVFjOHhNUGQ4RkN1U0o5bzhWYmFnbUJqNXl6OGZ5RmlWZWtvQWtmdjcwN1FMcDVqQ2pTNFpXTmU3ZzcvRXhVTjZhbGNhY3hYd3pPM2l4dndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDcyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMi40Ck5sRHNpbzc1UC9hMzRNT08xL3lzdXBDSFdyLytIeFRydXJwNmxOalpYaWJiaDJ1L3ZxcUZQNVNoMmdMVjY2c1NObXhGTThsVUlnNG4ya1RBbCtzZUJ3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.2.3/Snipkeep_1.2.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWFRWHd1azRIeHlNRWVjYmYybHRlTWR0VlVZeW9OcjhSaFkwQmhHWTY5aDZpWTFPNWxNNFNuai85c1p4c0hBc3BvK3puOUhobGVBRkZGbmkySk5lbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDI1MTEyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4zCllvVnQzdVQ1aFZpNVlaRjBNdktaSHpmbHJaMmh3c1BDZkVETEtma3ByaDZYaDkwR2tSak1uYkNaWkRiY0I4T0RBaG92S24zbDcvbm9hay8wUnFHNER3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.2.4/Snipkeep_1.2.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVBamt4OVFjOHhNUGQ4RkN1U0o5bzhWYmFnbUJqNXl6OGZ5RmlWZWtvQWtmdjcwN1FMcDVqQ2pTNFpXTmU3ZzcvRXhVTjZhbGNhY3hYd3pPM2l4dndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDcyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMi40Ck5sRHNpbzc1UC9hMzRNT08xL3lzdXBDSFdyLytIeFRydXJwNmxOalpYaWJiaDJ1L3ZxcUZQNVNoMmdMVjY2c1NObXhGTThsVUlnNG4ya1RBbCtzZUJ3PT0K"
     }
   }
 }
