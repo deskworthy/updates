@@ -1,15 +1,15 @@
 {
-  "version": "0.2.1",
-  "notes": "- Compare lists every change on a page, not only the first one, so a page with several edits\n  shows each of them (up to three, then how many more).\n- Added and removed pages now say which page they are, for example \"Page 4 added\", and whether\n  the page is only in the original or only in the revised PDF.",
-  "pub_date": "2026-11-26T06:14:27.327Z",
+  "version": "1.0.0",
+  "notes": "- The free trial now ends on its date even when Paperly stayed open while your Mac slept.\n- Paperly follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T07:30:50.184Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v0.2.1/Paperly_0.2.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVTWjU2by9zK0RTM3pVR0xFTnI3blplQUZnU0hBbFlQTUxkYklRZFdVd2htMzhvdXAyV1Y4UUJWRDRacTlFU0Q2d3lIc3p5Y1FBSXRPcVFxLzIzT1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjczNjE3CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjEKYzdyclRBNnZMWS9NakJaZ1pyMlRnWlpEOThuaUM5dzNXM21EWTVTdGJwdzV6RlFvcTI5blBuNHY2ZkRncVJ6SDdZamhIS1pybEViSkxwRmdscklZQ0E9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.0.0/Paperly_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRYZEpia2RpeGJaN2Y0V3FqdEtvUEdGalEyd1FpYlBXdGJpVGtveCtOVU1JUFQzTDBPN3FDckxHSmd0RG1DMkZCSm5nT2R5UnVtcTVWSTlQUlZURncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2ODM5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKR0YvcHpGYjhScGUzV3VhWENRQWJVenduUENvUVg2SGRUakdrNTY1bU45OUhUR0RXNFdObzJtU2h5R0V2cU9YN2dxaW13dXdUMkV1VWhWcjhqWU5FQ1E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v0.2.1/Paperly_0.2.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVTWjU2by9zK0RTM3pVR0xFTnI3blplQUZnU0hBbFlQTUxkYklRZFdVd2htMzhvdXAyV1Y4UUJWRDRacTlFU0Q2d3lIc3p5Y1FBSXRPcVFxLzIzT1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjczNjE3CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MC4yLjEKYzdyclRBNnZMWS9NakJaZ1pyMlRnWlpEOThuaUM5dzNXM21EWTVTdGJwdzV6RlFvcTI5blBuNHY2ZkRncVJ6SDdZamhIS1pybEViSkxwRmdscklZQ0E9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.0.0/Paperly_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRYZEpia2RpeGJaN2Y0V3FqdEtvUEdGalEyd1FpYlBXdGJpVGtveCtOVU1JUFQzTDBPN3FDckxHSmd0RG1DMkZCSm5nT2R5UnVtcTVWSTlQUlZURncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2ODM5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKR0YvcHpGYjhScGUzV3VhWENRQWJVenduUENvUVg2SGRUakdrNTY1bU45OUhUR0RXNFdObzJtU2h5R0V2cU9YN2dxaW13dXdUMkV1VWhWcjhqWU5FQ1E9PQo="
     }
   }
 }
