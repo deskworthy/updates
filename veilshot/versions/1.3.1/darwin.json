@@ -1,0 +1,15 @@
+{
+  "version": "1.3.1",
+  "notes": "- The free trial now ends on its date even when VeilShot stayed open while your Mac slept.\n- VeilShot follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T07:32:58.370Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.3.1/VeilShot_1.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVQ0U08zcjg3RThxS1pCR0JhenhBQXY4NVJ5b2Fma0V1bmRKZEhsNUtVMis5SXpMMVVhRWtUSXQ4MkJZc0R5dHhaakRLRTZCbFRjWjkwQkREMUFQckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzQzCWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4xCk84bCt2SnY4bCtXR25mZERuVzJsUmRsS05hOFZPZGNhWjFocEswUTBrUjV3Vm4rQldWZFpDUS9mQWEyRHh6MmZDN3gvcktlMUVUSDdwRzdPaFBGakFBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.3.1/VeilShot_1.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVQ0U08zcjg3RThxS1pCR0JhenhBQXY4NVJ5b2Fma0V1bmRKZEhsNUtVMis5SXpMMVVhRWtUSXQ4MkJZc0R5dHhaakRLRTZCbFRjWjkwQkREMUFQckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzQzCWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4xCk84bCt2SnY4bCtXR25mZERuVzJsUmRsS05hOFZPZGNhWjFocEswUTBrUjV3Vm4rQldWZFpDUS9mQWEyRHh6MmZDN3gvcktlMUVUSDdwRzdPaFBGakFBPT0K"
+    }
+  }
+}
