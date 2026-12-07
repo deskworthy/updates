@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "- The free trial now ends on its date even when Paperly stayed open while your Mac slept.\n- Paperly follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
+  "pub_date": "2026-12-07T07:30:50.184Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.0.0/Paperly_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRYZEpia2RpeGJaN2Y0V3FqdEtvUEdGalEyd1FpYlBXdGJpVGtveCtOVU1JUFQzTDBPN3FDckxHSmd0RG1DMkZCSm5nT2R5UnVtcTVWSTlQUlZURncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2ODM5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKR0YvcHpGYjhScGUzV3VhWENRQWJVenduUENvUVg2SGRUakdrNTY1bU45OUhUR0RXNFdObzJtU2h5R0V2cU9YN2dxaW13dXdUMkV1VWhWcjhqWU5FQ1E9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.0.0/Paperly_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRYZEpia2RpeGJaN2Y0V3FqdEtvUEdGalEyd1FpYlBXdGJpVGtveCtOVU1JUFQzTDBPN3FDckxHSmd0RG1DMkZCSm5nT2R5UnVtcTVWSTlQUlZURncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2ODM5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKR0YvcHpGYjhScGUzV3VhWENRQWJVenduUENvUVg2SGRUakdrNTY1bU45OUhUR0RXNFdObzJtU2h5R0V2cU9YN2dxaW13dXdUMkV1VWhWcjhqWU5FQ1E9PQo="
+    }
+  }
+}
