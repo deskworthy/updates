@@ -1,0 +1,15 @@
+{
+  "version": "1.5.2",
+  "notes": "- The free trial now ends on its date even when Telltale stayed open while your Mac slept.",
+  "pub_date": "2026-12-07T07:32:04.182Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
+    }
+  }
+}
