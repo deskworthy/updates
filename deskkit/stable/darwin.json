@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- 100 small tools in one window for the jobs you would otherwise paste into a website, such as formatting JSON, counting words, converting units, resizing an image or pulling pages out of a PDF.\n- Press ⌘K or / and type to find a tool by its name or by what it does. Matches show right under the search field.\n- Text tools work out the result as you type, and Copy is one click away.\n- Image and PDF tools take a file you drop or choose and show its size and page count. You save the result where you like, and the original file stays as it was.\n- Convert PNG and JPG to WebP, and PNG and JPG into each other.\n- Check colour contrast, turn px into rem, build a UTM link, split a long post into a numbered thread or compare two files byte for byte.\n- Play tones, noise, frequency sweeps, binaural beats and a metronome.\n- Every tool runs on your Mac, and nothing you type or open is uploaded.\n- In English, German, French and Japanese.\n- A free 7-day trial.",
-  "pub_date": "2026-12-06T21:17:32.597Z",
+  "version": "1.0.1",
+  "notes": "- The free trial now ends on its date even when DeskKit stayed open while your Mac slept.\n- Resize Image fills in only the width from a picked image, and the height follows its proportions, so a new width no longer stretches the picture.\n- A long one-line answer, such as a unit conversion, wraps between words instead of breaking inside a number.",
+  "pub_date": "2026-12-07T07:28:00.106Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.0/DeskKit_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFFQjRmOWpBVEY1c1ZCQ1ZvdEFHTlZPUElpaVhUM3dlUUxFTU9lOE9DYVBUVjdua2JZQnR4dXFGZVViQnJTZTZuTlVlbWRIY3RMLzBCV3dkcjFqc0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxNzY4CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKMXM3NlVRcHhmd2cxY0ozVXdWNDVNeVh5RTRkNjZZMmtSQXBMMVhBQzdSQTJscitzSkF6NEQ0aGZodXFCK0lucTdVUzczc240T0FNRWJpV1RxdnI2RHc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.1/DeskKit_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF0TFNRdk9HTndYaGpqRkxadGFmd0FCaVNnS2RkMExXdHpvcUxlKzNsTlkvZnZWUEFlS2lXa29JSVBrbnh2bndjcEVqMkZoYlNLUC9JOU5oeXBUK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzE1CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKZGZVaDUxWlNPTlNjemFBZnFPSFJFMUR1RThMQlFYRXRtajIzbXpaV3Z3Q0M5TmRVODR2RGlJRE5BdmFVaEdTTVhPNUo3N3JSblpDTWFzVjUrcnF1QkE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.0/DeskKit_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFFQjRmOWpBVEY1c1ZCQ1ZvdEFHTlZPUElpaVhUM3dlUUxFTU9lOE9DYVBUVjdua2JZQnR4dXFGZVViQnJTZTZuTlVlbWRIY3RMLzBCV3dkcjFqc0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxNzY4CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKMXM3NlVRcHhmd2cxY0ozVXdWNDVNeVh5RTRkNjZZMmtSQXBMMVhBQzdSQTJscitzSkF6NEQ0aGZodXFCK0lucTdVUzczc240T0FNRWJpV1RxdnI2RHc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.1/DeskKit_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF0TFNRdk9HTndYaGpqRkxadGFmd0FCaVNnS2RkMExXdHpvcUxlKzNsTlkvZnZWUEFlS2lXa29JSVBrbnh2bndjcEVqMkZoYlNLUC9JOU5oeXBUK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI2NzE1CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKZGZVaDUxWlNPTlNjemFBZnFPSFJFMUR1RThMQlFYRXRtajIzbXpaV3Z3Q0M5TmRVODR2RGlJRE5BdmFVaEdTTVhPNUo3N3JSblpDTWFzVjUrcnF1QkE9PQo="
     }
   }
 }
