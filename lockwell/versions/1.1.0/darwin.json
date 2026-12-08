@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- Lockwell for Chrome: fill your logins in Chrome, save new ones when you sign up or sign in, and use a generated password in sign-up forms. Turn on Settings, Security, Fill passwords in Chrome, add the extension from its GitHub page (the link is in that setting), and pair it once. You still unlock in Lockwell, and nothing leaves your Mac.\n- The sidebar opens with tiles for All items, Favourites and each kind of item you have, with a count on each, like Apple Passwords.\n- Fields you added to an item can be renamed and switched between text, hidden, website and note.\n- The recovery code screen has Copy, Print and Download next to the ten words, and explains what the recovery file and the words are for. Going back from the check no longer forgets what you already saved.\n- Import from notes: type over an item's name, split an item that holds several keys into one item each, and click any line of your notes to correct it. Only the line you are editing shows its secret.\n- Import from notes now keeps API keys such as Stripe or GitHub keys hidden, labels each from its line, and names the item after what the labels share instead of \"Imported note\".\n- When you create a vault and pick where to keep it, the file name still follows the vault's name until you type your own.",
+  "pub_date": "2026-12-08T12:50:51.247Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.1.0/Lockwell_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhkeEhwdjNxeFZOUVM4VGp6Qm5UeFNQYitlbVlVQXJraGVVbGxqblZoQld0WEZ3TXhuem5xU2liNW16ZGxvUFdWeWdscjg1OGpWTjhBcjZsK2xlakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM0MTc4CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCjJ2SmhCdWk1Q05oZGluTmZ2UWM4SVpneUFseDd3NU5jN0tKdmpIS29udXA1SFpNTXRoM0RLQ2F2bURFcTV6eFRHaEFzYU92RzhTdkM4d05JMlI3eEJBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.1.0/Lockwell_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhkeEhwdjNxeFZOUVM4VGp6Qm5UeFNQYitlbVlVQXJraGVVbGxqblZoQld0WEZ3TXhuem5xU2liNW16ZGxvUFdWeWdscjg1OGpWTjhBcjZsK2xlakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM0MTc4CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wCjJ2SmhCdWk1Q05oZGluTmZ2UWM4SVpneUFseDd3NU5jN0tKdmpIS29udXA1SFpNTXRoM0RLQ2F2bURFcTV6eFRHaEFzYU92RzhTdkM4d05JMlI3eEJBPT0K"
+    }
+  }
+}
