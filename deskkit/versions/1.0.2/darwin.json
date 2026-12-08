@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2",
+  "notes": "- DeskKit opens to its tools again. Versions 1.0.0 and 1.0.1 showed an empty window that Reload could not fix.",
+  "pub_date": "2026-12-08T08:58:52.678Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.2/DeskKit_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVd3bmVnYXhZRVBROE91aDJYQmdPTWRmcCtvc3ptRjNnUzVCN3N3eVNPaVkyRlpZL1ErZjl4WE1XdXhNMDg2NVdLT2pTVmZ2Q2xvYmpxNG14dU1ySUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIwMjczCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKNlpDY1ZHbFZ4VG1RaVZQMit5eDM1YkIvTlNhK2ZwbmtQbW1EVDZKSFhuZExpcnJieENYajRKeUxYdjFXVUNudjZQTFRnK1lmUGVSZVVsZ3hSemo3Q2c9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.0.2/DeskKit_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVd3bmVnYXhZRVBROE91aDJYQmdPTWRmcCtvc3ptRjNnUzVCN3N3eVNPaVkyRlpZL1ErZjl4WE1XdXhNMDg2NVdLT2pTVmZ2Q2xvYmpxNG14dU1ySUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIwMjczCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKNlpDY1ZHbFZ4VG1RaVZQMit5eDM1YkIvTlNhK2ZwbmtQbW1EVDZKSFhuZExpcnJieENYajRKeUxYdjFXVUNudjZQTFRnK1lmUGVSZVVsZ3hSemo3Q2c9PQo="
+    }
+  }
+}
