@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- Share a copy you saved with Paperly to Mail, Messages, AirDrop or any other app in the Mac\n  share menu: click Saved copies at the top of the window, pick the copy and click Share copy.\n  Your original file and unsaved changes are never shared.\n- Paperly now remembers the copies you saved, up to the 100 newest, after you quit and reopen\n  it. A copy that was moved or changed since then can no longer be shared.",
+  "pub_date": "2026-12-09T08:06:18.737Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.1.0/Paperly_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpORnRIK3QvNGowcHlXeTRvcVBzZ1NPcjFiYU5qQ0JQdkJ3SXB3bzViR1phTERHMkRMUHp1amtaZkNreHREV1RFQTBUTVRTc3hReWJmaWRVVjJRNmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzNDc4CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKdGtxZWE1U1ZZK25KRGNzMVJoODVocnFxZnVNNUZxUlBhNHNWL2tmVmZoajJXK0h3K3hUaFVqaXRIS2k4eHBkTFdYWXhwcm1McmQ0TSt1azVDTndXQmc9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.1.0/Paperly_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpORnRIK3QvNGowcHlXeTRvcVBzZ1NPcjFiYU5qQ0JQdkJ3SXB3bzViR1phTERHMkRMUHp1amtaZkNreHREV1RFQTBUTVRTc3hReWJmaWRVVjJRNmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzNDc4CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKdGtxZWE1U1ZZK25KRGNzMVJoODVocnFxZnVNNUZxUlBhNHNWL2tmVmZoajJXK0h3K3hUaFVqaXRIS2k4eHBkTFdYWXhwcm1McmQ0TSt1azVDTndXQmc9PQo="
+    }
+  }
+}
