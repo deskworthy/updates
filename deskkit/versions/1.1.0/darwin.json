@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- 200 new tools, for 300 in all. Money gets loan, interest, margin and invoice tools. Time gets a stopwatch, a countdown, a Pomodoro timer and a world clock that keep running while the tool is open.\n- Text: wrap, join and split lines, count word frequency, strip accents and emoji, and find hidden or look-alike characters.\n- Data: turn CSV into Markdown or HTML tables and back, pivot, join or split CSV files, and convert JSON to XML.\n- Security: read a certificate, a certificate request or an SSH key, make and check Argon2 password hashes, and see where an email really came from.\n- Design: tints and shades, Tailwind colours, cubic-bezier curves, CSS grid, filters and clip paths.\n- Images and PDFs: brightness, saturation and a histogram, HEIC and TIFF to JPG, the DPI a print shop asks for, and a PDF's outline, links, form fields and blank pages.\n- Files and media: a folder drawn as a text tree, font and plist details, a file's text encoding fixed, tap tempo, a chord finder, a timecode calculator, and text read aloud in any Mac voice and saved as an audio file.",
+  "pub_date": "2026-12-09T08:10:36.717Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.1.0/DeskKit_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhLQkVwWGhISUNyUlB0Z09iK1pWQUYwK0ErTWQrQXkrUkQrZG1rcFFjWnJtamNzenFWRC9JUk5sVE1laFV4M2FaYnpuRTh4UEsyQUp0a20rUFJ4RlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzNzgxCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKOTFna3ZyVkNQamtpWUFxVE5LYURBVmxObVN1cjBRdHZ3TmYyNjhTSVkydVI2Q3lVUGJlbzV4dmpoZWYycmFJYzU2T1lBb2dwU3NJNDdaMnV6VDhJQVE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.1.0/DeskKit_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhLQkVwWGhISUNyUlB0Z09iK1pWQUYwK0ErTWQrQXkrUkQrZG1rcFFjWnJtamNzenFWRC9JUk5sVE1laFV4M2FaYnpuRTh4UEsyQUp0a20rUFJ4RlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzNzgxCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKOTFna3ZyVkNQamtpWUFxVE5LYURBVmxObVN1cjBRdHZ3TmYyNjhTSVkydVI2Q3lVUGJlbzV4dmpoZWYycmFJYzU2T1lBb2dwU3NJNDdaMnV6VDhJQVE9PQo="
+    }
+  }
+}
