@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2",
+  "notes": "- A Focus rule now switches the Dock even when Dockshift was not running when the Focus turned on.\n- The Focus name in a rule and in the Focus filter no longer has to match exactly: capitals, extra spaces and curly apostrophes are ignored.\n- When the trial ends, the License screen shows the price and lets you buy Dockshift right there.",
+  "pub_date": "2026-12-10T20:07:23.810Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.2/Dockshift_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhOYkdKRWtVMVlVYTBiN1l0bzQrQjJBdEpUQ0lPa0tPa2hTanBmbXFTMC82cmNRSnpUaTJaWEtLTUhMMlhKYjNhOGlucUJpOTFMUmVCR3ppbGYzd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMzMTYyCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMgpSZ1Q3VXRmZC9LYU52anlzaElqUVk0Vkw2MkNqVGsrWnp6elJySXVLRmVabmtkYVZKNFB2UmFERnFkQk43QmdOcUNNVVlmQWpnTHNOVUZYSjVvTEpCZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.0.2/Dockshift_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhOYkdKRWtVMVlVYTBiN1l0bzQrQjJBdEpUQ0lPa0tPa2hTanBmbXFTMC82cmNRSnpUaTJaWEtLTUhMMlhKYjNhOGlucUJpOTFMUmVCR3ppbGYzd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMzMTYyCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMgpSZ1Q3VXRmZC9LYU52anlzaElqUVk0Vkw2MkNqVGsrWnp6elJySXVLRmVabmtkYVZKNFB2UmFERnFkQk43QmdOcUNNVVlmQWpnTHNOVUZYSjVvTEpCZz09Cg=="
+    }
+  }
+}
