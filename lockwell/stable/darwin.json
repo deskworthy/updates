@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- The free trial now ends on its date even when Lockwell stayed open while your Mac slept.\n- Lockwell follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
-  "pub_date": "2026-12-07T07:29:22.626Z",
+  "version": "1.2.0",
+  "notes": "- Change an item's type with the new Type menu in the editor, for example to turn an imported note into an API token. Fields you filled in stay.\n- Each item shows the date it was added, at the top right of the item.\n- Import from notes now files keys such as Stripe or GitHub keys as API tokens instead of notes.\n- The sidebar tiles no longer jump when you pick one with a two-line name, such as Notes and files.",
+  "pub_date": "2026-12-10T10:26:43.270Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.0.0/Lockwell_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZJTFhnNzRLd2dyTDI2ekRrLys5UWttWWhMWXBVSXBVOEVxOHFxSUkxd21nMmw0aE5lSFYwT2N6QjdYWDFvZ051K2RyakRkVWVYOEE1Ym5ZYmtXZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDQyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCktFRFlPLys3eVk4dkUrVXZneElTYmdZK2hmMEE2YVRGNEZqRVBHMUpMaWdNbmh5R0U0OCtmbGhqOGxtd2M2NzEyVmJLT0YvR1ZkYUFHeVE0OHRxa0JRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.2.0/Lockwell_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVViNHFoMk02QkFaOFh4blByS2Fkb3JhbGxyU1A5TTBHbHg1aU1wTnNhSGZrb0xQZUo0SHd4ZThaVUZvcU9sOHJOY2daMFVVZzhWdGRMdUFhQTZGUGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4MzE3CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wClRuaWIwclpaTVRxTU1GZERycHM1TkduWSt1NGRJYVdOckszeTYxZ2Rxelk3eEkxUWdTRzZBQ0JqTWh4RHVVVVQzOWJ4RURCZ21HTmpqR2hnM0ZmekRnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.0.0/Lockwell_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZJTFhnNzRLd2dyTDI2ekRrLys5UWttWWhMWXBVSXBVOEVxOHFxSUkxd21nMmw0aE5lSFYwT2N6QjdYWDFvZ051K2RyakRkVWVYOEE1Ym5ZYmtXZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDQyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCktFRFlPLys3eVk4dkUrVXZneElTYmdZK2hmMEE2YVRGNEZqRVBHMUpMaWdNbmh5R0U0OCtmbGhqOGxtd2M2NzEyVmJLT0YvR1ZkYUFHeVE0OHRxa0JRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.2.0/Lockwell_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVViNHFoMk02QkFaOFh4blByS2Fkb3JhbGxyU1A5TTBHbHg1aU1wTnNhSGZrb0xQZUo0SHd4ZThaVUZvcU9sOHJOY2daMFVVZzhWdGRMdUFhQTZGUGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4MzE3CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuMi4wClRuaWIwclpaTVRxTU1GZERycHM1TkduWSt1NGRJYVdOckszeTYxZ2Rxelk3eEkxUWdTRzZBQ0JqTWh4RHVVVVQzOWJ4RURCZ21HTmpqR2hnM0ZmekRnPT0K"
     }
   }
 }
