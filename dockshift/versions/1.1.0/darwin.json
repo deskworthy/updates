@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- Switch from other apps and scripts with a link: `dockshift://switch?profile=Work` switches to that profile, and `dockshift://undo` and `dockshift://restore` do what the menu bar items do. Use it from Bunch, Shortcuts or AppleScript (`open location`).\n- Copy switch link, in a profile's ••• menu, copies the link for that profile.\n- With its window closed, Dockshift lives in the menu bar only and leaves your Dock. Open it from the menu bar and the Dock icon comes back until you close the window.\n- Started by a Focus or a link, Dockshift switches without opening its window.",
+  "pub_date": "2026-12-10T21:09:26.877Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.1.0/Dockshift_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJxeUp3ekM5aXBoNU9CRzFBZDdzd3lNOXRKTEZneTJBNTRkU05odjF5NURUS3hrZG55a1daS2ozYlFwZWdteGEvVE9vOFFacytZNlNVT3NKcjVNdXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM2OTA0CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMApldTMxSk1PSmRhSDNZdmxaTkRhOVVVU2dnSnJrcFpOVkp0ckxWSzU0d0V2K0FTU1FnT1U1Y1k3ZWZJT2xRS3U4cytDTktSSXF2ZFVaZW01YTRTMkhCUT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.1.0/Dockshift_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJxeUp3ekM5aXBoNU9CRzFBZDdzd3lNOXRKTEZneTJBNTRkU05odjF5NURUS3hrZG55a1daS2ozYlFwZWdteGEvVE9vOFFacytZNlNVT3NKcjVNdXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM2OTA0CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMApldTMxSk1PSmRhSDNZdmxaTkRhOVVVU2dnSnJrcFpOVkp0ckxWSzU0d0V2K0FTU1FnT1U1Y1k3ZWZJT2xRS3U4cytDTktSSXF2ZFVaZW01YTRTMkhCUT09Cg=="
+    }
+  }
+}
