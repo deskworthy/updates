@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "- Passkeys: when a site offers to create a passkey in Chrome, Lockwell for Chrome saves it in your vault, on that site's login. The next time you sign in, click Lockwell's card and Chrome signs in with it. Passkeys are stored the way KeePassXC stores them, so they work there too. \"Use another device or Chrome\" is always one click away.\n- One-time codes from a QR code: in the editor, paste or drop a picture of the QR code, choose one, or let Lockwell read the screen once. The item shows whose code it is and the code to type into the site's confirm box. In Chrome, open Lockwell's popup on a page that shows a QR code to add it to that site's login.\n- Pasted otpauth:// links without a digit count now give the usual six-digit codes.\n- Backups is one choice now: where copies go. A status line says when your vaults were last backed up. Back up now copies every open vault, and Restore lists each vault's copies by date and puts the vault back to one, keeping today's version as a backup first.\n- Export as CSV moved to the File menu and to a vault's right-click menu.\n- Trash is now Deleted, the last tile in the sidebar.\n- Lockwell for Chrome finds logins on subdomains, saves a password after you press any sign-in button, and waits until the page has really signed you in before asking. Generated passwords always hold each kind of character you asked for.\n- Lockwell only answers Chrome, checked by Google's signature, and only fills or updates a login on its own site. Update Lockwell for Chrome to 1.1.0 together with this version.",
-  "pub_date": "2026-12-11T11:02:26.355Z",
+  "version": "1.4.1",
+  "notes": "- Fixed: Lockwell for Chrome said \"Lockwell is not open\" while Lockwell was open and unlocked. Lockwell 1.4.0 turned away its own Chrome connection, so filling and saving did not work at all.\n- When a vault has not been backed up in 30 days, the note under your items has Back up now and Backup settings right there.\n- Deleted is red in the sidebar, so it never looks like one more place to keep items.",
+  "pub_date": "2026-12-12T11:58:34.393Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.4.0/Lockwell_1.4.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVEvSkxtK0ZiT2FRNExKU0RwMExDTHFYcmR5c3FTb3pocUlwRy94Um5kVmR4ck9Ebm1mRitRa0lQV3NhejE4UXl4b3I2WmYwVW1rVkdDcmhyUnFVOEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg2ODgyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCkRLTENWNDkwQ2pHOHU4azZQZ2hPMUpRWTErNGh4c0NlbWg5RE4wMTV1VTkrV3dSNE9wdUFTRTFVdzd1R3QvMCsyaEplMHNzeUlLRU1Ubmtja3VvWUN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.4.1/Lockwell_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJ4VW9LakRCbmpvSFhGT1NrMDZHRUdrUlYzam5qSTBaenN1TzNTZGg4Ti9YNFBDcnY4MmRweXpscGhyNngvSXp6cnFick1iWUdWWHYzWkxPUXZXY2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc2NjMyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xCllWcGVkR1NFdEcrSFczczhyREdlNUxwL0FKUTR5alR2dzdXcUg5RFhKa2hub3NpTlBUa1dxdWJWeTZ6YjJrNHNyRnQxNHdCYWVlSHhtdnprckxGTkNRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.4.0/Lockwell_1.4.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVEvSkxtK0ZiT2FRNExKU0RwMExDTHFYcmR5c3FTb3pocUlwRy94Um5kVmR4ck9Ebm1mRitRa0lQV3NhejE4UXl4b3I2WmYwVW1rVkdDcmhyUnFVOEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg2ODgyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCkRLTENWNDkwQ2pHOHU4azZQZ2hPMUpRWTErNGh4c0NlbWg5RE4wMTV1VTkrV3dSNE9wdUFTRTFVdzd1R3QvMCsyaEplMHNzeUlLRU1Ubmtja3VvWUN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.4.1/Lockwell_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJ4VW9LakRCbmpvSFhGT1NrMDZHRUdrUlYzam5qSTBaenN1TzNTZGg4Ti9YNFBDcnY4MmRweXpscGhyNngvSXp6cnFick1iWUdWWHYzWkxPUXZXY2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc2NjMyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xCllWcGVkR1NFdEcrSFczczhyREdlNUxwL0FKUTR5alR2dzdXcUg5RFhKa2hub3NpTlBUa1dxdWJWeTZ6YjJrNHNyRnQxNHdCYWVlSHhtdnprckxGTkNRPT0K"
     }
   }
 }
