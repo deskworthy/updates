@@ -1,15 +1,15 @@
 {
-  "version": "2.3.0",
-  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit outside your files where no scan reaches them and take about 8 GB each. Each shows its size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.",
-  "pub_date": "2026-12-12T19:57:14.924Z",
+  "version": "2.3.1",
+  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit in a system folder no scan reaches and take about 9 GB each. Each shows its real size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.\n- A deleted version leaves the list at once.",
+  "pub_date": "2026-12-12T20:16:12.507Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.0/Kempt_2.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNFS29Oand1U3ZkelM3dVNHYXcyZ3JONTRVWEVGUm5lclZDZXU2OHNTVDN0bVU1L09KM0NZeWswNkxMSUZsbHNRYlNXQlhqOHhpem9vZUozNHRKL0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1MzU0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4wCmcxcUlUbFRESGg4aTBkV1dqNFVJQkhTUEdYNWNSa0c4MTJ6WVI3bHpoMGFzeE9FRGZKZWRJc3Bxdi9nMUhqNTBlMjlLUDNFRndvSFlwblBVSUdsZEN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.1/Kempt_2.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZWSTgreTNqdUwvSG1oaXN4TDFhWnQ0S1AvcVhTa3VPU1dSa3d3NmRkY0tmSnhyQmJFWnJySTJndWJGaFcwRkF4Z0QzV0pVMlg3b1NjTnBIMHNjUWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2NDk0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4xCnA1WkNPeHloWDM0RVFBV2pNNFNPeDNaYmMyY0h3b01GVDI3dkl5ckd0TG0xNCtLRHZTblg5L0h0UmEzMTdROUhhQlAxYTlCUGNjSzhBUW43SU1jSUJnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.0/Kempt_2.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNFS29Oand1U3ZkelM3dVNHYXcyZ3JONTRVWEVGUm5lclZDZXU2OHNTVDN0bVU1L09KM0NZeWswNkxMSUZsbHNRYlNXQlhqOHhpem9vZUozNHRKL0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1MzU0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4wCmcxcUlUbFRESGg4aTBkV1dqNFVJQkhTUEdYNWNSa0c4MTJ6WVI3bHpoMGFzeE9FRGZKZWRJc3Bxdi9nMUhqNTBlMjlLUDNFRndvSFlwblBVSUdsZEN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.1/Kempt_2.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZWSTgreTNqdUwvSG1oaXN4TDFhWnQ0S1AvcVhTa3VPU1dSa3d3NmRkY0tmSnhyQmJFWnJySTJndWJGaFcwRkF4Z0QzV0pVMlg3b1NjTnBIMHNjUWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2NDk0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4xCnA1WkNPeHloWDM0RVFBV2pNNFNPeDNaYmMyY0h3b01GVDI3dkl5ckd0TG0xNCtLRHZTblg5L0h0UmEzMTdROUhhQlAxYTlCUGNjSzhBUW43SU1jSUJnPT0K"
     }
   }
 }
