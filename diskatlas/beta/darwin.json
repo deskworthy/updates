@@ -1,15 +1,15 @@
 {
-  "version": "2.2.1",
-  "notes": "- Projects opens on the tab that holds the most space, so the build output of a project you work on every day, often many gigabytes, is the first thing you see instead of an empty Abandoned tab.\n- DiskAtlas follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
-  "pub_date": "2026-12-07T08:52:59.123Z",
+  "version": "2.3.0",
+  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit outside your files where no scan reaches them and take about 8 GB each. Each shows its size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.",
+  "pub_date": "2026-12-12T20:03:35.515Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.2.1/DiskAtlas_2.2.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVYxY3F0SFp4bjZWNDVDSU5BeEJFVUhFdWRVTFhxL3NoTWhNZlJIdzVlR3JpVTBydkt3UGU4NXp2STE5S2JqZE1wRnZSeWtMMkZpcHRJUm1PSDBSOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMzNTI0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMQpkUUpZbDNyWWZJMGdNd2kzZXVtN09idDdvcCt2dEtOcm9tY0kzWjJ2U2MvYVR1dnhwcXFHVmZOYW54TnpJQ3J0V25XL0I5Vzg5by9veUo2MWRaeFlBdz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.0/DiskAtlas_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM4UHp2ZXA2NVUzUWplV3k2aGQ0bW8ybXQ2QlprZGhyd1VGbXg2MUFEWW9KbWNNYUVReFZDM2RWTWtyTXpvYnUzbUJWbnR6ekJ0VzhHZzBmMGIybmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1NzQ0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMApydCtVVDh3KzhQdmNkZmVFckpkSW9sVHNOT2VsTGRLUUt6ZnlZNHRLdDFiV3dnZ3FvM0oyY0tibHAwSUNnNEFWWC96R3UrZkJxRzB5L3hCUmxMc1lCQT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.2.1/DiskAtlas_2.2.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVYxY3F0SFp4bjZWNDVDSU5BeEJFVUhFdWRVTFhxL3NoTWhNZlJIdzVlR3JpVTBydkt3UGU4NXp2STE5S2JqZE1wRnZSeWtMMkZpcHRJUm1PSDBSOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMzNTI0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMQpkUUpZbDNyWWZJMGdNd2kzZXVtN09idDdvcCt2dEtOcm9tY0kzWjJ2U2MvYVR1dnhwcXFHVmZOYW54TnpJQ3J0V25XL0I5Vzg5by9veUo2MWRaeFlBdz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.0/DiskAtlas_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM4UHp2ZXA2NVUzUWplV3k2aGQ0bW8ybXQ2QlprZGhyd1VGbXg2MUFEWW9KbWNNYUVReFZDM2RWTWtyTXpvYnUzbUJWbnR6ekJ0VzhHZzBmMGIybmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1NzQ0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMApydCtVVDh3KzhQdmNkZmVFckpkSW9sVHNOT2VsTGRLUUt6ZnlZNHRLdDFiV3dnZ3FvM0oyY0tibHAwSUNnNEFWWC96R3UrZkJxRzB5L3hCUmxMc1lCQT09Cg=="
     }
   }
 }

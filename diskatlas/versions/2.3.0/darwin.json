@@ -1,0 +1,15 @@
+{
+  "version": "2.3.0",
+  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit outside your files where no scan reaches them and take about 8 GB each. Each shows its size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.",
+  "pub_date": "2026-12-12T20:03:35.515Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.0/DiskAtlas_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM4UHp2ZXA2NVUzUWplV3k2aGQ0bW8ybXQ2QlprZGhyd1VGbXg2MUFEWW9KbWNNYUVReFZDM2RWTWtyTXpvYnUzbUJWbnR6ekJ0VzhHZzBmMGIybmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1NzQ0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMApydCtVVDh3KzhQdmNkZmVFckpkSW9sVHNOT2VsTGRLUUt6ZnlZNHRLdDFiV3dnZ3FvM0oyY0tibHAwSUNnNEFWWC96R3UrZkJxRzB5L3hCUmxMc1lCQT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.0/DiskAtlas_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM4UHp2ZXA2NVUzUWplV3k2aGQ0bW8ybXQ2QlprZGhyd1VGbXg2MUFEWW9KbWNNYUVReFZDM2RWTWtyTXpvYnUzbUJWbnR6ekJ0VzhHZzBmMGIybmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1NzQ0CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMApydCtVVDh3KzhQdmNkZmVFckpkSW9sVHNOT2VsTGRLUUt6ZnlZNHRLdDFiV3dnZ3FvM0oyY0tibHAwSUNnNEFWWC96R3UrZkJxRzB5L3hCUmxMc1lCQT09Cg=="
+    }
+  }
+}
