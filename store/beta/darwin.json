@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "- Deskworthy follows your Mac's language in English, German, French and Japanese, and shows English for any other language.",
-  "pub_date": "2026-12-07T09:10:01.474Z",
+  "version": "1.0.2",
+  "notes": "- Findigo, Usher, Dockshift and DeskKit show their icons instead of a question mark.",
+  "pub_date": "2026-12-12T12:14:15.844Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.1/Deskworthy_1.0.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVYdVp3ZmRoSi9TK1IzTDc4UjczZnZYVTlZb2p3SmMxWGloczVQemVQSGI1S3l0V0o3dHlmcHFqV0FhQThhY3VTY09QQTI0TG1ueCtCaWJ0MUExN0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0NTM3CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKVXZMYyt5UFVEUjdxWEFvYjFCR0taeElEWWFGa21zQ1MrQ0tIU2NtcW1KNUEwYUhqWUEycGgzWVY4SWRlbkVCY0o4VkZvTUZjVjFsdmhTNHp0MFFTQlE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.2/Deskworthy_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFTRTA0cmtsc0t5b1FCU1dreDFXN1c3QklpMVRlYXcrMlpKWXQyQ2xZdFBnK2JtQjl2bHZxdk9VMDAzY1FkeXJtbytGNy92TlVtRThUelc2M254aUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc3NjAyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKQSt3UTBKYjNKZG1NVU1rM2o1SHlnRlNpS24veFBRN0FuTHVEQ2RzUEppKzRyNDdKM2taVkM0bndVZFAvQ3psSStVdlRWazkrMWUzMzhPeVJSc1ZqQ2c9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.1/Deskworthy_1.0.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVYdVp3ZmRoSi9TK1IzTDc4UjczZnZYVTlZb2p3SmMxWGloczVQemVQSGI1S3l0V0o3dHlmcHFqV0FhQThhY3VTY09QQTI0TG1ueCtCaWJ0MUExN0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM0NTM3CWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKVXZMYyt5UFVEUjdxWEFvYjFCR0taeElEWWFGa21zQ1MrQ0tIU2NtcW1KNUEwYUhqWUEycGgzWVY4SWRlbkVCY0o4VkZvTUZjVjFsdmhTNHp0MFFTQlE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.2/Deskworthy_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFTRTA0cmtsc0t5b1FCU1dreDFXN1c3QklpMVRlYXcrMlpKWXQyQ2xZdFBnK2JtQjl2bHZxdk9VMDAzY1FkeXJtbytGNy92TlVtRThUelc2M254aUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc3NjAyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKQSt3UTBKYjNKZG1NVU1rM2o1SHlnRlNpS24veFBRN0FuTHVEQ2RzUEppKzRyNDdKM2taVkM0bndVZFAvQ3psSStVdlRWazkrMWUzMzhPeVJSc1ZqQ2c9PQo="
     }
   }
 }

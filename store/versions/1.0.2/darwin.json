@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2",
+  "notes": "- Findigo, Usher, Dockshift and DeskKit show their icons instead of a question mark.",
+  "pub_date": "2026-12-12T12:14:15.844Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.2/Deskworthy_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFTRTA0cmtsc0t5b1FCU1dreDFXN1c3QklpMVRlYXcrMlpKWXQyQ2xZdFBnK2JtQjl2bHZxdk9VMDAzY1FkeXJtbytGNy92TlVtRThUelc2M254aUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc3NjAyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKQSt3UTBKYjNKZG1NVU1rM2o1SHlnRlNpS24veFBRN0FuTHVEQ2RzUEppKzRyNDdKM2taVkM0bndVZFAvQ3psSStVdlRWazkrMWUzMzhPeVJSc1ZqQ2c9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.0.2/Deskworthy_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFTRTA0cmtsc0t5b1FCU1dreDFXN1c3QklpMVRlYXcrMlpKWXQyQ2xZdFBnK2JtQjl2bHZxdk9VMDAzY1FkeXJtbytGNy92TlVtRThUelc2M254aUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc3NjAyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKQSt3UTBKYjNKZG1NVU1rM2o1SHlnRlNpS24veFBRN0FuTHVEQ2RzUEppKzRyNDdKM2taVkM0bndVZFAvQ3psSStVdlRWazkrMWUzMzhPeVJSc1ZqQ2c9PQo="
+    }
+  }
+}
