@@ -1,0 +1,15 @@
+{
+  "version": "2.3.0",
+  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit outside your files where no scan reaches them and take about 8 GB each. Each shows its size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.",
+  "pub_date": "2026-12-12T19:57:14.924Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.0/Kempt_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNFS29Oand1U3ZkelM3dVNHYXcyZ3JONTRVWEVGUm5lclZDZXU2OHNTVDN0bVU1L09KM0NZeWswNkxMSUZsbHNRYlNXQlhqOHhpem9vZUozNHRKL0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1MzU0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4wCmcxcUlUbFRESGg4aTBkV1dqNFVJQkhTUEdYNWNSa0c4MTJ6WVI3bHpoMGFzeE9FRGZKZWRJc3Bxdi9nMUhqNTBlMjlLUDNFRndvSFlwblBVSUdsZEN3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.0/Kempt_2.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNFS29Oand1U3ZkelM3dVNHYXcyZ3JONTRVWEVGUm5lclZDZXU2OHNTVDN0bVU1L09KM0NZeWswNkxMSUZsbHNRYlNXQlhqOHhpem9vZUozNHRKL0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA1MzU0CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4wCmcxcUlUbFRESGg4aTBkV1dqNFVJQkhTUEdYNWNSa0c4MTJ6WVI3bHpoMGFzeE9FRGZKZWRJc3Bxdi9nMUhqNTBlMjlLUDNFRndvSFlwblBVSUdsZEN3PT0K"
+    }
+  }
+}
