@@ -1,15 +1,15 @@
 {
-  "version": "1.5.0",
-  "notes": "- Settings has a new Vaults pane in place of Backups. Your vaults stay on this Mac unless you choose a place for them. Pick iCloud Drive, Google Drive, Dropbox, an external drive or any folder, and Lockwell moves your vaults into a Lockwell folder there. Your iPhone and other Macs open that folder and get every vault.\n- Lockwell keeps the last 10 versions of each vault, in a Versions folder inside the Lockwell folder. Each vault in Settings shows when it was saved and how many versions it has, and \"Go back to an earlier version\" puts it back. Your current version is kept first, so going back can be undone.\n- \"Also keep a copy on this Mac\" stores the versions on this Mac too when your vaults live in a cloud folder. It is on unless you turn it off.\n- Google Drive shows the account's email, so two Google accounts on one Mac are easy to tell apart.\n- Use on Another Mac and the \"not backed up in 30 days\" note are gone: choosing a place in Settings, Vaults does both jobs.",
-  "pub_date": "2026-12-13T14:15:50.173Z",
+  "version": "1.5.1",
+  "notes": "- Fixed: in Settings, Vaults, the menu for where your vaults live ran off the right edge of the window, so iCloud Drive, Google Drive and This Mac only were hidden until you scrolled. It now opens fully inside the window.",
+  "pub_date": "2026-12-14T20:52:07.866Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.0/Lockwell_1.5.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJvVmJrZkZzN1B4Y0Q5UjlJeGo4ZUtySS8rQzE3R2hKc0dUaDFKeWFXMnlQcWg2RVpTVzZYcmNwMjJIMGpjVFFWWlhoZHJWOTE5OFppOFlNTmk4V0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcxMjc4CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCndYYUwzblFWdGxiUzBpelk2VFhONDJRRWl6TXh0SERjd0FIUFJJTldidWljdWVXSFFLNWNYRHgrVTdVb3RpTkZyMkh4bmlPWGFYVm00OVZFb2JjekFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.0/Lockwell_1.5.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJvVmJrZkZzN1B4Y0Q5UjlJeGo4ZUtySS8rQzE3R2hKc0dUaDFKeWFXMnlQcWg2RVpTVzZYcmNwMjJIMGpjVFFWWlhoZHJWOTE5OFppOFlNTmk4V0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcxMjc4CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCndYYUwzblFWdGxiUzBpelk2VFhONDJRRWl6TXh0SERjd0FIUFJJTldidWljdWVXSFFLNWNYRHgrVTdVb3RpTkZyMkh4bmlPWGFYVm00OVZFb2JjekFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
     }
   }
 }

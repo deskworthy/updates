@@ -1,0 +1,15 @@
+{
+  "version": "1.5.1",
+  "notes": "- Fixed: in Settings, Vaults, the menu for where your vaults live ran off the right edge of the window, so iCloud Drive, Google Drive and This Mac only were hidden until you scrolled. It now opens fully inside the window.",
+  "pub_date": "2026-12-14T20:52:07.866Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
+    }
+  }
+}
