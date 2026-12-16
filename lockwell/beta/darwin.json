@@ -1,15 +1,15 @@
 {
-  "version": "1.5.1",
-  "notes": "- Fixed: in Settings, Vaults, the menu for where your vaults live ran off the right edge of the window, so iCloud Drive, Google Drive and This Mac only were hidden until you scrolled. It now opens fully inside the window.",
-  "pub_date": "2026-12-14T20:52:07.866Z",
+  "version": "1.5.2",
+  "notes": "- Fixed: a one-time code typed or pasted as a setup key (such as Microsoft's \"abcd efgh ...\" in small letters and groups of four) was saved but no code showed. Lockwell now reads setup keys with spaces, dashes and small letters, and codes you already saved this way show too.\n- As you type or paste a setup key, the editor shows the code right away, so you can type it into the site's confirm box before you save. If the key cannot be read, it says so.\n- Microsoft's own QR code only works in Microsoft Authenticator. Lockwell now says so and tells you to choose \"I want to use a different authenticator app\" on the Microsoft page, which shows a QR code Lockwell can read.\n- Lockwell for Chrome 1.2.0 can add a page's QR code to any login for the same site, or to one you find with the search box, such as a Microsoft login saved under another address.",
+  "pub_date": "2026-12-16T18:27:47.229Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.2/Lockwell_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdINEkvdSt5K1d5TDVqNFpKQWlsSjNqY2VJd1VqMjBhRTRJTWtwWHd2a1kvWThka0VlRXJGVy94Y2FlbzVNYVkyT1JmT21ibU5HRVB3c0oyQmRHTWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ1NTkyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCnNody9YZ1RpYU1EbUFzR01rcGxKalNGbUU5a09xN2lkdktVZ1pON1k1T3NTaStodjlUMnBjUk1iSHljWlJjQmJJbTlKcnppMzFpajJBbEl1M21ZckR3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.1/Lockwell_1.5.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNqQXM0YnlBeENoRE1iU2ZzYjhKaHVsNmNSMytzK2N0bS8zYTF0OVl3YmpPY2I5UE5GWWdheTRzbVM4N3M0RU9uNHRCb3F4Tk1wN3hZVHBGeHkwT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNDU1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4xCmFoM3JBT1FlL0lDYXNPTVJaQ24ydHJ6dUFydlRPUGt0d21UVHhOVUNMTlRITzJSdHIwNzhBTDBnUzFuaDRUQm9rdlpPQnUyc1IyT0RsYzJObWFVR0JnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.2/Lockwell_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdINEkvdSt5K1d5TDVqNFpKQWlsSjNqY2VJd1VqMjBhRTRJTWtwWHd2a1kvWThka0VlRXJGVy94Y2FlbzVNYVkyT1JmT21ibU5HRVB3c0oyQmRHTWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ1NTkyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCnNody9YZ1RpYU1EbUFzR01rcGxKalNGbUU5a09xN2lkdktVZ1pON1k1T3NTaStodjlUMnBjUk1iSHljWlJjQmJJbTlKcnppMzFpajJBbEl1M21ZckR3PT0K"
     }
   }
 }
