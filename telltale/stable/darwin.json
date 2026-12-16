@@ -1,15 +1,15 @@
 {
-  "version": "1.5.2",
-  "notes": "- The free trial now ends on its date even when Telltale stayed open while your Mac slept.",
-  "pub_date": "2026-12-07T07:32:04.182Z",
+  "version": "1.5.3",
+  "notes": "- No more alerts about a waiting Claude Code session while you are already in VS Code or your terminal. On recent macOS, Telltale could not tell which app was in front.\n- Telltale now tells you when Claude Code asks you a question or wants you to approve its plan.\n- Fewer false alerts: in modes where Claude Code never asks for permission, a slow web fetch or tool call no longer counts as waiting for you.",
+  "pub_date": "2026-12-16T20:13:25.161Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.3/Telltale_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNXcTFiQTExSmdYZGQ2ODRPWDVoQS9Yc000b0hGeFgxK0szcDFiTlBKN0diOEM3WkRWQ3A2TTR1T09jMHFBZG01Vjl1c0tGam9TcEc0SHg5Q3NQL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxOTI0CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zClNseVZsa1UxK0cxMloyWklCRU9jM3J4T0dXMUlrdE1MUldMWGJtcGtEZWRZSXJkN0hJb1R1Z0hMNHoramNWMjJwSU5sSDlkcVhDSkJKZzNpUEpnL0FBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.2/Telltale_1.5.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVDaW1pRzA2U2x0SndrYUgyS2FNaUZHMFlhUmpKZUorRTdjUmtOcHNRZ3Jaekl6UlJ1QUlaWnBQTFRvTGRCa2hoZEU1Z3U3VmdIdmZoV1BvNUwraXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MDg1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkpRa0cvTUFVbEZwK0xjcXRlM2VYVGZhYzhVUTZ2Y0xUSFZ1Sy9FcFdGb0hpbTZJa0dxeGdoNTBnSFhoZ2gyNzh2UG51QUJkblpwWnlPT1pVWVlZSUFRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.5.3/Telltale_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNXcTFiQTExSmdYZGQ2ODRPWDVoQS9Yc000b0hGeFgxK0szcDFiTlBKN0diOEM3WkRWQ3A2TTR1T09jMHFBZG01Vjl1c0tGam9TcEc0SHg5Q3NQL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxOTI0CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zClNseVZsa1UxK0cxMloyWklCRU9jM3J4T0dXMUlrdE1MUldMWGJtcGtEZWRZSXJkN0hJb1R1Z0hMNHoramNWMjJwSU5sSDlkcVhDSkJKZzNpUEpnL0FBPT0K"
     }
   }
 }
