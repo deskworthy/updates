@@ -1,0 +1,15 @@
+{
+  "version": "1.5.3",
+  "notes": "- Fixed: when your vault lives in Google Drive, Lockwell for iPhone could lose it after a few saves on the Mac and show \"Couldn't communicate with helper application\". Saving on the Mac now keeps the same file, so the iPhone keeps finding it. If your iPhone already shows that error, remove the vault there and add it again once.\n- Import from notes: a line like \"admin/Pa55/word\" is no longer split silently. It is marked for a look, and \"Keep whole line as one password\" keeps the slash inside the password. \"user / password\" with spaces still splits on its own.\n- Import from notes: each item has \"Merge with…\" to join two items into one, and \"+ Add field\" to add a field the note did not have.\n- Import from notes: the scroll bar no longer covers the edge of the chosen item.",
+  "pub_date": "2026-12-17T09:52:27.896Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.3/Lockwell_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVcrRUlKa05nVFQxamt6alRrbnNxbTdRVDZrTTNXblRDZFNFUTVjaVdRYk9qWGEvMjlVdHBqNXU0OWFVWGtBbGdWb3o3OWM4TlRmekkyc3hoZUlZWFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMDgzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCmpLaEhjbzlEME16M0xJUm1tbW5SLytxb2RKdHlzSS9ITnp4aURwRFV6TFhmcTRBNzBFdXlHcVJEeDZQQUZHODIwYmEvVFNCOVFEbnY0enhJR0x4Y0NBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.3/Lockwell_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVcrRUlKa05nVFQxamt6alRrbnNxbTdRVDZrTTNXblRDZFNFUTVjaVdRYk9qWGEvMjlVdHBqNXU0OWFVWGtBbGdWb3o3OWM4TlRmekkyc3hoZUlZWFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMDgzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCmpLaEhjbzlEME16M0xJUm1tbW5SLytxb2RKdHlzSS9ITnp4aURwRFV6TFhmcTRBNzBFdXlHcVJEeDZQQUZHODIwYmEvVFNCOVFEbnY0enhJR0x4Y0NBPT0K"
+    }
+  }
+}
