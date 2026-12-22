@@ -1,0 +1,15 @@
+{
+  "version": "2.3.2",
+  "notes": "- Without a license, deleting a simulator iOS version now counts toward the 5 items Kempt removes each time it runs.\n- The Network page lists every reason Kempt goes online, in plain words.\n- Window titles no longer sit under the close, minimize and zoom buttons.",
+  "pub_date": "2026-12-22T17:53:31.859Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.2/Kempt_2.3.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlOMStZSWZqUEpHK0x1aEV6UnBhU20zSGtiYmNrRWM0ZGpiMmZIZjJydmlKWVJrMk9uWXc3VG1iT3g0MEJ6V04zWHJBNUZpQlFleG9xYUhhZ3FmQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTQ3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4yCkpPV1dqbytUSy8wbVo3VzZJYUtyMytpM2hDV1ovYVRrYWliNWg0RlFDckY4ZW9PU0tjUkRVNGJ3VExad0ZUbnVqdXUrK1cvNndxcjl1L3VQMnBIWkN3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.2/Kempt_2.3.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlOMStZSWZqUEpHK0x1aEV6UnBhU20zSGtiYmNrRWM0ZGpiMmZIZjJydmlKWVJrMk9uWXc3VG1iT3g0MEJ6V04zWHJBNUZpQlFleG9xYUhhZ3FmQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTQ3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4yCkpPV1dqbytUSy8wbVo3VzZJYUtyMytpM2hDV1ovYVRrYWliNWg0RlFDckY4ZW9PU0tjUkRVNGJ3VExad0ZUbnVqdXUrK1cvNndxcjl1L3VQMnBIWkN3PT0K"
+    }
+  }
+}
