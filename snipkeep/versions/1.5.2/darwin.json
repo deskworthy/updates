@@ -1,0 +1,15 @@
+{
+  "version": "1.5.2",
+  "notes": "- Scrolling capture works in an area as tall as your screen. Its bar sits inside the area there, and it no longer ends up in the shot.\n- When a window closes while you record it, the clip ends with the window still in full view. A moment of what was behind it could show before.",
+  "pub_date": "2026-12-22T22:36:04.956Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.2/Snipkeep_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJuU09kdkpoSkNhZHNYclB5NktiSjRuN0cyQ3NiOHFvU0FCZ1doSnlFNE50ZjRSYkZzZ1dGQWE0SzhwaGRXL3VwVUJKekNHb0g4bE5weWhuQ0pUUHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4OTA0CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkhDakg2eUc5aDA2S3lFQ3BlWDRmdno3ZlZmNk0yVW5GSnNrdlZFTW5xRmFsajNGb29BN29hUzdMZDFQbXFhTmVjcFBNODJVc0JlRml2WVZCeTNSNkF3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.2/Snipkeep_1.5.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJuU09kdkpoSkNhZHNYclB5NktiSjRuN0cyQ3NiOHFvU0FCZ1doSnlFNE50ZjRSYkZzZ1dGQWE0SzhwaGRXL3VwVUJKekNHb0g4bE5weWhuQ0pUUHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4OTA0CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4yCkhDakg2eUc5aDA2S3lFQ3BlWDRmdno3ZlZmNk0yVW5GSnNrdlZFTW5xRmFsajNGb29BN29hUzdMZDFQbXFhTmVjcFBNODJVc0JlRml2WVZCeTNSNkF3PT0K"
+    }
+  }
+}
