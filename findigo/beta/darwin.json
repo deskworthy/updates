@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "- When the free trial ends, Findigo stops shelving new files and asks for a license before Tidy, clean-up, removing duplicates, replacing a file or moving files to the Trash. Search, your shelves, and plain copy, move and rename keep working.\n- When Findigo needs a license, it opens the License screen.\n- The quick panel has rounded glass corners like the Mac's own menus.\n- Reading text in pictures no longer fails the first time after a macOS update.\n- Window titles no longer sit under the close, minimize and zoom buttons.\n- After a trial ends, the License screen shows the current price before you buy.\n- The Network page lists every reason Findigo goes online, in plain words.",
-  "pub_date": "2026-12-22T18:46:11.989Z",
+  "version": "1.0.2",
+  "notes": "- When the free trial ends, Findigo stops shelving new files and asks for a license before Tidy, clean-up, removing duplicates, replacing a file or moving files to the Trash. Search, your shelves, and plain copy, move and rename keep working.\n- When Findigo needs a license, it opens the License screen.\n- The quick panel has rounded glass corners like the Mac's own menus.\n- The first time Findigo reads text in a picture after a macOS update, it waits up to two minutes while your Mac gets text recognition ready.\n- Window titles no longer sit under the close, minimize and zoom buttons.\n- After a trial ends, the License screen shows the current price before you buy.\n- The Network page lists every reason Findigo goes online, in plain words.",
+  "pub_date": "2026-12-22T19:33:59.856Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.0.1/Findigo_1.0.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZHY0haS3NzSzVtbU5OTDN3cGoyR2xld2lpVnRSSkZWU1JIZVRicG1qVmI2d1l4RmppR1BlMmIxbDdHeVpPNHh5STVuZkE0cU9PVW9lY1c3QXMzc1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1MTExCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQkNJWXRFUTRZZ3N5S1NyQVFhNkV5MjRBOVd0MXY0bzhRVVRqMjFTLytGUkdGSStTVk9zVjd2Y1QrV3hhUXkwckk3UjlCUVRwTkREd0tQN0lxdDJ4QUE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.0.2/Findigo_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVc0YWRXdHA1K2FiMXFQZndmaHBQT3JaeU1rcHVrbTA1T20rUG5PTU9WKzlyR3BSclZsakYrTng5RGRjQlIrS0xCRmNlUVNlTHhLdjlvNTI0TVRLS2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY3OTcyCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKUVJhc29RNUpTK3kydHlGU3NQWXpQRDhsSnA1WE9kLzg5eWJudGhEKzdOYXRWTkRzLzluQ3V1WG15MjhyZVp4VDlqeDlhNWhORjIwWEkrQU1sM1NFRGc9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.0.1/Findigo_1.0.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZHY0haS3NzSzVtbU5OTDN3cGoyR2xld2lpVnRSSkZWU1JIZVRicG1qVmI2d1l4RmppR1BlMmIxbDdHeVpPNHh5STVuZkE0cU9PVW9lY1c3QXMzc1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1MTExCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQkNJWXRFUTRZZ3N5S1NyQVFhNkV5MjRBOVd0MXY0bzhRVVRqMjFTLytGUkdGSStTVk9zVjd2Y1QrV3hhUXkwckk3UjlCUVRwTkREd0tQN0lxdDJ4QUE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.0.2/Findigo_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVc0YWRXdHA1K2FiMXFQZndmaHBQT3JaeU1rcHVrbTA1T20rUG5PTU9WKzlyR3BSclZsakYrTng5RGRjQlIrS0xCRmNlUVNlTHhLdjlvNTI0TVRLS2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY3OTcyCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKUVJhc29RNUpTK3kydHlGU3NQWXpQRDhsSnA1WE9kLzg5eWJudGhEKzdOYXRWTkRzLzluQ3V1WG15MjhyZVp4VDlqeDlhNWhORjIwWEkrQU1sM1NFRGc9PQo="
     }
   }
 }
