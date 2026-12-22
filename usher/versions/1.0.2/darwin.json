@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2",
+  "notes": "- The menu bar panel shows which windows Usher leaves alone, and why.\n- When the free trial ends, tiling stops right away and your windows stay where they are. Opening a saved workspace then needs a license.\n- The Network page lists every reason Usher goes online, in plain words.\n- Window titles no longer sit under the close, minimize and zoom buttons.",
+  "pub_date": "2026-12-22T17:38:16.361Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.2/Usher_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNuT2JDeDkyRFRRRFpxeDBlZDF2dGlibUxQbUhxWnlOZWlva2xILzRnNE9sNTVEQnhvWVRZNmQyWlpXUlJIQmJzd1VJTHRMV2dTZXlobXUyTG5XSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxMDMyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnRqQVQyaDN1RXBhS25vZDJBZVNDWWt0bnJEb2NHUUVTZ2E3cFQzZGVHdzV5T1JocU5aakhQZU82K2hMSkxwR015OHdpbnhtQXpseC9ONG9pMnU4ZkNBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.2/Usher_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNuT2JDeDkyRFRRRFpxeDBlZDF2dGlibUxQbUhxWnlOZWlva2xILzRnNE9sNTVEQnhvWVRZNmQyWlpXUlJIQmJzd1VJTHRMV2dTZXlobXUyTG5XSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxMDMyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnRqQVQyaDN1RXBhS25vZDJBZVNDWWt0bnJEb2NHUUVTZ2E3cFQzZGVHdzV5T1JocU5aakhQZU82K2hMSkxwR015OHdpbnhtQXpseC9ONG9pMnU4ZkNBPT0K"
+    }
+  }
+}
