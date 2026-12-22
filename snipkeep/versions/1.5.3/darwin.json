@@ -1,0 +1,15 @@
+{
+  "version": "1.5.3",
+  "notes": "- Share works on a recording. Clicking it closed Snipkeep before; the clip was offered back the next time it opened.\n- Scrolling capture works in an area as tall as your screen. Its bar sits inside the area there, and it no longer ends up in the shot.\n- When a window closes while you record it, the clip ends with the window still in full view. A moment of what was behind it could show before.\n- In the history strip, the first drag or click after you dragged something out was ignored. Each one counts now, also while another app is in front.",
+  "pub_date": "2026-12-22T23:06:39.113Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.3/Snipkeep_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVU4STBmSTVjMGMwZW81WlBYOXB4d01hQ2dRbExLbS9aU2YwY2F5V2lUSXJ0eCtTaTI0UzF6U1lhYXBXNDQ4NzBqbWZmRm14bXRicStmNEtKZFQrWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgwNzMyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCkdDd1BlaWFWTitpWW1ZWkZnMldYdmVZTnBxN3JyUWJqeCt2bVl3c3FzZnY3bjJBVGVaRFB4LzVPQlFnOUcxTHI3V0RCQ0tWWURLYzZSK2ZDd3ZjekFBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.3/Snipkeep_1.5.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVU4STBmSTVjMGMwZW81WlBYOXB4d01hQ2dRbExLbS9aU2YwY2F5V2lUSXJ0eCtTaTI0UzF6U1lhYXBXNDQ4NzBqbWZmRm14bXRicStmNEtKZFQrWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgwNzMyCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCkdDd1BlaWFWTitpWW1ZWkZnMldYdmVZTnBxN3JyUWJqeCt2bVl3c3FzZnY3bjJBVGVaRFB4LzVPQlFnOUcxTHI3V0RCQ0tWWURLYzZSK2ZDd3ZjekFBPT0K"
+    }
+  }
+}
