@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "- Scrolling capture: select an area, press Scrolling capture under it, and scroll. Snipkeep joins everything that passes through the area into one tall screenshot, up to 20,000 pixels, which you can copy, save or share as usual. If you scroll too fast, it asks you to scroll back up a little.",
-  "pub_date": "2026-12-10T10:36:42.528Z",
+  "version": "1.4.0",
+  "notes": "- You can now mark up a scrolling capture with every tool, including arrows, text, blur and stamps.\n- The history strip shows each shot in its own shape with sharper thumbnails. Drag its background to move it, and it opens there next time.\n- Drag a shot from the history strip into any app.\n- The Network page lists every reason Snipkeep goes online, in plain words.",
+  "pub_date": "2026-12-22T19:09:12.092Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.3.0/Snipkeep_1.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVUrVE5QbGxPdm1ld0hvNWJ5bnQxbUlCWmdDL0lmbVpoWmFPN0pFdlN5ZThocjZyVVJuTDNDSTNVYTNWUThXTzJWUVMyLzZCdGVFdEthUTBySk9HbGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4OTQ3CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCjB6L1lQT1B5OE9nbk1pQVdFL1VoWnVPS3gwQStrUStGMWM3SkhFOWJzUE9yUkY5M3Nzd1YvMmhyeExBaTF5VVhZWVZMZ1YyLy9lU0pPUDUvT1duMEJnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.0/Snipkeep_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVgzeisvcDM4MnN2MjlMOWNMOW8zMDZXQ0dCUENqZ3V3NytpSEh6ekxIdXJVU0thdUplUmlPeUpLYWJLUUxIRitLa0c5NXJGMEZvQUxGQmtHS25kMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2NDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCkhPWUNnZmZZL1VqNStSUUpTcW1ZNGJ4ZkVYa3gxbDZKUUIwSm94ZmVFbHhTQkY4VGNldkNLNlVrc0JNcEVXMjJmVE1aQU5LOER6Zm5vYUNvb1VDTEFnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.3.0/Snipkeep_1.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVUrVE5QbGxPdm1ld0hvNWJ5bnQxbUlCWmdDL0lmbVpoWmFPN0pFdlN5ZThocjZyVVJuTDNDSTNVYTNWUThXTzJWUVMyLzZCdGVFdEthUTBySk9HbGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4OTQ3CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCjB6L1lQT1B5OE9nbk1pQVdFL1VoWnVPS3gwQStrUStGMWM3SkhFOWJzUE9yUkY5M3Nzd1YvMmhyeExBaTF5VVhZWVZMZ1YyLy9lU0pPUDUvT1duMEJnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.0/Snipkeep_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVgzeisvcDM4MnN2MjlMOWNMOW8zMDZXQ0dCUENqZ3V3NytpSEh6ekxIdXJVU0thdUplUmlPeUpLYWJLUUxIRitLa0c5NXJGMEZvQUxGQmtHS25kMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2NDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCkhPWUNnZmZZL1VqNStSUUpTcW1ZNGJ4ZkVYa3gxbDZKUUIwSm94ZmVFbHhTQkY4VGNldkNLNlVrc0JNcEVXMjJmVE1aQU5LOER6Zm5vYUNvb1VDTEFnPT0K"
     }
   }
 }
