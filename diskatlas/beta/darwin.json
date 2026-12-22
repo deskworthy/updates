@@ -1,15 +1,15 @@
 {
-  "version": "2.3.1",
-  "notes": "- Developer now shows Xcode's simulator iOS versions, which sit in a system folder no scan reaches and take about 9 GB each. Each shows its real size and when you last used it, or that a newer version is installed, and deletes on its own after you confirm. Xcode can download one again in Settings, Components.\n- A deleted version leaves the list at once.",
-  "pub_date": "2026-12-12T20:22:39.272Z",
+  "version": "2.3.2",
+  "notes": "- Without a license, deleting a simulator iOS version or clearing what a deleted app left behind now counts toward the 5 items DiskAtlas removes each time it runs.\n- The Network page lists every reason DiskAtlas goes online, in plain words.\n- Window titles no longer sit under the close, minimize and zoom buttons.",
+  "pub_date": "2026-12-22T17:59:59.499Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.1/DiskAtlas_2.3.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpHanRjUG1NM2Q0RndRME5VcXVsSzJrb0ZBb0thQTA3dXhVL1luSUJlZHM4cjh1T3lqOFpocUxTR1Y2S1REWmtzQm9zSlNMVTVnQ3hNZ05jdXhkQ1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2ODgzCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMQphOFpUUXJLZnhHWFhQNERhNjBIbE5rRVhob2djVnd4M0MzQVRKS3VTUkg3SUs3UjQvQm9iUWdtWWZoVVp3cWd2aHkzb2xLRHRSVkdzZzV2MlpTQ3pEQT09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.2/DiskAtlas_2.3.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNBYmozWkVsUldRaUV5aWJMeFlxVXFUUmtWRFdhY3NHeDdrQmp6K3NBTmdiNlMrMkhTTm9ZUTJ2clFRZEIzRFE3a1hBdHlKTVpGMHJDWnhwK3R2U2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYyMzQyCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMgpIYzdYQ0Zac2NIcXdsZ2d0UHZmWDFIenhSay83WkVGMld4elZvN3IyT0VmWHpySFdyY3VxWGcwQWJCRkIvaDM1Skx3Szc1bmdIWTNQcGFUNWlUYnNEQT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.1/DiskAtlas_2.3.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpHanRjUG1NM2Q0RndRME5VcXVsSzJrb0ZBb0thQTA3dXhVL1luSUJlZHM4cjh1T3lqOFpocUxTR1Y2S1REWmtzQm9zSlNMVTVnQ3hNZ05jdXhkQ1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA2ODgzCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMQphOFpUUXJLZnhHWFhQNERhNjBIbE5rRVhob2djVnd4M0MzQVRKS3VTUkg3SUs3UjQvQm9iUWdtWWZoVVp3cWd2aHkzb2xLRHRSVkdzZzV2MlpTQ3pEQT09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.3.2/DiskAtlas_2.3.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNBYmozWkVsUldRaUV5aWJMeFlxVXFUUmtWRFdhY3NHeDdrQmp6K3NBTmdiNlMrMkhTTm9ZUTJ2clFRZEIzRFE3a1hBdHlKTVpGMHJDWnhwK3R2U2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYyMzQyCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMgpIYzdYQ0Zac2NIcXdsZ2d0UHZmWDFIenhSay83WkVGMld4elZvN3IyT0VmWHpySFdyY3VxWGcwQWJCRkIvaDM1Skx3Szc1bmdIWTNQcGFUNWlUYnNEQT09Cg=="
     }
   }
 }
