@@ -1,15 +1,15 @@
 {
-  "version": "1.4.1",
-  "notes": "- You can now mark up a scrolling capture with every tool, including arrows, text, blur and stamps.\n- The history strip is a rounded glass panel and shows each shot in its own shape, with sharper thumbnails. Drag its background to move it, and it opens there next time.\n- Drag a shot from the history strip into any app.\n- The Network page lists every reason Snipkeep goes online, in plain words.",
-  "pub_date": "2026-12-22T20:09:26.155Z",
+  "version": "1.5.0",
+  "notes": "- Record your screen: select an area, a window or a whole display, then press Record under it. A clip can be up to 5 minutes long. Recording needs macOS 15 or later; everything else works on the same Macs as before.\n- Add computer sound, your microphone, a ring on every click and the keys you press. Each is a switch, and what you choose is remembered.\n- Pause and carry on without a gap in the clip. The menu bar shows the time, and a click on it stops.\n- After Stop, trim the clip to a tenth of a second, choose MP4 or a GIF of up to 30 seconds, and copy, save, share or drag it into any app.\n- Clips you keep appear in the history strip and the menu bar list next to your screenshots. Press Space on one to trim it again.\n- If your Mac shuts down while you record, Snipkeep offers what was recorded the next time it opens.\n- Settings has a new Recording page: a shortcut for Record, the countdown, 30 or 60 frames a second, and how much space clips may take in history. A screenshot is never removed to make room for a clip.\n- Nothing is uploaded. Snipkeep hears the microphone and reads keys only when you turn them on for a recording.\n- You can now mark up a scrolling capture with every tool, including arrows, text, blur and stamps.\n- The history strip is a rounded glass panel and shows each shot in its own shape, with sharper thumbnails. Drag its background to move it, and it opens there next time.\n- Drag a shot from the history strip into any app.\n- The Network page lists every reason Snipkeep goes online, in plain words.",
+  "pub_date": "2026-12-22T21:25:09.768Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.1/Snipkeep_1.4.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVmZWovQjZmZGFHVU80MjBNcFd2S2FVYldmdXUwczdqOVEyeXNpWW5iQUNma2tITzhKSE9pc0hNVmtyVTNvUVJ3K1craHZKMDRxSTljQ2dvNXJhWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xClZjV2V0TndWYzZvMExxMXZRUG01S1RYRWttb1k1R1dWaGUreXdIckFkR09VRHRPTkROY3pZakhraldpMHVYQ204UGJ4MGpqOHhhOExiVjl0MlBrcUFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.0/Snipkeep_1.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVkxeitLNy83c1g5R2lhNlFDM3gyWUptaVIzY2piS1F1UGRXVlkzR0tKTzkrWnVnQmRzYVhPMUpXek9IMExia090S0p4NlJxSlk4NWNpM1Q1S0lnZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc0NjM5CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCnk0THl4SzExdmJITmRhcTdNZDkwYW9PQzNXd3V0Z1pIdzBSc0QxaW54YjJwRm94K0RiZFRRQU0yb0dFZ2srMTFUOFEvZzMxNUcvdnRnVjJ4dGFJWUFnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.1/Snipkeep_1.4.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVmZWovQjZmZGFHVU80MjBNcFd2S2FVYldmdXUwczdqOVEyeXNpWW5iQUNma2tITzhKSE9pc0hNVmtyVTNvUVJ3K1craHZKMDRxSTljQ2dvNXJhWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xClZjV2V0TndWYzZvMExxMXZRUG01S1RYRWttb1k1R1dWaGUreXdIckFkR09VRHRPTkROY3pZakhraldpMHVYQ204UGJ4MGpqOHhhOExiVjl0MlBrcUFBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.5.0/Snipkeep_1.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVkxeitLNy83c1g5R2lhNlFDM3gyWUptaVIzY2piS1F1UGRXVlkzR0tKTzkrWnVnQmRzYVhPMUpXek9IMExia090S0p4NlJxSlk4NWNpM1Q1S0lnZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc0NjM5CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4wCnk0THl4SzExdmJITmRhcTdNZDkwYW9PQzNXd3V0Z1pIdzBSc0QxaW54YjJwRm94K0RiZFRRQU0yb0dFZ2srMTFUOFEvZzMxNUcvdnRnVjJ4dGFJWUFnPT0K"
     }
   }
 }
