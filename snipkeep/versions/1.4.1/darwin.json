@@ -1,0 +1,15 @@
+{
+  "version": "1.4.1",
+  "notes": "- You can now mark up a scrolling capture with every tool, including arrows, text, blur and stamps.\n- The history strip is a rounded glass panel and shows each shot in its own shape, with sharper thumbnails. Drag its background to move it, and it opens there next time.\n- Drag a shot from the history strip into any app.\n- The Network page lists every reason Snipkeep goes online, in plain words.",
+  "pub_date": "2026-12-22T20:09:26.155Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.1/Snipkeep_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVmZWovQjZmZGFHVU80MjBNcFd2S2FVYldmdXUwczdqOVEyeXNpWW5iQUNma2tITzhKSE9pc0hNVmtyVTNvUVJ3K1craHZKMDRxSTljQ2dvNXJhWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xClZjV2V0TndWYzZvMExxMXZRUG01S1RYRWttb1k1R1dWaGUreXdIckFkR09VRHRPTkROY3pZakhraldpMHVYQ204UGJ4MGpqOHhhOExiVjl0MlBrcUFBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.4.1/Snipkeep_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVmZWovQjZmZGFHVU80MjBNcFd2S2FVYldmdXUwczdqOVEyeXNpWW5iQUNma2tITzhKSE9pc0hNVmtyVTNvUVJ3K1craHZKMDRxSTljQ2dvNXJhWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMDgxCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xClZjV2V0TndWYzZvMExxMXZRUG01S1RYRWttb1k1R1dWaGUreXdIckFkR09VRHRPTkROY3pZakhraldpMHVYQ204UGJ4MGpqOHhhOExiVjl0MlBrcUFBPT0K"
+    }
+  }
+}
