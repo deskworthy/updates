@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2",
+  "notes": "- Windows such as Export and New map from a template open without a blue outline on their main button. Return still presses it.\n- While presenting, drag or scroll to move the map, and press the Up arrow to go to the topic above. The next step brings the map back into place.",
+  "pub_date": "2026-12-23T19:25:47.338Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.2/Mapling_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVh1cUpqVFRUSFlWUDk3b1NQR1dhTTAvWG14RTFyYlFvTmZkekptODRmdis5Y0k2eXZSbWtaNUN3Yk42V1d2em56b3BxRWFmSUMyZG1XMmx1ak9TTHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUzODg0CWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKbXA2WGtFRTRDb0Z6aHdjZmNvMDM3Z1NYMGpxVmZNeTh0YXk4N3lIMkdvcWdISDhGUXQ4MzNDZjA4bUF2WWtTd2JWWXFxMDlXZFdkTGZ3WFNsbm9KRGc9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.2/Mapling_1.0.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVh1cUpqVFRUSFlWUDk3b1NQR1dhTTAvWG14RTFyYlFvTmZkekptODRmdis5Y0k2eXZSbWtaNUN3Yk42V1d2em56b3BxRWFmSUMyZG1XMmx1ak9TTHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUzODg0CWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjIKbXA2WGtFRTRDb0Z6aHdjZmNvMDM3Z1NYMGpxVmZNeTh0YXk4N3lIMkdvcWdISDhGUXQ4MzNDZjA4bUF2WWtTd2JWWXFxMDlXZFdkTGZ3WFNsbm9KRGc9PQo="
+    }
+  }
+}
