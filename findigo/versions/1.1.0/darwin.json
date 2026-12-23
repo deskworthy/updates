@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- Settings opens as a panel over Findigo, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The list view shows a folder's size in full. The number of items used to push it out of the column.\n- Two panes fit in the smallest window, with the open folder's name in view.\n- In German, French and Japanese, sizes and dates follow the app's language, and messages about files and folders are translated.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T16:26:08.377Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.0/Findigo_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRTaWRjbnBJb00rWmlNV1UyWXNSU25YT1F0MWdRS3lOeldEVU5yeTBBUXlxV2ZVWXY0Y2RPUVg3dDJPTThBdThqL3Q5aHlIdmdxbkpsdFN5Rzc0c0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMTAyCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZDV2Z2w3cFZWNEtud2dYcG1ucXRRWGJWK01jVkpoU2JIRTFDSm5iY3B5emJZaGxkZkk2c1FhUURsZjRtL29zc3hjSWcrSXBIZnFCZitwMnRBZEZHQUE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.0/Findigo_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRTaWRjbnBJb00rWmlNV1UyWXNSU25YT1F0MWdRS3lOeldEVU5yeTBBUXlxV2ZVWXY0Y2RPUVg3dDJPTThBdThqL3Q5aHlIdmdxbkpsdFN5Rzc0c0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzMTAyCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZDV2Z2w3cFZWNEtud2dYcG1ucXRRWGJWK01jVkpoU2JIRTFDSm5iY3B5emJZaGxkZkk2c1FhUURsZjRtL29zc3hjSWcrSXBIZnFCZitwMnRBZEZHQUE9PQo="
+    }
+  }
+}
