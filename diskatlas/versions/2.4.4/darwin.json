@@ -1,0 +1,15 @@
+{
+  "version": "2.4.4",
+  "notes": "- In the smallest window you can scroll to your projects again. The tabs above them filled the page.",
+  "pub_date": "2026-12-23T22:04:43.076Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.4/DiskAtlas_2.4.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpNcFZqMTgwQkg0c3RjVitMQVlyUzEwUHE2dGh0WnlDcjNWdGVseU9pTTk3UngvejRudTdRc3JUVlZLWWVHTGVlUWQzalNwWUJoMFl5ajlVdFgxd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNDI1CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuNApoSVd0U2djUmV1RGo5WnNXV01qdFBudkRHblo1VzBsQjMrcG5EZGJ3ektmV09DOGRNWmh1NDNncVZSTjJtSVBNQWY5eXFJU0ZlcytWamYvN3c3RVRBZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.4/DiskAtlas_2.4.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpNcFZqMTgwQkg0c3RjVitMQVlyUzEwUHE2dGh0WnlDcjNWdGVseU9pTTk3UngvejRudTdRc3JUVlZLWWVHTGVlUWQzalNwWUJoMFl5ajlVdFgxd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNDI1CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuNApoSVd0U2djUmV1RGo5WnNXV01qdFBudkRHblo1VzBsQjMrcG5EZGJ3ektmV09DOGRNWmh1NDNncVZSTjJtSVBNQWY5eXFJU0ZlcytWamYvN3c3RVRBZz09Cg=="
+    }
+  }
+}
