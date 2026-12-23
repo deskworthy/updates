@@ -1,0 +1,15 @@
+{
+  "version": "1.6.0",
+  "notes": "- Settings opens as a panel over Telltale, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- In a narrow window, the Apps list keeps app names readable while an app is open beside it.\n- While charging, the menu bar panel says how long until the battery is full. It used to show that time as time left.\n- Alerts, the Apps list, earbud batteries and drive health are fully translated into German, French and Japanese, and so are the notifications.",
+  "pub_date": "2026-12-23T14:28:12.440Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.6.0/Telltale_1.6.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdQOVk5LzlQckQ4c1NWR2lISWN4cXRJZVVCUThrcUw1VUlzbDhHSWswZGh4S2xRWVRGaENKM0FLaVNzcDBhOWNOcnBBMlQzYkpBMnYyY1pBRzJsS3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2MDI1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wCmp4SXVaZllXRmV4OUw0UnNZSlFWajVjeFZDeUFhNjNhZkE1bEdIUktwS2FNZVQ4c2t5Sjd4TVBzU0o3eEdkYmlzUlp6UUMyVGNHYU1oK0R3MFNESEJBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.6.0/Telltale_1.6.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdQOVk5LzlQckQ4c1NWR2lISWN4cXRJZVVCUThrcUw1VUlzbDhHSWswZGh4S2xRWVRGaENKM0FLaVNzcDBhOWNOcnBBMlQzYkpBMnYyY1pBRzJsS3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2MDI1CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wCmp4SXVaZllXRmV4OUw0UnNZSlFWajVjeFZDeUFhNjNhZkE1bEdIUktwS2FNZVQ4c2t5Sjd4TVBzU0o3eEdkYmlzUlp6UUMyVGNHYU1oK0R3MFNESEJBPT0K"
+    }
+  }
+}
