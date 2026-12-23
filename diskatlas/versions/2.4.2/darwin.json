@@ -1,0 +1,15 @@
+{
+  "version": "2.4.2",
+  "notes": "- The menu bar panel shows today's numbers each time you open it. After a new scan or an emptied Trash it could keep the old amounts until DiskAtlas was opened again.\n- Your cleanup lists the largest items first.\n- After a scan, what can go safely is in your cleanup again, with the amount you can free on the first page. It used to say \"Nothing is left that can go safely\", or show 0 B, when there were gigabytes to clear.\n- Right after a scan, the list of everything DiskAtlas found says it is still working. It used to say for a few seconds that nothing was found.\n- The totals count only what can go. Files already gone since the scan, or that macOS never lets go, are no longer offered.\n- The menu bar panel no longer counts simulator devices as safe to clear.\n- When your own files are in a cleanup, DiskAtlas asks one short question. The list scrolls by itself and the buttons stay in view.\n- Settings opens as a panel over DiskAtlas, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- With the cleanup tray open in a small window, every row under \"Everything DiskAtlas found\" shows its name again.\n- The three Projects tabs stack in a small window, so you can read them.\n- The line under the headline no longer shows a negative size.\n- German and French said the name of a keyboard key where they meant Delete.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
+  "pub_date": "2026-12-23T20:20:20.599Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.2/DiskAtlas_2.4.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRwZS9pTHp2TEFTWk9pck83QnVKVmxvQlhLOHZnQWo0VmUyaS9MVjhwUFpteFA1aUlKdXlnNDR4U3R2NktMS0VlWm50SUZaZ0JEYVhMS1ZUMVRub3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU3MTYzCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuMgp0eC8wY0tNbEhhbk9jYXZpbUdtZm02NDR1N0UxVWdJL1NMZGpZaWFFa0hmNlZNaytDaCtEV04rTGR2VUZqbU00TkN6UXRrelJQSC9QNDJBRXl5bjhEUT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.2/DiskAtlas_2.4.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRwZS9pTHp2TEFTWk9pck83QnVKVmxvQlhLOHZnQWo0VmUyaS9MVjhwUFpteFA1aUlKdXlnNDR4U3R2NktMS0VlWm50SUZaZ0JEYVhMS1ZUMVRub3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU3MTYzCWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuMgp0eC8wY0tNbEhhbk9jYXZpbUdtZm02NDR1N0UxVWdJL1NMZGpZaWFFa0hmNlZNaytDaCtEV04rTGR2VUZqbU00TkN6UXRrelJQSC9QNDJBRXl5bjhEUT09Cg=="
+    }
+  }
+}
