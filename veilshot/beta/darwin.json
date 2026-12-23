@@ -1,15 +1,15 @@
 {
-  "version": "1.3.2",
-  "notes": "- Window titles no longer sit under the close, minimize and zoom buttons.\n- The Hide panel is more compact and fits the window at its default size.\n- Suggestions are numbered per kind, such as Email 1 and Email 2.\n- The first search for sensitive content after a macOS update waits up to two minutes while your Mac gets text recognition ready. If VeilShot still says it is unavailable, search again.\n- After a trial ends, the License screen shows the current price before you buy.\n- The Network page lists every reason VeilShot goes online, in plain words.",
-  "pub_date": "2026-12-22T18:26:26.689Z",
+  "version": "1.4.0",
+  "notes": "- Settings opens as a panel over VeilShot, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The tips on Undo, Redo, Share and Close are translated into German, French and Japanese.\n- The keyboard help names the keys on your Mac, such as Option.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T16:33:24.271Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.3.2/VeilShot_1.3.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZIRWUrSlZEdUkvdndpSklRYmplY3FTK3QxN2lMazRuOUh0elB0WHRtMzVNaUE4bjFwK20rVkVoMDVuWWZ0M1FOQlg0MzZFY2syb1NVZ3IwWE1mYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzOTE5CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4yCk5nbmxMTG5EbWE3SmhzNkYwU0tWN0NqY2UxZ0RybDZBcE5HZDNyZHlaa1BRODV1Y2NDSkg1SDMxbm5xSTEyNHVZYWk3NzVwZDZ5dzJNWEk0WDlpU0F3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.4.0/VeilShot_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZSazA0RllKSkFDdzFLdkNpb1IvUklTcTJLeHhhZ1Q5dkJGS2lYSUVhT3JNWGdwUFFVSXpDb0c5WGFVUDBkMk5mUGt4S3llS1ZhSXJWQlpyVDgxNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTQ3CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCnlPcmxyUWk4em52aUcyaW9zdkpRelhJb0pzdFZnUG5vOXN1RjBHdWUxNlJ1SGM4NmE0VzRLdVJRYS9qUVd2SldpdkhSVjdBak9MaVhVRzQ0Ny9VK0NRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.3.2/VeilShot_1.3.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZIRWUrSlZEdUkvdndpSklRYmplY3FTK3QxN2lMazRuOUh0elB0WHRtMzVNaUE4bjFwK20rVkVoMDVuWWZ0M1FOQlg0MzZFY2syb1NVZ3IwWE1mYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzOTE5CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4yCk5nbmxMTG5EbWE3SmhzNkYwU0tWN0NqY2UxZ0RybDZBcE5HZDNyZHlaa1BRODV1Y2NDSkg1SDMxbm5xSTEyNHVZYWk3NzVwZDZ5dzJNWEk0WDlpU0F3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.4.0/VeilShot_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZSazA0RllKSkFDdzFLdkNpb1IvUklTcTJLeHhhZ1Q5dkJGS2lYSUVhT3JNWGdwUFFVSXpDb0c5WGFVUDBkMk5mUGt4S3llS1ZhSXJWQlpyVDgxNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTQ3CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCnlPcmxyUWk4em52aUcyaW9zdkpRelhJb0pzdFZnUG5vOXN1RjBHdWUxNlJ1SGM4NmE0VzRLdVJRYS9qUVd2SldpdkhSVjdBak9MaVhVRzQ0Ny9VK0NRPT0K"
     }
   }
 }

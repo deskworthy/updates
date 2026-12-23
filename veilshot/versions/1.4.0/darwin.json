@@ -1,0 +1,15 @@
+{
+  "version": "1.4.0",
+  "notes": "- Settings opens as a panel over VeilShot, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The tips on Undo, Redo, Share and Close are translated into German, French and Japanese.\n- The keyboard help names the keys on your Mac, such as Option.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T16:33:24.271Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.4.0/VeilShot_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZSazA0RllKSkFDdzFLdkNpb1IvUklTcTJLeHhhZ1Q5dkJGS2lYSUVhT3JNWGdwUFFVSXpDb0c5WGFVUDBkMk5mUGt4S3llS1ZhSXJWQlpyVDgxNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTQ3CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCnlPcmxyUWk4em52aUcyaW9zdkpRelhJb0pzdFZnUG5vOXN1RjBHdWUxNlJ1SGM4NmE0VzRLdVJRYS9qUVd2SldpdkhSVjdBak9MaVhVRzQ0Ny9VK0NRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/veilshot-v1.4.0/VeilShot_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZSazA0RllKSkFDdzFLdkNpb1IvUklTcTJLeHhhZ1Q5dkJGS2lYSUVhT3JNWGdwUFFVSXpDb0c5WGFVUDBkMk5mUGt4S3llS1ZhSXJWQlpyVDgxNFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTQ3CWZpbGU6VmVpbFNob3QuYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wCnlPcmxyUWk4em52aUcyaW9zdkpRelhJb0pzdFZnUG5vOXN1RjBHdWUxNlJ1SGM4NmE0VzRLdVJRYS9qUVd2SldpdkhSVjdBak9MaVhVRzQ0Ny9VK0NRPT0K"
+    }
+  }
+}
