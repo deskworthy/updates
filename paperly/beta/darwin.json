@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "notes": "- Window titles no longer sit under the close, minimize and zoom buttons.\n- After a trial ends, the License screen shows the current price before you buy.\n- The Network page lists every reason Paperly goes online, in plain words.",
-  "pub_date": "2026-12-22T18:59:39.822Z",
+  "version": "1.2.0",
+  "notes": "- Settings opens as a panel over Paperly, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- Error messages, such as a wrong password or a failed save, are translated into German, French and Japanese.\n- Add files and Split become icons in a small window. Split was cut off in German.\n- The Appearance choices in Settings follow your language.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T17:04:03.882Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.1.1/Paperly_1.1.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVDVnY3Wi9jOUxyUDcxdUN3TnZsaFduLzlKVFB4a2Q4alI0aHNrWkRlSUdiNW1sRTBwUGh3T0RrZlRGVFBVd0M2SmVDbjZVQ3RQN0MyUVBxYXZibkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1OTA4CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjEKeDB5NkhpMW56aVdIVDhzYW9MWEloN3gxOFZUVzhyU3AvNFZya1pCcDZvaTFtc1Y5c2kzc25GblVjdGxYbDJmN0Rzbjk2Qm1JODhYNUQ4a015U0d5Qnc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.2.0/Paperly_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJWZ29kWFNjU3pzOFlhNVg0N3F0SzBaVVN0Rk80eFVsZGltU2pvVlExTVoyVDR1ZWZwVnZnZXZHSlNYWXk0enZlcTRaK2FWMmJuckUzdWlWVXh1L0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MzY5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKMFhVblBPN2t4cGFmZmx3NjU4bzAveTMvQjBWVmVpemRsbXFxL25xdnZFdlRqM1p4dnRVS2I1cUU5M29Rd0JGYmJVQk45dE84M3N5QldtbnFxQzlQQVE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.1.1/Paperly_1.1.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVVDVnY3Wi9jOUxyUDcxdUN3TnZsaFduLzlKVFB4a2Q4alI0aHNrWkRlSUdiNW1sRTBwUGh3T0RrZlRGVFBVd0M2SmVDbjZVQ3RQN0MyUVBxYXZibkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1OTA4CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjEKeDB5NkhpMW56aVdIVDhzYW9MWEloN3gxOFZUVzhyU3AvNFZya1pCcDZvaTFtc1Y5c2kzc25GblVjdGxYbDJmN0Rzbjk2Qm1JODhYNUQ4a015U0d5Qnc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/paperly-v1.2.0/Paperly_1.2.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJWZ29kWFNjU3pzOFlhNVg0N3F0SzBaVVN0Rk80eFVsZGltU2pvVlExTVoyVDR1ZWZwVnZnZXZHSlNYWXk0enZlcTRaK2FWMmJuckUzdWlWVXh1L0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MzY5CWZpbGU6UGFwZXJseS5hcHAudGFyLmd6CXZlcnNpb246MS4yLjAKMFhVblBPN2t4cGFmZmx3NjU4bzAveTMvQjBWVmVpemRsbXFxL25xdnZFdlRqM1p4dnRVS2I1cUU5M29Rd0JGYmJVQk45dE84M3N5QldtbnFxQzlQQVE9PQo="
     }
   }
 }
