@@ -1,0 +1,15 @@
+{
+  "version": "1.6.1",
+  "notes": "- Undo, Redo, Share and Close in the capture toolbar follow the language you chose.\n- Hints about the share folder point to General in Settings, where it is now.",
+  "pub_date": "2026-12-23T09:16:50.892Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.1/Snipkeep_1.6.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVQrVWhHOVBSTm41WU5lRlpYZk41aDhLZytwbE5CRTRvNFdDY1FWdVFIeWljd21VZXA2UVcvbjArUXBtcVVTZnhLa05UdVpqU29uMEorTHI5UDVRbWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3MzUwCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4xCldZT1lMSksyU3hZbDVJaGd2UlNFSmpuTDZ4OTFwcnh0aHhHcHNJRkVMdS9iREtKWEpSQmpuWmhGLzM0SkpuWFRHb2ZpWks2cWtieDJuYTQ2eklneUFnPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.1/Snipkeep_1.6.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVQrVWhHOVBSTm41WU5lRlpYZk41aDhLZytwbE5CRTRvNFdDY1FWdVFIeWljd21VZXA2UVcvbjArUXBtcVVTZnhLa05UdVpqU29uMEorTHI5UDVRbWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3MzUwCWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4xCldZT1lMSksyU3hZbDVJaGd2UlNFSmpuTDZ4OTFwcnh0aHhHcHNJRkVMdS9iREtKWEpSQmpuWmhGLzM0SkpuWFRHb2ZpWks2cWtieDJuYTQ2eklneUFnPT0K"
+    }
+  }
+}
