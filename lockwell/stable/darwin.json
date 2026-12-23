@@ -1,15 +1,15 @@
 {
-  "version": "1.5.3",
-  "notes": "- Fixed: when your vault lives in Google Drive, Lockwell for iPhone could lose it after a few saves on the Mac and show \"Couldn't communicate with helper application\". Saving on the Mac now keeps the same file, so the iPhone keeps finding it. If your iPhone already shows that error, remove the vault there and add it again once.\n- Import from notes: a line like \"admin/Pa55/word\" is no longer split silently. It is marked for a look, and \"Keep whole line as one password\" keeps the slash inside the password. \"user / password\" with spaces still splits on its own.\n- Import from notes: each item has \"Merge with…\" to join two items into one, and \"+ Add field\" to add a field the note did not have.\n- Import from notes: the scroll bar no longer covers the edge of the chosen item.",
-  "pub_date": "2026-12-17T09:52:27.896Z",
+  "version": "1.6.2",
+  "notes": "- Usernames, passwords and notes are saved exactly as you type them. macOS turned two hyphens into a long dash, straight quotes into curly ones, and could correct a word when you pressed Return.\n- Quick add in the Panel saves again. A vault unlocked after Lockwell started was not seen, so a new item or password went nowhere and nothing said so.\n- The Panel's list shows an item you just added, and drops one you deleted, at once.\n- An error from going back to an earlier version no longer shows for another vault.\n- Settings opens as a panel over Lockwell, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- Import from notes and the item editor: the name box keeps its room in a small window. It could shrink until you could not read the name.\n- The reason an imported note needs a look now shows in your language.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T18:57:08.069Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.3/Lockwell_1.5.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVcrRUlKa05nVFQxamt6alRrbnNxbTdRVDZrTTNXblRDZFNFUTVjaVdRYk9qWGEvMjlVdHBqNXU0OWFVWGtBbGdWb3o3OWM4TlRmekkyc3hoZUlZWFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMDgzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCmpLaEhjbzlEME16M0xJUm1tbW5SLytxb2RKdHlzSS9ITnp4aURwRFV6TFhmcTRBNzBFdXlHcVJEeDZQQUZHODIwYmEvVFNCOVFEbnY0enhJR0x4Y0NBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.2/Lockwell_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJRY2YzZm5USHF2RnkrSTByVkNoUXpkQXRyS2dpdk1HUEJHdjlDejY5RnliQmtiQ1RuemxDaXNZb1luekNzVUgxZUZLSEI3TkhEVHhBSGg1eEloU3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyMTYyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCmRnTHh6NWJHTlUyRnRLZVBBbE5HVVU1bThmQmhFMS9PSHkwamUwRFI0aWNxQ3pYQzFSK0U2TkR2QzRDUGZzWDIxRUh6ajlHTUVUQVFtNFJLV1lDN0FBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.5.3/Lockwell_1.5.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVcrRUlKa05nVFQxamt6alRrbnNxbTdRVDZrTTNXblRDZFNFUTVjaVdRYk9qWGEvMjlVdHBqNXU0OWFVWGtBbGdWb3o3OWM4TlRmekkyc3hoZUlZWFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAxMDgzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNS4zCmpLaEhjbzlEME16M0xJUm1tbW5SLytxb2RKdHlzSS9ITnp4aURwRFV6TFhmcTRBNzBFdXlHcVJEeDZQQUZHODIwYmEvVFNCOVFEbnY0enhJR0x4Y0NBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.2/Lockwell_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJRY2YzZm5USHF2RnkrSTByVkNoUXpkQXRyS2dpdk1HUEJHdjlDejY5RnliQmtiQ1RuemxDaXNZb1luekNzVUgxZUZLSEI3TkhEVHhBSGg1eEloU3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyMTYyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCmRnTHh6NWJHTlUyRnRLZVBBbE5HVVU1bThmQmhFMS9PSHkwamUwRFI0aWNxQ3pYQzFSK0U2TkR2QzRDUGZzWDIxRUh6ajlHTUVUQVFtNFJLV1lDN0FBPT0K"
     }
   }
 }
