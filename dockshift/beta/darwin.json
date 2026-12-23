@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "- Settings opens as a panel over Dockshift, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The switcher shows the whole name of the profile you are in. The In Dock label used to cover it.\n- When apps in a profile are missing, the note under the Dock preview names them in one clear sentence.\n- The buttons for adding apps, folders, files and links are translated into German, French and Japanese.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
-  "pub_date": "2026-12-23T16:39:56.023Z",
+  "version": "1.2.1",
+  "notes": "- Importing a profile with Replace shows the imported Dock at once, and your next change no longer brings the old one back.\n- After you change the Dock by hand, you can switch back to the profile. The button used to stay on \"In your Dock\".\n- The menu bar list follows your license as soon as it changes.\n- Settings opens as a panel over Dockshift, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The switcher shows the whole name of the profile you are in. The In Dock label used to cover it.\n- When apps in a profile are missing, the note under the Dock preview names them in one clear sentence.\n- The buttons for adding apps, folders, files and links are translated into German, French and Japanese.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
+  "pub_date": "2026-12-23T21:13:50.427Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.2.0/Dockshift_1.2.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRwU2NCRjdoaTlUWWlIY3E1Kyt0ZHovQXFmcTZ6S2k5TVdtNTB5b2VVVGNUSkxjekVPb2Y1RlNtQStaeVM3Qm01VEJ4MEU3MWpHanQrdWsyQlVCSUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzOTM3CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMApYNVNkMGR3dFJxL3VQQXlTYnN6eDVSM0dTYVpNN0Q1U3EwcTNKWFY4bUxBYUtITWQ1cXpXYWZpd1hKVTVWejdkTXVlUW9pd0xCVExiUHVwZ1BXY1JEZz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.2.1/Dockshift_1.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWN4aFRHTFd3aHJZUEVRR1VUNzNwZmJlbkhndGtuWWlobkVxVHpMY1RaVGlYdWpBc1grYzhiaHFhQzFDUzBCZmFIaGV0a21xU1NSN1QvaFNBOWxJMHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwMzcwCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMQpITnVJNjFsdkN4LzNWT1lQVGoxcEk4Y2NwR3lyb3JYU2sxTzQwZ20wRndiei9ZRlBqUW9Qdm5wclVDQVdhdEgxWklDZ045M1AvMHZpVWJSb3pxWE5DUT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.2.0/Dockshift_1.2.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRwU2NCRjdoaTlUWWlIY3E1Kyt0ZHovQXFmcTZ6S2k5TVdtNTB5b2VVVGNUSkxjekVPb2Y1RlNtQStaeVM3Qm01VEJ4MEU3MWpHanQrdWsyQlVCSUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzOTM3CWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMApYNVNkMGR3dFJxL3VQQXlTYnN6eDVSM0dTYVpNN0Q1U3EwcTNKWFY4bUxBYUtITWQ1cXpXYWZpd1hKVTVWejdkTXVlUW9pd0xCVExiUHVwZ1BXY1JEZz09Cg=="
+      "url": "https://github.com/deskworthy/updates/releases/download/dockshift-v1.2.1/Dockshift_1.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWN4aFRHTFd3aHJZUEVRR1VUNzNwZmJlbkhndGtuWWlobkVxVHpMY1RaVGlYdWpBc1grYzhiaHFhQzFDUzBCZmFIaGV0a21xU1NSN1QvaFNBOWxJMHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwMzcwCWZpbGU6RG9ja3NoaWZ0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMQpITnVJNjFsdkN4LzNWT1lQVGoxcEk4Y2NwR3lyb3JYU2sxTzQwZ20wRndiei9ZRlBqUW9Qdm5wclVDQVdhdEgxWklDZ045M1AvMHZpVWJSb3pxWE5DUT09Cg=="
     }
   }
 }
