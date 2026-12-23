@@ -1,15 +1,15 @@
 {
-  "version": "2.4.1",
-  "notes": "- \"You can get back\" on Overview counts only what can go. It used to keep showing files that were already gone, or that macOS never lets go, after you had cleaned up and emptied the Trash.\n- When your own files are in a cleanup, Kempt asks one short question. The list scrolls by itself and the buttons stay in view.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- In a small window, Cleanup shows more of each item's name, because the label moves under it.\n- Activity says so when its history cannot be read. It used to show a blank page.\n- Better German, French and Japanese: \"Open now\" no longer reads as an order, and Delete no longer names a keyboard key.",
-  "pub_date": "2026-12-23T15:41:06.526Z",
+  "version": "2.4.2",
+  "notes": "- \"You can get back\" on Overview counts only what can go. It used to keep showing files that were already gone, or that macOS never lets go, after you had cleaned up and emptied the Trash. With nothing left to clear, it says \"All clean\".\n- When your own files are in a cleanup, Kempt asks one short question. The list scrolls by itself and the buttons stay in view.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- In a small window, Cleanup shows more of each item's name, because the label moves under it.\n- Activity says so when its history cannot be read. It used to show a blank page.\n- Better German, French and Japanese: \"Open now\" no longer reads as an order, and Delete no longer names a keyboard key.",
+  "pub_date": "2026-12-23T16:12:35.803Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.1/Kempt_2.4.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpsMFJ5Sk1JUXhCY3FLbDhkWjBhY09ITGJHR0UyQVkzeGQxa2ZvRzdJdStDcDErczlHNytPUmVzU1NNdTJ4L3pyU0tkV2FsWS96V0hRME53ejdncVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNDA5CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4xCkFrcFN6SnFkZ2JpdEpHMC9yQkZ2SFB3a1FEdFNKSmNVWUJMOExRdnhMYXo4QmJOMHlSUk1odXlSY1lrL21SVkd5UEZBK1B3Ykp3UG91WE9FYlViOURnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.2/Kempt_2.4.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNXcHZidzFiN3hJV1lQckJhaEpmMFZjdUdOZk1hQkRFWWh5VVJTNjF3NmhXUmFxMHhQR3IvRURYZ3JUaTVIMENGZGdweHN1MHkxVlhNZDc5ZlBwbVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQyMjk1CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4yCnhkNFZJTWVQOWsrZENPZmJ5WWhZYkptTFZGbTM2V1ZyQm5YQ3FvSDU2eC9QYm5aeFNKZlh5QjJTM3g4cmswMzdwM2hGUHNrWDZBRHZ6MVQxckRPRUN3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.1/Kempt_2.4.1_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpsMFJ5Sk1JUXhCY3FLbDhkWjBhY09ITGJHR0UyQVkzeGQxa2ZvRzdJdStDcDErczlHNytPUmVzU1NNdTJ4L3pyU0tkV2FsWS96V0hRME53ejdncVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNDA5CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4xCkFrcFN6SnFkZ2JpdEpHMC9yQkZ2SFB3a1FEdFNKSmNVWUJMOExRdnhMYXo4QmJOMHlSUk1odXlSY1lrL21SVkd5UEZBK1B3Ykp3UG91WE9FYlViOURnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.2/Kempt_2.4.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWNXcHZidzFiN3hJV1lQckJhaEpmMFZjdUdOZk1hQkRFWWh5VVJTNjF3NmhXUmFxMHhQR3IvRURYZ3JUaTVIMENGZGdweHN1MHkxVlhNZDc5ZlBwbVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQyMjk1CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4yCnhkNFZJTWVQOWsrZENPZmJ5WWhZYkptTFZGbTM2V1ZyQm5YQ3FvSDU2eC9QYm5aeFNKZlh5QjJTM3g4cmswMzdwM2hGUHNrWDZBRHZ6MVQxckRPRUN3PT0K"
     }
   }
 }
