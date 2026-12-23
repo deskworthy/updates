@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "- Settings opens as a panel over Usher, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The menu bar panel scrolls when it is taller than your screen, so Quit Usher is always in reach.\n- The buttons beside each suggestion stay on one line.\n- In a small window, the second page of tips in the tour is no longer cut off.\n- The last English words in the German, French and Japanese versions are translated.",
+  "pub_date": "2026-12-23T14:19:39.205Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.0/Usher_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF5aVE4ZzljQ2k3d25XL2h3cUNkQkRmVjk4SWFIcTZLYWEzSHZISjRSYU0yQ2lMMHhiNll2Y0ttT2UrUTR0Ym1ZY3FKaS9LK1VJbExIWnFyaVZiUUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NTEyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wClhKUkFIekhndnpuMjltVFhYcjBpQlJuSHJlMnVNTFN0VFVaNGtINUFSbTFGT1pseHhabHNnZnZHcTJDdkdhOGkxRmVFQnlmV28xSzNJMWV6bjN4SkFBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.0/Usher_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF5aVE4ZzljQ2k3d25XL2h3cUNkQkRmVjk4SWFIcTZLYWEzSHZISjRSYU0yQ2lMMHhiNll2Y0ttT2UrUTR0Ym1ZY3FKaS9LK1VJbExIWnFyaVZiUUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NTEyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wClhKUkFIekhndnpuMjltVFhYcjBpQlJuSHJlMnVNTFN0VFVaNGtINUFSbTFGT1pseHhabHNnZnZHcTJDdkdhOGkxRmVFQnlmV28xSzNJMWV6bjN4SkFBPT0K"
+    }
+  }
+}

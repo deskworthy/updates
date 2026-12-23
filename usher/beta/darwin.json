@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
-  "notes": "- The menu bar panel shows which windows Usher leaves alone, and why.\n- When the free trial ends, tiling stops right away and your windows stay where they are. Opening a saved workspace then needs a license.\n- The Network page lists every reason Usher goes online, in plain words.\n- Window titles no longer sit under the close, minimize and zoom buttons.",
-  "pub_date": "2026-12-22T17:38:16.361Z",
+  "version": "1.1.0",
+  "notes": "- Settings opens as a panel over Usher, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The menu bar panel scrolls when it is taller than your screen, so Quit Usher is always in reach.\n- The buttons beside each suggestion stay on one line.\n- In a small window, the second page of tips in the tour is no longer cut off.\n- The last English words in the German, French and Japanese versions are translated.",
+  "pub_date": "2026-12-23T14:19:39.205Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.2/Usher_1.0.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNuT2JDeDkyRFRRRFpxeDBlZDF2dGlibUxQbUhxWnlOZWlva2xILzRnNE9sNTVEQnhvWVRZNmQyWlpXUlJIQmJzd1VJTHRMV2dTZXlobXUyTG5XSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxMDMyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnRqQVQyaDN1RXBhS25vZDJBZVNDWWt0bnJEb2NHUUVTZ2E3cFQzZGVHdzV5T1JocU5aakhQZU82K2hMSkxwR015OHdpbnhtQXpseC9ONG9pMnU4ZkNBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.0/Usher_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF5aVE4ZzljQ2k3d25XL2h3cUNkQkRmVjk4SWFIcTZLYWEzSHZISjRSYU0yQ2lMMHhiNll2Y0ttT2UrUTR0Ym1ZY3FKaS9LK1VJbExIWnFyaVZiUUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NTEyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wClhKUkFIekhndnpuMjltVFhYcjBpQlJuSHJlMnVNTFN0VFVaNGtINUFSbTFGT1pseHhabHNnZnZHcTJDdkdhOGkxRmVFQnlmV28xSzNJMWV6bjN4SkFBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.0.2/Usher_1.0.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNuT2JDeDkyRFRRRFpxeDBlZDF2dGlibUxQbUhxWnlOZWlva2xILzRnNE9sNTVEQnhvWVRZNmQyWlpXUlJIQmJzd1VJTHRMV2dTZXlobXUyTG5XSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxMDMyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4yCnRqQVQyaDN1RXBhS25vZDJBZVNDWWt0bnJEb2NHUUVTZ2E3cFQzZGVHdzV5T1JocU5aakhQZU82K2hMSkxwR015OHdpbnhtQXpseC9ONG9pMnU4ZkNBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.0/Usher_1.1.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVF5aVE4ZzljQ2k3d25XL2h3cUNkQkRmVjk4SWFIcTZLYWEzSHZISjRSYU0yQ2lMMHhiNll2Y0ttT2UrUTR0Ym1ZY3FKaS9LK1VJbExIWnFyaVZiUUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NTEyCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4wClhKUkFIekhndnpuMjltVFhYcjBpQlJuSHJlMnVNTFN0VFVaNGtINUFSbTFGT1pseHhabHNnZnZHcTJDdkdhOGkxRmVFQnlmV28xSzNJMWV6bjN4SkFBPT0K"
     }
   }
 }
