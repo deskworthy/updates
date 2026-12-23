@@ -1,0 +1,15 @@
+{
+  "version": "2.4.3",
+  "notes": "- Right after a scan, Overview and Cleanup say they are still working. They used to say for a few seconds that nothing was found.\n- \"Grew back since your last clean\" updates by itself after a scan, and Cleanup no longer says that nothing has been scanned when it has.\n- \"You can get back\" on Overview counts only what can go. It used to keep showing files that were already gone, or that macOS never lets go, after you had cleaned up and emptied the Trash. With nothing left to clear, it says \"All clean\".\n- When your own files are in a cleanup, Kempt asks one short question. The list scrolls by itself and the buttons stay in view.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- In a small window, Cleanup shows more of each item's name, because the label moves under it.\n- Activity says so when its history cannot be read. It used to show a blank page.\n- Better German, French and Japanese: \"Open now\" no longer reads as an order, and Delete no longer names a keyboard key.",
+  "pub_date": "2026-12-23T17:54:29.324Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.3/Kempt_2.4.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdOTjgzNzJmMnFsR3VOVnR2Yyt3cUJyK2I2cEZ6Uk5vZVlrMzNCb3JhbUpHcEkxRWJweFNBRzRLbVZ3SG1rMm1rN2lITUF1L0cvQjRtb1hyS3dLclFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ4NDA4CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4zCk1ZR3RnVFpoWG4yeHFqaDErRjh1ZGpnSWx3dXZqSnRXY0xFNEdZNXR1TEsrK1NDYkx4UUxOQWZSOUJHbTRoZGVndHZQamxRZCt5clVCKzg5OVJZK0RBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.3/Kempt_2.4.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdOTjgzNzJmMnFsR3VOVnR2Yyt3cUJyK2I2cEZ6Uk5vZVlrMzNCb3JhbUpHcEkxRWJweFNBRzRLbVZ3SG1rMm1rN2lITUF1L0cvQjRtb1hyS3dLclFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ4NDA4CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4zCk1ZR3RnVFpoWG4yeHFqaDErRjh1ZGpnSWx3dXZqSnRXY0xFNEdZNXR1TEsrK1NDYkx4UUxOQWZSOUJHbTRoZGVndHZQamxRZCt5clVCKzg5OVJZK0RBPT0K"
+    }
+  }
+}
