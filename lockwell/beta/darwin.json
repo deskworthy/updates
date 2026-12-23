@@ -1,15 +1,15 @@
 {
-  "version": "1.6.0",
-  "notes": "- Settings opens as a panel over Lockwell, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- Import from notes and the item editor: the name box keeps its room in a small window. It could shrink until you could not read the name.\n- The reason an imported note needs a look now shows in your language.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
-  "pub_date": "2026-12-23T16:04:02.269Z",
+  "version": "1.6.1",
+  "notes": "- Quick add in the Panel saves again. A vault unlocked after Lockwell started was not seen, so a new item or password went nowhere and nothing said so.\n- The Panel's list shows an item you just added, and drops one you deleted, at once.\n- An error from going back to an earlier version no longer shows for another vault.\n- Settings opens as a panel over Lockwell, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- Import from notes and the item editor: the name box keeps its room in a small window. It could shrink until you could not read the name.\n- The reason an imported note needs a look now shows in your language.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.",
+  "pub_date": "2026-12-23T18:21:16.784Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.0/Lockwell_1.6.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlvb0pZUERwRVBFViswWkw3bm8xVDFyY0RkcFByalMzUFZlRTduUTUydDNmVGpOSlNqWWxOQjczUUFmWVpKRzdNYmp3NmRqcTU2RGtFTDFVR0ZYQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNzc1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wCmNXZ2R1djRGUGZiN3VSRE96bE5OUmtWeE9Xc0pUVFQ1MGwyQXZ3eElUSUJPZ3BvNTdNODRzT0p1b0JZbm16R0ZuUG9XcVdCN2pCUnFYQjY0aEhqaUJnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.1/Lockwell_1.6.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVkwWFNZKyt5b2pJb3JyT2svdkpHVlJ1dEN5QUMvWldCTGIvL0d3UFo1QnNpajM4SGJVYWZRcGpOVExyWjMvZVhXNWRPenNoR1lGYjZyNWJSb243TndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5OTkzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4xCmloa1pDM2p2S05JKzdLTTc3QXR1M3NDdnkzdU5yakhJS2xYc3ZLOFhrN0pORDNQd1EzM0ZLR2Q3bithMHRPREVrTm9abTVRVVF5cFNxK0s4T0JUckJBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.0/Lockwell_1.6.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlvb0pZUERwRVBFViswWkw3bm8xVDFyY0RkcFByalMzUFZlRTduUTUydDNmVGpOSlNqWWxOQjczUUFmWVpKRzdNYmp3NmRqcTU2RGtFTDFVR0ZYQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNzc1CWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wCmNXZ2R1djRGUGZiN3VSRE96bE5OUmtWeE9Xc0pUVFQ1MGwyQXZ3eElUSUJPZ3BvNTdNODRzT0p1b0JZbm16R0ZuUG9XcVdCN2pCUnFYQjY0aEhqaUJnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.6.1/Lockwell_1.6.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVkwWFNZKyt5b2pJb3JyT2svdkpHVlJ1dEN5QUMvWldCTGIvL0d3UFo1QnNpajM4SGJVYWZRcGpOVExyWjMvZVhXNWRPenNoR1lGYjZyNWJSb243TndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5OTkzCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4xCmloa1pDM2p2S05JKzdLTTc3QXR1M3NDdnkzdU5yakhJS2xYc3ZLOFhrN0pORDNQd1EzM0ZLR2Q3bithMHRPREVrTm9abTVRVVF5cFNxK0s4T0JUckJBPT0K"
     }
   }
 }
