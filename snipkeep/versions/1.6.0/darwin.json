@@ -1,0 +1,15 @@
+{
+  "version": "1.6.0",
+  "notes": "- Settings has fewer pages. License, updates, network and help share one, and the share folder is on General.\n- The Settings window is a little larger, so more fits without scrolling.\n- An empty history shows 0 KB instead of 1 KB.",
+  "pub_date": "2026-12-23T08:29:39.892Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.0/Snipkeep_1.6.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWV3bElQVDRGQnhhQXptR2szdHkwMjdPcC9yWC91Y2VKdVExSlJWcFJqVkluMGdqdG9NK1pLYk1mVEM2UVNEMmhpSUxwd3RNVSt4T2ZIcy9FK1BPV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0NTE2CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wClM5SHhGWDUxdlB0dGc1OEh3c0N1ZFZ3ak5TQWdQSDJDU1JSQnVhclpVTjBJUzUyb1dOeWtNMDBLdFNUUTcxZS9Za3dmZEppeEY5TVVrbFA3dkxzL0R3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.0/Snipkeep_1.6.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWV3bElQVDRGQnhhQXptR2szdHkwMjdPcC9yWC91Y2VKdVExSlJWcFJqVkluMGdqdG9NK1pLYk1mVEM2UVNEMmhpSUxwd3RNVSt4T2ZIcy9FK1BPV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0NTE2CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4wClM5SHhGWDUxdlB0dGc1OEh3c0N1ZFZ3ak5TQWdQSDJDU1JSQnVhclpVTjBJUzUyb1dOeWtNMDBLdFNUUTcxZS9Za3dmZEppeEY5TVVrbFA3dkxzL0R3PT0K"
+    }
+  }
+}
