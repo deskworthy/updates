@@ -1,15 +1,15 @@
 {
-  "version": "2.3.2",
-  "notes": "- Without a license, deleting a simulator iOS version now counts toward the 5 items Kempt removes each time it runs.\n- The Network page lists every reason Kempt goes online, in plain words.\n- Window titles no longer sit under the close, minimize and zoom buttons.",
-  "pub_date": "2026-12-22T17:53:31.859Z",
+  "version": "2.4.0",
+  "notes": "- Settings opens as a panel over Kempt, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- Open Settings from the Kempt menu at the top of the screen or from the menu bar panel.\n- The battery shows again on macOS 27.2, and a Mac that is plugged in and not charging no longer says \"on battery\".\n- Port numbers read 5000 instead of 5,000.",
+  "pub_date": "2026-12-23T06:51:00.386Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.2/Kempt_2.3.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlOMStZSWZqUEpHK0x1aEV6UnBhU20zSGtiYmNrRWM0ZGpiMmZIZjJydmlKWVJrMk9uWXc3VG1iT3g0MEJ6V04zWHJBNUZpQlFleG9xYUhhZ3FmQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTQ3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4yCkpPV1dqbytUSy8wbVo3VzZJYUtyMytpM2hDV1ovYVRrYWliNWg0RlFDckY4ZW9PU0tjUkRVNGJ3VExad0ZUbnVqdXUrK1cvNndxcjl1L3VQMnBIWkN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.0/Kempt_2.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhSV0VWM3RWTFYveFBDQm5MQk44Qmd2SXNNV3dDeTd4R25SQ0w1ZEl3dUw4TWFGZDZxRmZRQUhZTGRoY1UxcjAwNDVZVGkwbHdkakVrYjhENkNQUGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4NTg2CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4wCkZvdkprdkQrWFhJQVQzYmVuU081aTRLazJIbVZHWndrcGdCS2gwd0FkYjZWYkRac1h2cXJDU0paRGtLOVNMTVdQeEtJTTEybmVqR3MybEdRVHhMdENRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.3.2/Kempt_2.3.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlOMStZSWZqUEpHK0x1aEV6UnBhU20zSGtiYmNrRWM0ZGpiMmZIZjJydmlKWVJrMk9uWXc3VG1iT3g0MEJ6V04zWHJBNUZpQlFleG9xYUhhZ3FmQXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTQ3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuMy4yCkpPV1dqbytUSy8wbVo3VzZJYUtyMytpM2hDV1ovYVRrYWliNWg0RlFDckY4ZW9PU0tjUkRVNGJ3VExad0ZUbnVqdXUrK1cvNndxcjl1L3VQMnBIWkN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.0/Kempt_2.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhSV0VWM3RWTFYveFBDQm5MQk44Qmd2SXNNV3dDeTd4R25SQ0w1ZEl3dUw4TWFGZDZxRmZRQUhZTGRoY1UxcjAwNDVZVGkwbHdkakVrYjhENkNQUGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4NTg2CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC4wCkZvdkprdkQrWFhJQVQzYmVuU081aTRLazJIbVZHWndrcGdCS2gwd0FkYjZWYkRac1h2cXJDU0paRGtLOVNMTVdQeEtJTTEybmVqR3MybEdRVHhMdENRPT0K"
     }
   }
 }
