@@ -1,0 +1,15 @@
+{
+  "version": "1.6.2",
+  "notes": "- A server you stop leaves the list of ports at once. It used to stay for up to 10 seconds.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- Settings opens as a panel over Telltale, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- In a narrow window, the Apps list keeps app names readable while an app is open beside it.\n- While charging, the menu bar panel says how long until the battery is full. It used to show that time as time left.\n- Alerts, the Apps list, earbud batteries and drive health are fully translated into German, French and Japanese, and so are the notifications.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
+  "pub_date": "2026-12-23T21:28:27.136Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.6.2/Telltale_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJMSU5Mc0lxUDR2YXdCZDZqQ04wdFNnbXRSR1hpVGwrMTJjS3VqaktYeGJPNEowcjRiajduRVU3Sjh6eWt5aHFSSW1XVDdMZ3d5MkNkZWx6azVaTGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxMjE2CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCkJZWWVaOTQ2amlpUGdsZTBTRSsrWFd0UElCQW1Hd092cmV1T2Y3OGVPZ25rWHA4ZEc0OCtUcWpsUWtxemNwU1hlbHJkbXJKbERrNW40TjdIbmVWdERBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/telltale-v1.6.2/Telltale_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJMSU5Mc0lxUDR2YXdCZDZqQ04wdFNnbXRSR1hpVGwrMTJjS3VqaktYeGJPNEowcjRiajduRVU3Sjh6eWt5aHFSSW1XVDdMZ3d5MkNkZWx6azVaTGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxMjE2CWZpbGU6VGVsbHRhbGUuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCkJZWWVaOTQ2amlpUGdsZTBTRSsrWFd0UElCQW1Hd092cmV1T2Y3OGVPZ25rWHA4ZEc0OCtUcWpsUWtxemNwU1hlbHJkbXJKbERrNW40TjdIbmVWdERBPT0K"
+    }
+  }
+}
