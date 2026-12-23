@@ -1,0 +1,15 @@
+{
+  "version": "1.1.2",
+  "notes": "- The tour shows \"Grant access\" until macOS has let Usher move windows. It used to say access was granted when it was not.\n- Settings shows whether access is granted, also while tiling is off.\n- Resetting a shortcut clears the message about the one that was refused.\n- Settings opens as a panel over Usher, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The menu bar panel scrolls when it is taller than your screen, so Quit Usher is always in reach.\n- The buttons beside each suggestion stay on one line.\n- In a small window, the second page of tips in the tour is no longer cut off.\n- The last English words in the German, French and Japanese versions are translated.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
+  "pub_date": "2026-12-23T19:58:31.937Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.2/Usher_1.1.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJBYXF6cTdaMkhjeFZ5UDU5R2w2aVNoN3RhQ0Z6Z3pZYmFGMUJmSWJ4aFdsTXNNMkxLSDZhTnBDaVc4RjhBdTllbE8vVHNPVXczWXpzZHh6ZzB3Wmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1ODUzCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yCi9CWlMwZVRjZUo1QVBMYjl4RW9mR2YvUjJSZENLUGhBU2psbVNxOU1naGpzdGZqbjE5NWFlUGRYTjBoSXhqSDRsR05kamVQbXFMV1NPWG02SnpTMUJRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.2/Usher_1.1.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJBYXF6cTdaMkhjeFZ5UDU5R2w2aVNoN3RhQ0Z6Z3pZYmFGMUJmSWJ4aFdsTXNNMkxLSDZhTnBDaVc4RjhBdTllbE8vVHNPVXczWXpzZHh6ZzB3Wmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1ODUzCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yCi9CWlMwZVRjZUo1QVBMYjl4RW9mR2YvUjJSZENLUGhBU2psbVNxOU1naGpzdGZqbjE5NWFlUGRYTjBoSXhqSDRsR05kamVQbXFMV1NPWG02SnpTMUJRPT0K"
+    }
+  }
+}
