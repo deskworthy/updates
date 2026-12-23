@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "- Topics, notes and quick entry keep exactly what you type. macOS no longer changes dashes, quotes or words on its own.\n- Quick entry always adds to the map you chose, even when you press Command-Return at once.\n- Search results are looked up again when a map changes, is renamed or is deleted.\n- When you change the maps folder, Mapling counts only the maps that will move, and tells you if it can't move them.\n- No more \"No map is open.\" for a moment while your last map loads.\n- Mapling needs macOS 13 or later.",
+  "pub_date": "2026-12-23T18:47:31.381Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.1/Mapling_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpwSnJGbzlvMWxKTGtaZ2ZjTFhuRHRDMEVwQzNrNUVNc3p3Z0h1T3BSakpYd2xxTWlzbVJCZzdxNSthdXZlOERSNWpqYlNSaWdKUlhnMnRuSFJKSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxNTkwCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQ2ZGdHNZNmVWRXJkZFFCK1VuVzc0U3o4eTBzb1BoUTBtZ29JZ1RWamw0eUJWL1lkT0VJbEhmYzJ1ZTBWY1ArNUdWRlltZnJVdnJ1dkxJNitzckR6QkE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.1/Mapling_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpwSnJGbzlvMWxKTGtaZ2ZjTFhuRHRDMEVwQzNrNUVNc3p3Z0h1T3BSakpYd2xxTWlzbVJCZzdxNSthdXZlOERSNWpqYlNSaWdKUlhnMnRuSFJKSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxNTkwCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQ2ZGdHNZNmVWRXJkZFFCK1VuVzc0U3o4eTBzb1BoUTBtZ29JZ1RWamw0eUJWL1lkT0VJbEhmYzJ1ZTBWY1ArNUdWRlltZnJVdnJ1dkxJNitzckR6QkE9PQo="
+    }
+  }
+}

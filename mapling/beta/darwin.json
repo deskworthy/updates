@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- Type an idea and press Return for the next one, or Tab for one under it. Topics make room for each other as the map grows.\n- See the same map as a drawing, as an outline, or as both side by side. A change in one shows in the other as you type.\n- Six layouts and eight themes, each with a light and a dark look. Or arrange topics by hand, and they stay where you drop them.\n- Drag a branch anywhere, connect two topics with a labelled line, and draw a titled group around several.\n- Topics hold notes, tasks, tags, icons, images and links. Every branch shows how much of its tasks is done.\n- Find and replace covers topics and notes. Focus fades everything but one branch, and search looks through all your maps.\n- Open maps from Xmind, iThoughts and FreeMind, and outlines from OPML, Markdown or plain text. The file you open is not changed.\n- Export to PDF, PNG, SVG, Markdown, OPML, FreeMind or text, print on one page or across several, and copy a map as a picture.\n- Present a map full screen, one topic or one main branch at a time.\n- Quick entry adds ideas to a map from any app, with Control-Option-M.\n- Start from a template, or save your own map as one. Keep your own themes too.\n- Every map is one file in a folder you choose, saved as you type. Earlier versions are kept on this Mac, and you can compare and restore them.\n- Your maps are never uploaded, and Mapling works offline.\n- In English, German, French and Japanese.\n- A free 7-day trial. After it, every map still opens and exports.",
-  "pub_date": "2026-12-23T17:18:54.985Z",
+  "version": "1.0.1",
+  "notes": "- Topics, notes and quick entry keep exactly what you type. macOS no longer changes dashes, quotes or words on its own.\n- Quick entry always adds to the map you chose, even when you press Command-Return at once.\n- Search results are looked up again when a map changes, is renamed or is deleted.\n- When you change the maps folder, Mapling counts only the maps that will move, and tells you if it can't move them.\n- No more \"No map is open.\" for a moment while your last map loads.\n- Mapling needs macOS 13 or later.",
+  "pub_date": "2026-12-23T18:47:31.381Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.0/Mapling_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJ0WFN2TlJMZVBsajN5dWE5dk5DcUg3UmxvV0c0VGhlbTlXUGN2SHdkaE5MUDZpaVZZNVhRWUJMbU1QdEh1UlFiLzdVclNhRmN1OVdUQU54R1FDUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2MjYxCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKcG9kYlhOUWljOGJRNDNrOFAwYkY5R3c1WDFMT2x0WDBLYzNBZVorVHVvcmJyeEIyQkxSMDl3SHZjdlh1N1plSkV6TDlCaXgzOFZWc0VMZHYzVytrQmc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.1/Mapling_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpwSnJGbzlvMWxKTGtaZ2ZjTFhuRHRDMEVwQzNrNUVNc3p3Z0h1T3BSakpYd2xxTWlzbVJCZzdxNSthdXZlOERSNWpqYlNSaWdKUlhnMnRuSFJKSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxNTkwCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQ2ZGdHNZNmVWRXJkZFFCK1VuVzc0U3o4eTBzb1BoUTBtZ29JZ1RWamw0eUJWL1lkT0VJbEhmYzJ1ZTBWY1ArNUdWRlltZnJVdnJ1dkxJNitzckR6QkE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.0/Mapling_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJ0WFN2TlJMZVBsajN5dWE5dk5DcUg3UmxvV0c0VGhlbTlXUGN2SHdkaE5MUDZpaVZZNVhRWUJMbU1QdEh1UlFiLzdVclNhRmN1OVdUQU54R1FDUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2MjYxCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKcG9kYlhOUWljOGJRNDNrOFAwYkY5R3c1WDFMT2x0WDBLYzNBZVorVHVvcmJyeEIyQkxSMDl3SHZjdlh1N1plSkV6TDlCaXgzOFZWc0VMZHYzVytrQmc9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/mapling-v1.0.1/Mapling_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpwSnJGbzlvMWxKTGtaZ2ZjTFhuRHRDMEVwQzNrNUVNc3p3Z0h1T3BSakpYd2xxTWlzbVJCZzdxNSthdXZlOERSNWpqYlNSaWdKUlhnMnRuSFJKSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxNTkwCWZpbGU6TWFwbGluZy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjEKQ2ZGdHNZNmVWRXJkZFFCK1VuVzc0U3o4eTBzb1BoUTBtZ29JZ1RWamw0eUJWL1lkT0VJbEhmYzJ1ZTBWY1ArNUdWRlltZnJVdnJ1dkxJNitzckR6QkE9PQo="
     }
   }
 }
