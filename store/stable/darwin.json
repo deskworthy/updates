@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "- Home has Worth a look, which suggests apps that go with the ones you have. Before you own an app, it also shows collections, such as Mac essentials.\n- Start typing to search, without clicking the search field first. ⌘K still works too.\n- The Network page lists every reason Deskworthy goes online, in plain words.",
-  "pub_date": "2026-12-22T18:18:47.993Z",
+  "version": "1.2.1",
+  "notes": "- Updates says that everything is up to date only after it has checked. Until then it says it is checking, or why it could not.\n- A check that got no answer is tried again within minutes, and turning network requests back on checks at once.\n- Settings opens as a panel over Deskworthy, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- A category counts its own apps. It used to show the number of all apps.\n- Newer apps have their own group, and the search field no longer shows a spelling bubble.\n- In a small window, the buttons on an app's page line up.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
+  "pub_date": "2026-12-23T21:20:13.536Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.1.0/Deskworthy_1.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVgwY2RwaDVjcUIzaVBFUzVTVzhGV2laWHIvU0VsSC9BakR4QmlOQWM3c3NWczlKNjdFY2EvT2g5d2NWT1RHdXpkdW5idmkvVnRiSElEZXhLZzBkMEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNDcxCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZHU5eFFlakdEcysvdUFvWEsxMXhHMzNNbXlZWjdiNFo2OGFtRXBwU01BZHVsZVNUQTVwMWJLM3ZNd3k1SXNBS0Q5U1Q2VnV4c1k4THQzNG9NK0VGQVE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.2.1/Deskworthy_1.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJFdTdJbTQ4WVVYbDN5TmhuOU15UWhvYm55QzJKa2U5c09uUE5XZkZwWEtNZzk0QTJrckVUY1h1S09PenFoUWJMUHdnRVc1ZDJCYk5GOHh2TXQ1b3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwNzUyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEKUTRFTTNsZTltTTFpaVJmQlMyRTRqb0o2aTI2MWU3SzBUOUpqdk9zQUU0NjQ3SUJXOUlJY1dNbnBOMVBtTmoyNFErRDVuSlRCSnlNSWhkVmNXcHBmQlE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.1.0/Deskworthy_1.1.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVgwY2RwaDVjcUIzaVBFUzVTVzhGV2laWHIvU0VsSC9BakR4QmlOQWM3c3NWczlKNjdFY2EvT2g5d2NWT1RHdXpkdW5idmkvVnRiSElEZXhLZzBkMEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNDcxCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKZHU5eFFlakdEcysvdUFvWEsxMXhHMzNNbXlZWjdiNFo2OGFtRXBwU01BZHVsZVNUQTVwMWJLM3ZNd3k1SXNBS0Q5U1Q2VnV4c1k4THQzNG9NK0VGQVE9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/store-v1.2.1/Deskworthy_1.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVJFdTdJbTQ4WVVYbDN5TmhuOU15UWhvYm55QzJKa2U5c09uUE5XZkZwWEtNZzk0QTJrckVUY1h1S09PenFoUWJMUHdnRVc1ZDJCYk5GOHh2TXQ1b3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwNzUyCWZpbGU6RGVza3dvcnRoeS5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEKUTRFTTNsZTltTTFpaVJmQlMyRTRqb0o2aTI2MWU3SzBUOUpqdk9zQUU0NjQ3SUJXOUlJY1dNbnBOMVBtTmoyNFErRDVuSlRCSnlNSWhkVmNXcHBmQlE9PQo="
     }
   }
 }
