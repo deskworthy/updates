@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "- Settings opens as a panel over the Library, so closing it leaves you where you were. It has fewer pages: license, updates, network and help share one.\n- You can drag several clips out of the shelf one after another. Before, only the first drag worked and the next ones were ignored.\n- In light mode, the outline of the shelf follows its rounded corners.\n- In the Library, a copied picture fits the side panel instead of running past the window's edge.",
-  "pub_date": "2026-12-23T07:56:12.559Z",
+  "version": "1.3.1",
+  "notes": "- Settings is also in the CopyHold menu at the top of the screen.\n- The Library's side panel shows text found in a picture as soon as it is read, and a new name or collection right away.",
+  "pub_date": "2026-12-23T08:18:50.714Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.0/CopyHold_1.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJUYWJCaEsrWThTQk9wNGFpSnllUGRKWTVGQjVOMExaR1hQc2VMcElOZERXbHpNMyt5ZkVEUVpxM0NlVjc5WnJseVZ5L3RHOUcvcWxBcTEwWml0c3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyNDk2CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCk5YV0tmSzlyeklRS0VLbUQwZG1ZeXZMRFMyZU05OG9xNko4UjBXeDhvUWRuWVExOUd6bkZLVW5LcFZjdlFVaDFXekdZYkVPUGE2d2dXd2Q2UkNEZ0NBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.1/CopyHold_1.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpkcXlybWJ3amRKRHZaVHVoYTN3TGhVS3hmUElYRmdkaTRRRS9JbXhNbUpLTVlmWjRoSFVoNjhKTkJzTGJKT2krN3c5SUlmZDR1UjBxWGV2UFVkWXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEzODUxCWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4xCjRqbURXRU9yQXBBL3BFenhqZGJ6V3ZFOWxrcVFjNUg4dWVkS3AvME9wdXh4aXlDVExGemVzSEU1Q1BJWGtDcy9MYmV5dUZOeXlPUlh5S3doKzF2RUF3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.0/CopyHold_1.3.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJUYWJCaEsrWThTQk9wNGFpSnllUGRKWTVGQjVOMExaR1hQc2VMcElOZERXbHpNMyt5ZkVEUVpxM0NlVjc5WnJseVZ5L3RHOUcvcWxBcTEwWml0c3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEyNDk2CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4wCk5YV0tmSzlyeklRS0VLbUQwZG1ZeXZMRFMyZU05OG9xNko4UjBXeDhvUWRuWVExOUd6bkZLVW5LcFZjdlFVaDFXekdZYkVPUGE2d2dXd2Q2UkNEZ0NBPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.1/CopyHold_1.3.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVpkcXlybWJ3amRKRHZaVHVoYTN3TGhVS3hmUElYRmdkaTRRRS9JbXhNbUpLTVlmWjRoSFVoNjhKTkJzTGJKT2krN3c5SUlmZDR1UjBxWGV2UFVkWXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEzODUxCWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4xCjRqbURXRU9yQXBBL3BFenhqZGJ6V3ZFOWxrcVFjNUg4dWVkS3AvME9wdXh4aXlDVExGemVzSEU1Q1BJWGtDcy9MYmV5dUZOeXlPUlh5S3doKzF2RUF3PT0K"
     }
   }
 }
