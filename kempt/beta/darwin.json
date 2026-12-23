@@ -1,15 +1,15 @@
 {
-  "version": "2.4.4",
-  "notes": "- The amount that is safe to clear, on Overview and in the menu bar, matches what \"Review safe clean\" offers. Simulator devices were counted as safe, though Kempt asks you to look at them first.\n- \"Back to Cleanup\" always goes to Cleanup.\n- \"Grew back since your last clean\" leaves out groups nothing was cleared from.\n- Right after a scan, Overview and Cleanup say they are still working. They used to say for a few seconds that nothing was found.\n- \"Grew back since your last clean\" updates by itself after a scan, and Cleanup no longer says that nothing has been scanned when it has.\n- \"You can get back\" on Overview counts only what can go. It used to keep showing files that were already gone, or that macOS never lets go, after you had cleaned up and emptied the Trash. With nothing left to clear, it says \"All clean\".\n- When your own files are in a cleanup, Kempt asks one short question. The list scrolls by itself and the buttons stay in view.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- In a small window, Cleanup shows more of each item's name, because the label moves under it.\n- Activity says so when its history cannot be read. It used to show a blank page.\n- Better German, French and Japanese: \"Open now\" no longer reads as an order, and Delete no longer names a keyboard key.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
-  "pub_date": "2026-12-23T19:14:51.137Z",
+  "version": "2.4.5",
+  "notes": "- \"Last opened\" on Overview shows its chart: how much of your disk you opened this month, this year or longer ago. It was always empty.\n- The menu bar panel shows today's numbers each time you open it. After a new scan or an emptied Trash it could keep the old amounts until Kempt was opened again.\n- With an earlier scan open, the menu bar panel says when that scan ran and lets you clear safe caches. It used to leave the button out until the next scan.\n- Your cleanup lists the largest items first.",
+  "pub_date": "2026-12-23T20:36:26.512Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.4/Kempt_2.4.4_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVE5MDMydFJtcXZtWC9rRXBIUXc2MUlCd082M0dUdmprS2ZaWkp4djhpNUVFU1ZGVWdFd2JTblRBZ3pmdGtCbHdWRkVzVEdPejRyZ1NVVjl6RjNmbEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUzMjE3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC40CjhkVVE4Rmw5TnhtTm9pMHNCNnFYRHFXRENJWFI5MHYvNVZVSlJHTW95bHJoaFFUU2hqZEV1a3lLYmZoQnV6LzdhSGM2RDNzNzVveFNvUG9xWDVuL0FnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.5/Kempt_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZobWl3ZGp5V05WM1E4UFUxczBjcTJ5TmRuWkxYR1N4eVM2WFVscDl4eUlQR3dhdkFmeHFxKytpb2EraFBKaDJhNTlBalJuQUVkcGU1aUpNY2xXUkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4MTEzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC41CjFNVnBVd005d3hmay8zbVFud251K2c0NXFwSDJTMjRucUZFS0VOM3NiU0kxODAwV28rU3Vqak5OMUpuNlBiakhxanJvN2dPWWIwellpMS9FazJxc0JnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.4/Kempt_2.4.4_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVE5MDMydFJtcXZtWC9rRXBIUXc2MUlCd082M0dUdmprS2ZaWkp4djhpNUVFU1ZGVWdFd2JTblRBZ3pmdGtCbHdWRkVzVEdPejRyZ1NVVjl6RjNmbEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUzMjE3CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC40CjhkVVE4Rmw5TnhtTm9pMHNCNnFYRHFXRENJWFI5MHYvNVZVSlJHTW95bHJoaFFUU2hqZEV1a3lLYmZoQnV6LzdhSGM2RDNzNzVveFNvUG9xWDVuL0FnPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.5/Kempt_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZobWl3ZGp5V05WM1E4UFUxczBjcTJ5TmRuWkxYR1N4eVM2WFVscDl4eUlQR3dhdkFmeHFxKytpb2EraFBKaDJhNTlBalJuQUVkcGU1aUpNY2xXUkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4MTEzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC41CjFNVnBVd005d3hmay8zbVFud251K2c0NXFwSDJTMjRucUZFS0VOM3NiU0kxODAwV28rU3Vqak5OMUpuNlBiakhxanJvN2dPWWIwellpMS9FazJxc0JnPT0K"
     }
   }
 }

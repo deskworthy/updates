@@ -1,0 +1,15 @@
+{
+  "version": "2.4.5",
+  "notes": "- \"Last opened\" on Overview shows its chart: how much of your disk you opened this month, this year or longer ago. It was always empty.\n- The menu bar panel shows today's numbers each time you open it. After a new scan or an emptied Trash it could keep the old amounts until Kempt was opened again.\n- With an earlier scan open, the menu bar panel says when that scan ran and lets you clear safe caches. It used to leave the button out until the next scan.\n- Your cleanup lists the largest items first.",
+  "pub_date": "2026-12-23T20:36:26.512Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.5/Kempt_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZobWl3ZGp5V05WM1E4UFUxczBjcTJ5TmRuWkxYR1N4eVM2WFVscDl4eUlQR3dhdkFmeHFxKytpb2EraFBKaDJhNTlBalJuQUVkcGU1aUpNY2xXUkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4MTEzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC41CjFNVnBVd005d3hmay8zbVFud251K2c0NXFwSDJTMjRucUZFS0VOM3NiU0kxODAwV28rU3Vqak5OMUpuNlBiakhxanJvN2dPWWIwellpMS9FazJxc0JnPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.5/Kempt_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVZobWl3ZGp5V05WM1E4UFUxczBjcTJ5TmRuWkxYR1N4eVM2WFVscDl4eUlQR3dhdkFmeHFxKytpb2EraFBKaDJhNTlBalJuQUVkcGU1aUpNY2xXUkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4MTEzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC41CjFNVnBVd005d3hmay8zbVFud251K2c0NXFwSDJTMjRucUZFS0VOM3NiU0kxODAwV28rU3Vqak5OMUpuNlBiakhxanJvN2dPWWIwellpMS9FazJxc0JnPT0K"
+    }
+  }
+}
