@@ -1,15 +1,15 @@
 {
-  "version": "1.3.3",
-  "notes": "- A filter you turn on or off in Settings changes in the shelf right away. In 1.3.2 it waited for your next copy.",
-  "pub_date": "2026-12-23T09:26:45.611Z",
+  "version": "1.3.4",
+  "notes": "- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T14:01:21.027Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.3/CopyHold_1.3.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlicytablVwZks5Vlhmek5NaSsvVjh2eVFHbGxzczJIbmRESkFxNkQrejF4amNEOUpEM1lweVpESHVLdjBxQTZwMXdFSTZ1bDB6VGJDUVZXcUduL3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3OTM3CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4zCmIrN3NIYWRMU3hwZ1dtVE9ScmxZamNZRitNdUdDWlI2MEozVWF2UlpQRmlQRHJ1OStIWnI2dCsxVmcwNnIreXMyMkxodHVrV1htSEFtQVlZWFpWcEFRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.4/CopyHold_1.3.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVI0dEhGYW5NbXZYdTRLbFc3c2drT0ZvVmlZV2VkRVdaQnpIbUpNZWdQMnJBdUZxWGxJd2tOcUFBNE5WdGxFb3dPUlFPR0lycUEvazg3VHBCUVdsVEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwODE3CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy40CmM2ZlE3YTdYa0psL3Z5dUo4M1l0RC9iSytjWUFNeWE5eEZmVFFyNG9XVXgzY0djZkQwc283MVd1bmh5c1VjV0RYT21VTnNrL3ZCUkNoYXdseGdaRUF3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.3/CopyHold_1.3.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlicytablVwZks5Vlhmek5NaSsvVjh2eVFHbGxzczJIbmRESkFxNkQrejF4amNEOUpEM1lweVpESHVLdjBxQTZwMXdFSTZ1bDB6VGJDUVZXcUduL3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3OTM3CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4zCmIrN3NIYWRMU3hwZ1dtVE9ScmxZamNZRitNdUdDWlI2MEozVWF2UlpQRmlQRHJ1OStIWnI2dCsxVmcwNnIreXMyMkxodHVrV1htSEFtQVlZWFpWcEFRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/copyhold-v1.3.4/CopyHold_1.3.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVI0dEhGYW5NbXZYdTRLbFc3c2drT0ZvVmlZV2VkRVdaQnpIbUpNZWdQMnJBdUZxWGxJd2tOcUFBNE5WdGxFb3dPUlFPR0lycUEvazg3VHBCUVdsVEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwODE3CWZpbGU6Q29weUhvbGQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy40CmM2ZlE3YTdYa0psL3Z5dUo4M1l0RC9iSytjWUFNeWE5eEZmVFFyNG9XVXgzY0djZkQwc283MVd1bmh5c1VjV0RYT21VTnNrL3ZCUkNoYXdseGdaRUF3PT0K"
     }
   }
 }
