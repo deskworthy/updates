@@ -1,0 +1,15 @@
+{
+  "version": "1.4.1",
+  "notes": "- Search finds a tool by any words in its name or topic, in any order: \"subnet calculator\" now finds Subnet/CIDR Calculator. It also finds one from the problem you have, such as \"iphone photo won't open\".\n- Pressing Enter in the search opens the tool with an empty text box. It used to leave a blank first line there.\n- An invoice or other business document you have filled in but not saved is no longer lost without a question. DeskKit asks before you open another tool, close the window, quit or restart for an update.\n- The HEIC and TIFF converters let you pick only files of that type, and say so when your Mac cannot read one.",
+  "pub_date": "2026-12-24T10:24:50.787Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.4.1/DeskKit_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRIMFdUM00ra2VpQ29HMmt4aldDOExscnpkL2k3M3pibS83NmcyVWI1Y0pFVXpmWWQycHJUbHV3UEFwdi83WWI2a1dqbTBxM0VPcEFnNU1YNVRsOWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA3Nzk0CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS40LjEKYkFKKzlDcHp0WndZTVNlUUl3eTBBU3lqN3Nma0lkaEIyMWtBOUFxQ25SSll1NExnaTFrejU4UnhXUlU5RTFGNnF4Qk1IUkNmWng3VE54Y21pOFBsREE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.4.1/DeskKit_1.4.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVRIMFdUM00ra2VpQ29HMmt4aldDOExscnpkL2k3M3pibS83NmcyVWI1Y0pFVXpmWWQycHJUbHV3UEFwdi83WWI2a1dqbTBxM0VPcEFnNU1YNVRsOWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA3Nzk0CWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS40LjEKYkFKKzlDcHp0WndZTVNlUUl3eTBBU3lqN3Nma0lkaEIyMWtBOUFxQ25SSll1NExnaTFrejU4UnhXUlU5RTFGNnF4Qk1IUkNmWng3VE54Y21pOFBsREE9PQo="
+    }
+  }
+}
