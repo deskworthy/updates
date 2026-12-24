@@ -1,0 +1,15 @@
+{
+  "version": "1.6.2",
+  "notes": "- The history strip stays open when you let go of a shot over the strip itself.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:53:49.773Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.2/Snipkeep_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdBWlg5NWFhT1hIdnFxWW9VN1NobitMU1gyMllUUmhhTGFkRDhMdWtXNUpNRERGYnVMMDdQdFloWTR0V1lSYm10RGtYUVA0TEdCVXpJQ253TkRLN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwMzc1CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCi9tdm1LUTBSdmluSytvQ3NGNEEzeUVrOWFobWxVMnhnaUtxYWxvOHcraHZOVnZnS2RPa3hGRzM3SzJVY3lISWtXczdSN1B4d3dveDM1Q0tyM0F4eEFnPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/snipkeep-v1.6.2/Snipkeep_1.6.2_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVdBWlg5NWFhT1hIdnFxWW9VN1NobitMU1gyMllUUmhhTGFkRDhMdWtXNUpNRERGYnVMMDdQdFloWTR0V1lSYm10RGtYUVA0TEdCVXpJQ253TkRLN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwMzc1CWZpbGU6U25pcGtlZXAuYXBwLnRhci5negl2ZXJzaW9uOjEuNi4yCi9tdm1LUTBSdmluSytvQ3NGNEEzeUVrOWFobWxVMnhnaUtxYWxvOHcraHZOVnZnS2RPa3hGRzM3SzJVY3lISWtXczdSN1B4d3dveDM1Q0tyM0F4eEFnPT0K"
+    }
+  }
+}
