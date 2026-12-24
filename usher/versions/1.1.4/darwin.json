@@ -1,0 +1,15 @@
+{
+  "version": "1.1.4",
+  "notes": "- When a window is too big for its tile, the panel says what would fit it: the main window, another layout, or fewer windows. Pick one and Usher tiles it.\n- The Apps page shows app names the way macOS does. Some were raw names like \"Systempreferences\".\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:12:05.173Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.4/Usher_1.1.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJjeUFIRzFGdWpoTnJLY0N2TUVSWWVGVmVOSVdUSlJhZWprUFpuSi9OMjdCZkRkWGZQYXoya3pSTk91b25sQkwvVDAxcTkzM1pldG5LVHpIbldHMWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3ODYxCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Cjh4MlhsNHo1NkF2WE82RjlOTytvUVNjMm9iM253NEpjdVVOaWd6MWpERVN1ZkFJWThXZVZndGVsSjdTZU5tZ1hxdVpSbjRuaGdib0RQUXdERVhVeUJRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.4/Usher_1.1.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJjeUFIRzFGdWpoTnJLY0N2TUVSWWVGVmVOSVdUSlJhZWprUFpuSi9OMjdCZkRkWGZQYXoya3pSTk91b25sQkwvVDAxcTkzM1pldG5LVHpIbldHMWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3ODYxCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Cjh4MlhsNHo1NkF2WE82RjlOTytvUVNjMm9iM253NEpjdVVOaWd6MWpERVN1ZkFJWThXZVZndGVsSjdTZU5tZ1hxdVpSbjRuaGdib0RQUXdERVhVeUJRPT0K"
+    }
+  }
+}

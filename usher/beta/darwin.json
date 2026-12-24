@@ -1,15 +1,15 @@
 {
-  "version": "1.1.3",
-  "notes": "- \"Open at startup\" works. The switch did nothing before, though the tour said Usher opens with your Mac. If you want that, turn it on in Settings.\n- The tour shows \"Grant access\" until macOS has let Usher move windows. It used to say access was granted when it was not.\n- Settings shows whether access is granted, also while tiling is off.\n- Resetting a shortcut clears the message about the one that was refused.\n- Settings opens as a panel over Usher, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The menu bar panel scrolls when it is taller than your screen, so Quit Usher is always in reach.\n- The buttons beside each suggestion stay on one line.\n- In a small window, the second page of tips in the tour is no longer cut off.\n- The last English words in the German, French and Japanese versions are translated.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
-  "pub_date": "2026-12-23T21:07:48.181Z",
+  "version": "1.1.4",
+  "notes": "- When a window is too big for its tile, the panel says what would fit it: the main window, another layout, or fewer windows. Pick one and Usher tiles it.\n- The Apps page shows app names the way macOS does. Some were raw names like \"Systempreferences\".\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:12:05.173Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.3/Usher_1.1.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVMwclFEckNoVnlvaEZBMG9ETFQ2alFQTnpTcmt6djUyelltU3ZxM2dmbnFWTTMyQnlsSG8yaFlYQVAxNzNkbUVXYUR0Z0hkTUF3N2tmRFBlTlBGR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwMDA1CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4zCjV5bU9XUHJtdXJiVEEzZ0ZLR2xTb3Q3VlYrOWx3U2tnWjlYQ0dzdzZiUDcwUzZoMHBDS1BlL3NDY1VMSXZLS29tbnlSRlZVY2dseUxpeGxNeVppMkRRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.4/Usher_1.1.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJjeUFIRzFGdWpoTnJLY0N2TUVSWWVGVmVOSVdUSlJhZWprUFpuSi9OMjdCZkRkWGZQYXoya3pSTk91b25sQkwvVDAxcTkzM1pldG5LVHpIbldHMWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3ODYxCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Cjh4MlhsNHo1NkF2WE82RjlOTytvUVNjMm9iM253NEpjdVVOaWd6MWpERVN1ZkFJWThXZVZndGVsSjdTZU5tZ1hxdVpSbjRuaGdib0RQUXdERVhVeUJRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.3/Usher_1.1.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVMwclFEckNoVnlvaEZBMG9ETFQ2alFQTnpTcmt6djUyelltU3ZxM2dmbnFWTTMyQnlsSG8yaFlYQVAxNzNkbUVXYUR0Z0hkTUF3N2tmRFBlTlBGR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwMDA1CWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4zCjV5bU9XUHJtdXJiVEEzZ0ZLR2xTb3Q3VlYrOWx3U2tnWjlYQ0dzdzZiUDcwUzZoMHBDS1BlL3NDY1VMSXZLS29tbnlSRlZVY2dseUxpeGxNeVppMkRRPT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/usher-v1.1.4/Usher_1.1.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWJjeUFIRzFGdWpoTnJLY0N2TUVSWWVGVmVOSVdUSlJhZWprUFpuSi9OMjdCZkRkWGZQYXoya3pSTk91b25sQkwvVDAxcTkzM1pldG5LVHpIbldHMWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3ODYxCWZpbGU6VXNoZXIuYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Cjh4MlhsNHo1NkF2WE82RjlOTytvUVNjMm9iM253NEpjdVVOaWd6MWpERVN1ZkFJWThXZVZndGVsSjdTZU5tZ1hxdVpSbjRuaGdib0RQUXdERVhVeUJRPT0K"
     }
   }
 }
