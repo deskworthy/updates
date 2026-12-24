@@ -1,0 +1,15 @@
+{
+  "version": "2.4.5",
+  "notes": "- When everything in the cleanup is what you added yourself, DiskAtlas says so. It used to count \"0 B of caches\".\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:22:19.136Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.5/DiskAtlas_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRjTno5Zit4V0Rma0lxK3NmN1BDYlErc3VQOFU5SFlLcDFnMWlmU1AzdzRkMnU0VFhHNE96NzdpbHFHdjVGSCtlOFlNQ0JBNThoOXRtdUozTElxTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4NDM3CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuNQpRNXRMK1Aza0FqQ0cxODllNXVLcm0xRER3dWhiQjY1N29WT1FXaEpHbGowVS95SUIzbUozSVVMUnJWMjV4ejl0eDZHU3JQMDE0ckxPUWRVNXcyVjJBZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/diskatlas-v2.4.5/DiskAtlas_2.4.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRjTno5Zit4V0Rma0lxK3NmN1BDYlErc3VQOFU5SFlLcDFnMWlmU1AzdzRkMnU0VFhHNE96NzdpbHFHdjVGSCtlOFlNQ0JBNThoOXRtdUozTElxTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4NDM3CWZpbGU6RGlza0F0bGFzLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjQuNQpRNXRMK1Aza0FqQ0cxODllNXVLcm0xRER3dWhiQjY1N29WT1FXaEpHbGowVS95SUIzbUozSVVMUnJWMjV4ejl0eDZHU3JQMDE0ckxPUWRVNXcyVjJBZz09Cg=="
+    }
+  }
+}
