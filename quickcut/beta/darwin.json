@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "- Drop in a video or a sound recording and the pauses are found and cut in one go. Play the result at once.\n- One slider sets how tight the cut is, from Relaxed to Very tight. Fine tune has the exact values.\n- Cut, put back or move any edge by hand. What you change by hand stays when you move the slider.\n- Pauses can also stay as silence or play faster instead of being cut.\n- See what is said as text on macOS 26 and later: select words to cut them, search them and correct their spelling.\n- Find ums and other fillers, doubled words, false starts, sentences you said twice, and noise or music.\n- Add markers, turn them into chapters for YouTube, or split the result into sections with a file for each.\n- Make a piece or the whole result faster, mute a piece, or zoom the picture.\n- Join up to 50 recordings into one project, or cut each of them on its own.\n- Export MP4 with H.264 or HEVC, M4A or WAV, captions as SRT or VTT, the words as text, and a timeline for DaVinci Resolve and other editors.\n- Your work is saved as you go, and the recording itself is never changed.\n- Recordings and words are never uploaded, and QuickCut works offline.\n- In English, German, French and Japanese.\n- A free 7-day trial. After it, your projects still open, play and export.",
-  "pub_date": "2026-12-24T19:21:50.147Z",
+  "version": "1.0.1",
+  "notes": "- The picture of the sound lines up with the cuts in short recordings and when you zoom in. The cuts and exported files were right before too.",
+  "pub_date": "2026-12-24T19:40:36.289Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/quickcut-v1.0.0/QuickCut_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVROYTVQVmFYYlFYeGF2Y1ZFdG9LaXJHa0dkU0NQSU1hSXRmR3dhdjkyR1FHeFFMVkMyOGplTkJEMEtHVHNHVUJsaEtUdDBCWjIwelNQNTNiQitycGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQwMDI5CWZpbGU6UXVpY2tDdXQuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCk0zQXJPODdTSGN4NXY2ZkhoTnpLUmoyUFYvWjAxLy95bkJrd0JLcjZnN2VsMFJreVBlRXF0ZkVsVWFvcElrVktFT1ZZNVBKdlIrUzJIbFZnS2F5aEN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/quickcut-v1.0.1/QuickCut_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNwTnNHZTFTS0RVak5ZRkxJMUVjdk01Tm9NVHZveWV1dmgrZFNSRXpvVnhWTDhLSU1MZ1hyMkpYa1FBMEJLUkNYRktBaTZETmdsUGNKVm1lQzRxTWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQxMTY4CWZpbGU6UXVpY2tDdXQuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCnM2TVZaWTQ3cE04U3o3ZE1NeXNDVjZPWG8xYnhLckE0aE1XMjQvb0tvTmJVM01HVXJkbzN3elJaNzg3RG5rcXh1czR6aEwxclhYeFlhVTRQUUZyK0FBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/quickcut-v1.0.0/QuickCut_1.0.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVROYTVQVmFYYlFYeGF2Y1ZFdG9LaXJHa0dkU0NQSU1hSXRmR3dhdjkyR1FHeFFMVkMyOGplTkJEMEtHVHNHVUJsaEtUdDBCWjIwelNQNTNiQitycGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQwMDI5CWZpbGU6UXVpY2tDdXQuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCk0zQXJPODdTSGN4NXY2ZkhoTnpLUmoyUFYvWjAxLy95bkJrd0JLcjZnN2VsMFJreVBlRXF0ZkVsVWFvcElrVktFT1ZZNVBKdlIrUzJIbFZnS2F5aEN3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/quickcut-v1.0.1/QuickCut_1.0.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVNwTnNHZTFTS0RVak5ZRkxJMUVjdk01Tm9NVHZveWV1dmgrZFNSRXpvVnhWTDhLSU1MZ1hyMkpYa1FBMEJLUkNYRktBaTZETmdsUGNKVm1lQzRxTWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQxMTY4CWZpbGU6UXVpY2tDdXQuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4xCnM2TVZaWTQ3cE04U3o3ZE1NeXNDVjZPWG8xYnhLckE0aE1XMjQvb0tvTmJVM01HVXJkbzN3elJaNzg3RG5rcXh1czR6aEwxclhYeFlhVTRQUUZyK0FBPT0K"
     }
   }
 }
