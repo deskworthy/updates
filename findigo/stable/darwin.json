@@ -1,15 +1,15 @@
 {
-  "version": "1.1.2",
-  "notes": "- When you remove a folder in Settings, its files leave Duplicates at once. They stayed on the list, ticked, until Findigo was opened again.\n- \"Move to Trash\" in Duplicates moves exactly the copies you were shown, also when Findigo finished a new comparison while it was asking you.\n- Duplicates you moved to the Trash leave Clean up at once, and a copy you unticked stays unticked.\n- Clean up shows the duplicates as soon as they have been compared. It used to say \"Not compared yet\" until you opened it again.\n- The count of images still being read goes down as they are read.\n- Settings opens as a panel over Findigo, so closing it leaves you on the page you were on. It has fewer pages, and license, updates, network and help share one.\n- The list view shows a folder's size in full. The number of items used to push it out of the column.\n- Two panes fit in the smallest window, with the open folder's name in view.\n- In German, French and Japanese, sizes and dates follow the app's language, and messages about files and folders are translated.\n- Questions and dialogs open without a blue outline around Cancel, and their buttons are always in sight in a small window.\n- Text fields keep exactly what you type. macOS turned two hyphens into a long dash and straight quotes into curly ones.",
-  "pub_date": "2026-12-23T21:01:13.367Z",
+  "version": "1.1.3",
+  "notes": "- Duplicates includes a folder you just added as soon as it is indexed. It could miss the folder until you opened the tab again.\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:35:49.990Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.2/Findigo_1.1.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVN5dGhMV0hLbXI5SmNDVVR5K1F5WE1rTXdielZHbHFabFFrRVpqSk9KSEpFUTFMQmxpSmYwTW1QNTJma1hxallaSUFwdk5OR2xXRWI2WlFLTWRwOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU5NjA1CWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjIKeFMxam9kMnVUcGxMM1FCZi94TGlnUkg0WjlrYm9nV1YzaG9XcHdyQzIvN013VmJ1WlNVN0VJcDA0TjdWR2FpbVZqcmkrc2JhTGhBRktmNllTRXQzQ1E9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.3/Findigo_1.1.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZPYXRqK1hySm5QeWtaOFdyN3ZHdDhFWDVMYlJSN3hZY0tGc1JNUXRYcmMzWWl5YnhKWC85dm9JbWRtRHdITDcrNXUvNWcvRGRCWXdybTdRRGlsRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5MzAxCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjMKOVZ1TittUkpUZEh0L01oTlFJeEpsME9oOVJFZlNFRFlEMWxUZzlRdnlkS3lVWUkwWmgvUXU0S2lYbkRORjRkL1NWU0s4bUs5RmZIQm5UeGk4cmpYQnc9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.2/Findigo_1.1.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVN5dGhMV0hLbXI5SmNDVVR5K1F5WE1rTXdielZHbHFabFFrRVpqSk9KSEpFUTFMQmxpSmYwTW1QNTJma1hxallaSUFwdk5OR2xXRWI2WlFLTWRwOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU5NjA1CWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjIKeFMxam9kMnVUcGxMM1FCZi94TGlnUkg0WjlrYm9nV1YzaG9XcHdyQzIvN013VmJ1WlNVN0VJcDA0TjdWR2FpbVZqcmkrc2JhTGhBRktmNllTRXQzQ1E9PQo="
+      "url": "https://github.com/deskworthy/updates/releases/download/findigo-v1.1.3/Findigo_1.1.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWZPYXRqK1hySm5QeWtaOFdyN3ZHdDhFWDVMYlJSN3hZY0tGc1JNUXRYcmMzWWl5YnhKWC85dm9JbWRtRHdITDcrNXUvNWcvRGRCWXdybTdRRGlsRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5MzAxCWZpbGU6RmluZGlnby5hcHAudGFyLmd6CXZlcnNpb246MS4xLjMKOVZ1TittUkpUZEh0L01oTlFJeEpsME9oOVJFZlNFRFlEMWxUZzlRdnlkS3lVWUkwWmgvUXU0S2lYbkRORjRkL1NWU0s4bUs5RmZIQm5UeGk4cmpYQnc9PQo="
     }
   }
 }
