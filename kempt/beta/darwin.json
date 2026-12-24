@@ -1,15 +1,15 @@
 {
-  "version": "2.4.6",
-  "notes": "- In the smallest window you can scroll to your projects again. The tabs above them filled the page.\n- Opening Kempt no longer shows the first-run page while your last scan loads.\n- Overview no longer says that nothing is ticked for you: what apps rebuild by themselves is ticked, and you see it all before anything moves.\n- \"Last opened\" on Overview shows its chart: how much of your disk you opened this month, this year or longer ago. It was always empty.\n- The menu bar panel shows today's numbers each time you open it. After a new scan or an emptied Trash it could keep the old amounts until Kempt was opened again.\n- With an earlier scan open, the menu bar panel says when that scan ran and lets you clear safe caches. It used to leave the button out until the next scan.\n- Your cleanup lists the largest items first.",
-  "pub_date": "2026-12-23T21:57:18.697Z",
+  "version": "2.4.7",
+  "notes": "- The line about space the scan did not see names each amount once.\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:28:53.784Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.6/Kempt_2.4.6_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVLYlBRc3BYSCtzMSthdGswUy9nQThaejlINXB6L1ZoV2o3UTdxZ1RRRmErMmdWWDVUcG1jaUVpUWcvdEhpMXJTd0ZlbGRlN3ZPQTdUSkUvMjlZQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyOTgzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC42Cm4rYkF6UXhlR0hzM0pvV2V4eGJKc0JpYjdYdmMrNmwxaWJyRVlxdkp2RDYvRW9mMkRMb0p0STdkd2t1TlEvMllpWVBRMkJodSt4TWJhK2JZWUlITkF3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.7/Kempt_2.4.7_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlrOFVtalZEZU5kUWdRVlFYWnNNN1Q3SFE5ME85NklIdVNzc3FxR2xoMG51cGJkN1phL3ZxV1ZIMDFJb2Q4R1ZxMkNsK21scGRuMDdNanFFWHN0T1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4ODY4CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC43CmRaYjNWQ2ZwYmpnRTJLeW15bkhlT3NmeFFPUXlCUjRwbEZIRGFMUkRXbzBaQUpTUHVKSTE0RDRObjI0SVdqZDFuemw5S3ZyeElwTE5wNGk3bWxXaERBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.6/Kempt_2.4.6_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWVLYlBRc3BYSCtzMSthdGswUy9nQThaejlINXB6L1ZoV2o3UTdxZ1RRRmErMmdWWDVUcG1jaUVpUWcvdEhpMXJTd0ZlbGRlN3ZPQTdUSkUvMjlZQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyOTgzCWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC42Cm4rYkF6UXhlR0hzM0pvV2V4eGJKc0JpYjdYdmMrNmwxaWJyRVlxdkp2RDYvRW9mMkRMb0p0STdkd2t1TlEvMllpWVBRMkJodSt4TWJhK2JZWUlITkF3PT0K"
+      "url": "https://github.com/deskworthy/updates/releases/download/kempt-v2.4.7/Kempt_2.4.7_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVlrOFVtalZEZU5kUWdRVlFYWnNNN1Q3SFE5ME85NklIdVNzc3FxR2xoMG51cGJkN1phL3ZxV1ZIMDFJb2Q4R1ZxMkNsK21scGRuMDdNanFFWHN0T1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4ODY4CWZpbGU6S2VtcHQuYXBwLnRhci5negl2ZXJzaW9uOjIuNC43CmRaYjNWQ2ZwYmpnRTJLeW15bkhlT3NmeFFPUXlCUjRwbEZIRGFMUkRXbzBaQUpTUHVKSTE0RDRObjI0SVdqZDFuemw5S3ZyeElwTE5wNGk3bWxXaERBPT0K"
     }
   }
 }
