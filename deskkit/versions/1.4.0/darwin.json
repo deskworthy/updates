@@ -1,0 +1,15 @@
+{
+  "version": "1.4.0",
+  "notes": "- 20 new tools for code, networks and text, for 459 in all. They work on your Mac without going online.\n- SQL: turn CSV, JSON or a list of values into INSERT statements for PostgreSQL, MySQL, SQLite or SQL Server.\n- Networks: work out a subnet, split it into smaller ones, turn an IP range into CIDR blocks, and convert IPv4 and IPv6 addresses. A chmod calculator reads file permissions both ways, such as 755 and rwxr-xr-x.\n- Regular expressions: test a pattern, split text with it, pull out every match, or copy a ready-made pattern for emails, links and dates.\n- Compare: see which lines changed between two texts, or which values changed between two pieces of JSON.\n- Text: find and replace, clean up lists, count words and reading time, make Lorem Ipsum, and turn fancy Unicode lettering back into plain text.\n- launchd Plist Generator: a job set to \"Only at load\" now starts at load, and a path starting with ~ is refused with the reason, because launchd cannot read it. Cron to launchd checks for that too.\n- Plist Viewer tells you when the file you opened is not a plist.",
+  "pub_date": "2026-12-24T09:13:57.382Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.4.0/DeskKit_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFjZUJCSjV4ZnNmZllKS0JoTlpOZG10cHIrVy93NU1lUkJKbkh2NjFRbkh4SFhibXJFNTBsdkk4RmFMUlU1d2QwR1Fabm9Jem91ZEtvbXN1S2JLY1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzNTYwCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS40LjAKb1lWYnFXWm8rWTRzVE5aV1A3TVQ3bFhrcGJzNkN0ZE5sTll6OXE5WTBZNllDcFJjYk9jakswRzBoRzgycWZidnAzczZVS2Y4dkVaS213ZXdQYUJXQUE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/deskkit-v1.4.0/DeskKit_1.4.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVFjZUJCSjV4ZnNmZllKS0JoTlpOZG10cHIrVy93NU1lUkJKbkh2NjFRbkh4SFhibXJFNTBsdkk4RmFMUlU1d2QwR1Fabm9Jem91ZEtvbXN1S2JLY1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzNTYwCWZpbGU6RGVza0tpdC5hcHAudGFyLmd6CXZlcnNpb246MS40LjAKb1lWYnFXWm8rWTRzVE5aV1A3TVQ3bFhrcGJzNkN0ZE5sTll6OXE5WTBZNllDcFJjYk9jakswRzBoRzgycWZidnAzczZVS2Y4dkVaS213ZXdQYUJXQUE9PQo="
+    }
+  }
+}
