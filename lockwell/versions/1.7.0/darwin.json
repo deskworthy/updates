@@ -1,0 +1,15 @@
+{
+  "version": "1.7.0",
+  "notes": "- Lockwell asks before an unsaved item is lost: when you open another item or view, import, quit, or restart for an update. You can keep editing or discard the changes.\n- If Lockwell locks or closes while you are typing, your changes are offered after the next unlock. Until then they are kept encrypted on this Mac for up to seven days, outside the vault file.\n- Save always goes to the vault the item is from. After another vault was taken off the list, it could go to the wrong one.\n- When the folder you save into is gone from the vault, the message says to pick another.\n- In dark mode the window opens dark. It could flash white for a moment at launch.",
+  "pub_date": "2026-12-24T13:02:25.559Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.7.0/Lockwell_1.7.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRPL09KcEx6ZEw4YkJMOFd4Yzl3NldhenN5cnZUcitmTGhHbXVrQ1hSbmZCN2JzVFdYR1BjSVR5dzJvWDBVUlpOb0g2SW9wd3laNEcrWGN0RkNrR2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3MjcyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNy4wCldHdEIzdHh3a296RmNMUFArcXcvcXV3MUNHMThBcUpHUC91OHBUeEZDbHFXdjVaQ0tyQS9IcldBQi9ORkZOWDFuRG1paE1GWmV6TlBxdHRUSUp4akJ3PT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.7.0/Lockwell_1.7.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWRPL09KcEx6ZEw4YkJMOFd4Yzl3NldhenN5cnZUcitmTGhHbXVrQ1hSbmZCN2JzVFdYR1BjSVR5dzJvWDBVUlpOb0g2SW9wd3laNEcrWGN0RkNrR2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3MjcyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuNy4wCldHdEIzdHh3a296RmNMUFArcXcvcXV3MUNHMThBcUpHUC91OHBUeEZDbHFXdjVaQ0tyQS9IcldBQi9ORkZOWDFuRG1paE1GWmV6TlBxdHRUSUp4akJ3PT0K"
+    }
+  }
+}
