@@ -1,0 +1,15 @@
+{
+  "version": "1.8.0",
+  "notes": "- Unlock from Chrome: click Unlock in the toolbar button or in a login field, and Touch ID comes up over Chrome. When the master password is due, a small box opens for it. After you unlock, Chrome goes on with the fill or save you asked for.\n- New setting \"Unlock with your Mac\", off unless you turn it on: while your Mac is unlocked, Chrome fills without asking, also after Lockwell restarts. Seeing or copying a password in Lockwell still asks for Touch ID or your master password. Anyone using your unlocked Mac can then fill your logins and read them in Chrome.\n- One-time codes in Chrome: after Lockwell fills a login that has a code, it fills the code on the site's next step too. You can also click the code field and pick the login.\n- Sites that ask for your username first: pick the login once, and the password is filled when its page comes up. You still press the site's own button each time.\n- Shift-Command-L in Chrome fills the login for the page. You can change the shortcut in Chrome.\n- The list under a login field works from the keyboard: arrow keys to move, Return to fill, Escape to close. VoiceOver reads the logins.\n- With Touch ID on, Lockwell asks for your master password after a restart of your Mac and every 30 days. It was every 7 days.\n- \"Open at login\" in Settings starts Lockwell in the menu bar, with no window.\n- Touch ID keeps working after you change your master password.\n- Return unlocks in the locked Panel.\n- The Panel opens over full-screen apps on macOS 27, its text is readable over a white page, and closing it puts you back in the app you were in.\n- Lockwell for Chrome no longer fills a login field that is hidden on the page.\n- The Chrome changes above need Lockwell for Chrome 1.3.0.",
+  "pub_date": "2026-12-30T21:17:10.204Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.8.0/Lockwell_1.8.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVltaUFjSjEyVlprY2dDbjJ2QjE1aTg4OXhIUS9NL25aSFRwSWt4ODNVbERMbHVoQytHUjNxa1habWNjcnhpK0VvWW9IYkNxZ05wcDN4ZlFOVjFlOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1MzUyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuOC4wCmVmTkNEaUtjYkZWUGJXWkhqWVQ2YjlmRkw3MjVER3FScjFaSzFZOE4zZ3E1WEtiSHBzRmo0a3lrZ0ZUaURKZ0JxUzl4WmpOa3F4MDBLcUs3TVdWbkFRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/lockwell-v1.8.0/Lockwell_1.8.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVltaUFjSjEyVlprY2dDbjJ2QjE1aTg4OXhIUS9NL25aSFRwSWt4ODNVbERMbHVoQytHUjNxa1habWNjcnhpK0VvWW9IYkNxZ05wcDN4ZlFOVjFlOHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1MzUyCWZpbGU6TG9ja3dlbGwuYXBwLnRhci5negl2ZXJzaW9uOjEuOC4wCmVmTkNEaUtjYkZWUGJXWkhqWVQ2YjlmRkw3MjVER3FScjFaSzFZOE4zZ3E1WEtiSHBzRmo0a3lrZ0ZUaURKZ0JxUzl4WmpOa3F4MDBLcUs3TVdWbkFRPT0K"
+    }
+  }
+}
