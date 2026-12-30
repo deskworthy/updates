@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "- One menu bar icon for the small switches and fixes a Mac is missing: sound, screen, desktop, Finder, mouse and keys, calls, tools and your Mac itself.\n- Three layouts: Tiles, Sidebar and List. Put the features you use on Home, in the order you like, and search for the rest.\n- A volume slider for each app, brightness for external monitors, and menu bar icons you can hide.\n- Fixes that work by themselves once you turn them on, with a list of what they fixed today.\n- Rules that turn features on when a monitor, headphones or a disk connects, an app opens, or at a time of day, and put them back after.\n- Presentation mode: one switch for a quiet, awake and tidy Mac.",
+  "pub_date": "2026-12-30T19:17:32.837Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/unsnagbar-v1.0.0/UnsnagBar_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhheVVJS1p5Wk52MTRPQXNTU3hvZ3AzQmdFQ0h2QzFxS0VoZEdLejVmZzk1OEMxVkIwYldPZmNmd3Fnc0NRRENJWUsvWTRiSEd3N3RDaWxEUFNjVndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU4MTQ5CWZpbGU6VW5zbmFnQmFyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMApXR2RaaUN5N3dUb0RVRlZac0U4WXlWdys1K1lOSFlISkRRMy9MNkJLTm9mVUtRYjNZZmJIZ2V6ZTlNYTVDZWwxdWxLN080WFdXNUlodGQxTUN1cCtCUT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/unsnagbar-v1.0.0/UnsnagBar_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aVhheVVJS1p5Wk52MTRPQXNTU3hvZ3AzQmdFQ0h2QzFxS0VoZEdLejVmZzk1OEMxVkIwYldPZmNmd3Fnc0NRRENJWUsvWTRiSEd3N3RDaWxEUFNjVndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU4MTQ5CWZpbGU6VW5zbmFnQmFyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMApXR2RaaUN5N3dUb0RVRlZac0U4WXlWdys1K1lOSFlISkRRMy9MNkJLTm9mVUtRYjNZZmJIZ2V6ZTlNYTVDZWwxdWxLN080WFdXNUlodGQxTUN1cCtCUT09Cg=="
+    }
+  }
+}
