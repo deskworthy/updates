@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "- Keep up to five live views of other windows in one small window that stays on top.\n- Crop each view to the part you need, such as a progress bar, a chart or a clock.\n- Three layouts: one large view with the others beside it, side by side, or a grid.\n- Click a view to go to its window. Pause, reorder, widen or remove views at any time.\n- See when a view stopped changing, and for how long.\n- Move a window aside to the edge of the screen while its view stays live, and put it back with one click.\n- The pictures stay in memory and are gone when Glancerow closes.",
+  "pub_date": "2026-12-31T21:34:02.973Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/glancerow-v1.0.0/Glancerow_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM2YnNDai8rMUJ6Q202VDd5TGJ0Mnd4blppdXFhWWc4My8zekROMkRYMERvYW5uQnh5OXNRbVNrb3BONll1ZEJoZldHNzFOKzNxdGI4bXBhc2xWMWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUyNzY4CWZpbGU6R2xhbmNlcm93LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMAppUktTYmFqTitzS29CWWdnUUhZQlgxb1VsRy9LN3Z5TGpjbkRCa2pzWkh3UDlGTmdOU1VIQmdHTTZNZ1dwc2Z1L2pxek1sQ05WMFNzbENhUkMrMVRCQT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/deskworthy/updates/releases/download/glancerow-v1.0.0/Glancerow_1.0.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHBtYmdObld4aWM2YnNDai8rMUJ6Q202VDd5TGJ0Mnd4blppdXFhWWc4My8zekROMkRYMERvYW5uQnh5OXNRbVNrb3BONll1ZEJoZldHNzFOKzNxdGI4bXBhc2xWMWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUyNzY4CWZpbGU6R2xhbmNlcm93LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMAppUktTYmFqTitzS29CWWdnUUhZQlgxb1VsRy9LN3Z5TGpjbkRCa2pzWkh3UDlGTmdOU1VIQmdHTTZNZ1dwc2Z1L2pxek1sQ05WMFNzbENhUkMrMVRCQT09Cg=="
+    }
+  }
+}
